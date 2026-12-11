@@ -1,0 +1,1410 @@
+{
+  "modo": "relatorios",
+  "inicio": "2026-12-11T13:52:13.378Z",
+  "fim": "2026-12-11T13:52:13.840Z",
+  "duracaoSegundos": 0.462,
+  "via": "API HTTP real; execução automatizada de sondagens iniciais, não sessão humana de 45–60min.",
+  "ambiente": {
+    "node": "v20.20.2",
+    "api": "http://127.0.0.1:3000/api"
+  },
+  "registros": [
+    {
+      "instante": "2026-12-11T13:52:13.698Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "admin",
+      "metodo": "GET",
+      "rota": "/consultas?data=2026-12-11",
+      "status": 200,
+      "duracaoMs": 15,
+      "resposta": [
+        {
+          "_id": "6b1bffd1a223ac666cb5652e",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb5646c",
+            "nome": "Patrícia Gomes",
+            "cpf": "123.463.402-35",
+            "dataNascimento": "1993-04-04T15:00:00.000Z",
+            "telefone": "(83) 99901-1007",
+            "convenio": "Bem Estar Saúde",
+            "alergias": ""
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T11:00:00.000Z",
+          "fim": "2026-12-11T11:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "Consulta de rotina",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.739Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb5652f",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb5646e",
+            "nome": "Thiago Barbosa",
+            "cpf": "123.464.519-08",
+            "dataNascimento": "2001-12-18T14:00:00.000Z",
+            "telefone": "(83) 99901-1008",
+            "convenio": "Particular",
+            "alergias": ""
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T12:30:00.000Z",
+          "fim": "2026-12-11T13:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "Consulta de rotina",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.739Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56530",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56464",
+            "nome": "Luíza Martins Costa",
+            "cpf": "123.460.051-00",
+            "dataNascimento": "1962-01-30T15:00:00.000Z",
+            "telefone": "(83) 99901-1004",
+            "convenio": "Particular",
+            "alergias": "Penicilina"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T14:00:00.000Z",
+          "fim": "2026-12-11T14:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CONFIRMADA",
+          "motivo": "Consulta de rotina",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.822Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb5653d",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb5645c",
+            "nome": "Carlos Eduardo Lima",
+            "cpf": "123.457.817-42",
+            "dataNascimento": "1978-11-02T15:00:00.000Z",
+            "telefone": "(83) 99901-1002",
+            "convenio": "Particular",
+            "alergias": ""
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T17:00:00.000Z",
+          "fim": "2026-12-11T17:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CONFIRMADA",
+          "motivo": "Renovação de receita",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.840Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56531",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56472",
+            "nome": "José Antônio Pereira",
+            "cpf": "123.466.753-34",
+            "dataNascimento": "1948-06-25T15:00:00.000Z",
+            "telefone": "(83) 99901-1010",
+            "convenio": "Bem Estar Saúde",
+            "alergias": "Ácido acetilsalicílico"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T17:30:00.000Z",
+          "fim": "2026-12-11T18:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CONFIRMADA",
+          "motivo": "Consulta de rotina",
+          "valor": 200,
+          "convenio": "Bem Estar Saúde",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.827Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb5653e",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56460",
+            "nome": "Fernanda Rocha Alves",
+            "cpf": "123.458.934-60",
+            "dataNascimento": "1985-07-21T15:00:00.000Z",
+            "telefone": "(83) 99901-1003",
+            "convenio": "Plano Saúde Vida",
+            "alergias": ""
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T18:00:00.000Z",
+          "fim": "2026-12-11T18:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "Exame admissional",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "canceladaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "Paciente remarcou",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.845Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56532",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb5645c",
+            "nome": "Carlos Eduardo Lima",
+            "cpf": "123.457.817-42",
+            "dataNascimento": "1978-11-02T15:00:00.000Z",
+            "telefone": "(83) 99901-1002",
+            "convenio": "Particular",
+            "alergias": ""
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T19:00:00.000Z",
+          "fim": "2026-12-11T19:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CONFIRMADA",
+          "motivo": "Consulta de rotina",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.832Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56533",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb5646a",
+            "nome": "Roberto Farias",
+            "cpf": "123.462.285-83",
+            "dataNascimento": "1955-09-12T15:00:00.000Z",
+            "telefone": "(83) 99901-1006",
+            "convenio": "Particular",
+            "alergias": ""
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-11T20:30:00.000Z",
+          "fim": "2026-12-11T21:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CONFIRMADA",
+          "motivo": "Consulta de rotina",
+          "valor": 200,
+          "convenio": "Particular",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.836Z"
+        }
+      ]
+    },
+    {
+      "instante": "2026-12-11T13:52:13.705Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "admin",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas?inicio=2026-12-11&fim=2026-12-11",
+      "status": 200,
+      "duracaoMs": 6,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-12-11",
+          "fim": "2026-12-11"
+        },
+        "total": 0,
+        "porStatus": {
+          "AGENDADA": 0,
+          "CONFIRMADA": 0,
+          "EM_ATENDIMENTO": 0,
+          "REALIZADA": 0,
+          "CANCELADA": 0,
+          "FALTOU": 0
+        },
+        "taxaFaltas": 0,
+        "taxaCancelamento": 0,
+        "porMedico": [],
+        "consultas": []
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:13.712Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "admin",
+      "metodo": "GET",
+      "rota": "/relatorios/financeiro?inicio=2026-12-11&fim=2026-12-11",
+      "status": 200,
+      "duracaoMs": 8,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-12-11",
+          "fim": "2026-12-11"
+        },
+        "receita": 0,
+        "atendimentos": 0,
+        "ticketMedio": 0,
+        "porMedico": [],
+        "porConvenio": []
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:13.718Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "recepcao",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas?inicio=2026-12-11&fim=2026-12-11",
+      "status": 200,
+      "duracaoMs": 5,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-12-11",
+          "fim": "2026-12-11"
+        },
+        "total": 0,
+        "porStatus": {
+          "AGENDADA": 0,
+          "CONFIRMADA": 0,
+          "EM_ATENDIMENTO": 0,
+          "REALIZADA": 0,
+          "CANCELADA": 0,
+          "FALTOU": 0
+        },
+        "taxaFaltas": 0,
+        "taxaCancelamento": 0,
+        "porMedico": [],
+        "consultas": []
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:13.720Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "recepcao",
+      "metodo": "GET",
+      "rota": "/relatorios/financeiro?inicio=2026-12-11&fim=2026-12-11",
+      "status": 403,
+      "duracaoMs": 3,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:13.723Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "ana",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas?inicio=2026-12-11&fim=2026-12-11",
+      "status": 403,
+      "duracaoMs": 2,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:13.726Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "ana",
+      "metodo": "GET",
+      "rota": "/relatorios/financeiro?inicio=2026-12-11&fim=2026-12-11",
+      "status": 403,
+      "duracaoMs": 3,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:13.743Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "admin",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas?inicio=2026-12-01&fim=2026-12-11",
+      "status": 200,
+      "duracaoMs": 17,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-12-01",
+          "fim": "2026-12-11"
+        },
+        "total": 35,
+        "porStatus": {
+          "AGENDADA": 0,
+          "CONFIRMADA": 0,
+          "EM_ATENDIMENTO": 0,
+          "REALIZADA": 21,
+          "CANCELADA": 6,
+          "FALTOU": 8
+        },
+        "taxaFaltas": 0.22857142857142856,
+        "taxaCancelamento": 0.17142857142857143,
+        "porMedico": [
+          {
+            "medico": "Dra. Helena Costa",
+            "total": 19,
+            "realizadas": 11,
+            "faltas": 5
+          },
+          {
+            "medico": "Dr. Ricardo Alves",
+            "total": 9,
+            "realizadas": 5,
+            "faltas": 1
+          },
+          {
+            "medico": "Dra. Marina Duarte",
+            "total": 7,
+            "realizadas": 5,
+            "faltas": 2
+          }
+        ],
+        "consultas": [
+          {
+            "_id": "6b1bffd1a223ac666cb5650b",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646c",
+              "nome": "Patrícia Gomes"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56450",
+              "nome": "Dr. Ricardo Alves",
+              "especialidade": "Cardiologia"
+            },
+            "inicio": "2026-12-01T11:40:00.000Z",
+            "fim": "2026-12-01T12:20:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "canceladaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "Solicitado pelo paciente por telefone",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56529",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56458",
+              "nome": "Ana Beatriz Souza"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-01T12:00:00.000Z",
+            "fim": "2026-12-01T12:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "Dor de cabeça frequente",
+            "valor": 200,
+            "convenio": "Plano Saúde Vida",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.739Z",
+            "updatedAt": "2026-12-11T13:51:13.739Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5650a",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5645c",
+              "nome": "Carlos Eduardo Lima"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56450",
+              "nome": "Dr. Ricardo Alves",
+              "especialidade": "Cardiologia"
+            },
+            "inicio": "2026-12-01T12:20:00.000Z",
+            "fim": "2026-12-01T13:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56509",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5645c",
+              "nome": "Carlos Eduardo Lima"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-01T14:30:00.000Z",
+            "fim": "2026-12-01T15:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5650c",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646e",
+              "nome": "Thiago Barbosa"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56450",
+              "nome": "Dr. Ricardo Alves",
+              "especialidade": "Cardiologia"
+            },
+            "inicio": "2026-12-01T16:20:00.000Z",
+            "fim": "2026-12-01T17:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "canceladaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "Solicitado pelo paciente por telefone",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56508",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646c",
+              "nome": "Patrícia Gomes"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-01T19:30:00.000Z",
+            "fim": "2026-12-01T20:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5650d",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646a",
+              "nome": "Roberto Farias"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-02T13:30:00.000Z",
+            "fim": "2026-12-02T14:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5650f",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56470",
+              "nome": "Helena Vitória Ramos"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56452",
+              "nome": "Dra. Marina Duarte",
+              "especialidade": "Pediatria"
+            },
+            "inicio": "2026-12-02T17:20:00.000Z",
+            "fim": "2026-12-02T17:40:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 250,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5650e",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56470",
+              "nome": "Helena Vitória Ramos"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56452",
+              "nome": "Dra. Marina Duarte",
+              "especialidade": "Pediatria"
+            },
+            "inicio": "2026-12-02T19:20:00.000Z",
+            "fim": "2026-12-02T19:40:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 250,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56513",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56460",
+              "nome": "Fernanda Rocha Alves"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56450",
+              "nome": "Dr. Ricardo Alves",
+              "especialidade": "Cardiologia"
+            },
+            "inicio": "2026-12-03T15:00:00.000Z",
+            "fim": "2026-12-03T15:40:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Plano Saúde Vida",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56514",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5645c",
+              "nome": "Carlos Eduardo Lima"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56450",
+              "nome": "Dr. Ricardo Alves",
+              "especialidade": "Cardiologia"
+            },
+            "inicio": "2026-12-03T17:40:00.000Z",
+            "fim": "2026-12-03T18:20:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56512",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5645c",
+              "nome": "Carlos Eduardo Lima"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-03T18:00:00.000Z",
+            "fim": "2026-12-03T18:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56511",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5645c",
+              "nome": "Carlos Eduardo Lima"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-03T19:00:00.000Z",
+            "fim": "2026-12-03T19:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56510",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56464",
+              "nome": "Luíza Martins Costa"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-03T20:30:00.000Z",
+            "fim": "2026-12-03T21:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5652a",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56468",
+              "nome": "Miguel Duarte Neves"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56452",
+              "nome": "Dra. Marina Duarte",
+              "especialidade": "Pediatria"
+            },
+            "inicio": "2026-12-04T17:00:00.000Z",
+            "fim": "2026-12-04T17:20:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "Febre há 2 dias",
+            "valor": 250,
+            "convenio": "Plano Saúde Vida",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.739Z",
+            "updatedAt": "2026-12-11T13:51:13.739Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56515",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56472",
+              "nome": "José Antônio Pereira"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-04T18:00:00.000Z",
+            "fim": "2026-12-04T18:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "canceladaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "Solicitado pelo paciente por telefone",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56517",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56470",
+              "nome": "Helena Vitória Ramos"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56452",
+              "nome": "Dra. Marina Duarte",
+              "especialidade": "Pediatria"
+            },
+            "inicio": "2026-12-04T18:40:00.000Z",
+            "fim": "2026-12-04T19:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 250,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56516",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646a",
+              "nome": "Roberto Farias"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-04T19:00:00.000Z",
+            "fim": "2026-12-04T19:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5651a",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56458",
+              "nome": "Ana Beatriz Souza"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-07T13:00:00.000Z",
+            "fim": "2026-12-07T13:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Plano Saúde Vida",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56519",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646c",
+              "nome": "Patrícia Gomes"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-07T14:00:00.000Z",
+            "fim": "2026-12-07T14:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56518",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646a",
+              "nome": "Roberto Farias"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-07T17:00:00.000Z",
+            "fim": "2026-12-07T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "canceladaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "Solicitado pelo paciente por telefone",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5651b",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56470",
+              "nome": "Helena Vitória Ramos"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56452",
+              "nome": "Dra. Marina Duarte",
+              "especialidade": "Pediatria"
+            },
+            "inicio": "2026-12-07T19:00:00.000Z",
+            "fim": "2026-12-07T19:20:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 250,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5651c",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56468",
+              "nome": "Miguel Duarte Neves"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56452",
+              "nome": "Dra. Marina Duarte",
+              "especialidade": "Pediatria"
+            },
+            "inicio": "2026-12-07T19:40:00.000Z",
+            "fim": "2026-12-07T20:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 250,
+            "convenio": "Plano Saúde Vida",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5651d",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56460",
+              "nome": "Fernanda Rocha Alves"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-08T14:30:00.000Z",
+            "fim": "2026-12-08T15:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Plano Saúde Vida",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5651e",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646a",
+              "nome": "Roberto Farias"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56450",
+              "nome": "Dr. Ricardo Alves",
+              "especialidade": "Cardiologia"
+            },
+            "inicio": "2026-12-08T15:00:00.000Z",
+            "fim": "2026-12-08T15:40:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb5651f",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56472",
+              "nome": "José Antônio Pereira"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56450",
+              "nome": "Dr. Ricardo Alves",
+              "especialidade": "Cardiologia"
+            },
+            "inicio": "2026-12-08T17:00:00.000Z",
+            "fim": "2026-12-08T17:40:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "canceladaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "Solicitado pelo paciente por telefone",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56522",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646a",
+              "nome": "Roberto Farias"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-09T13:00:00.000Z",
+            "fim": "2026-12-09T13:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56521",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56458",
+              "nome": "Ana Beatriz Souza"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-09T13:30:00.000Z",
+            "fim": "2026-12-09T14:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Plano Saúde Vida",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56523",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56470",
+              "nome": "Helena Vitória Ramos"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56452",
+              "nome": "Dra. Marina Duarte",
+              "especialidade": "Pediatria"
+            },
+            "inicio": "2026-12-09T16:00:00.000Z",
+            "fim": "2026-12-09T16:20:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 250,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56520",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646c",
+              "nome": "Patrícia Gomes"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-09T20:30:00.000Z",
+            "fim": "2026-12-09T21:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.738Z",
+            "updatedAt": "2026-12-11T13:51:13.738Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56524",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56464",
+              "nome": "Luíza Martins Costa"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-10T12:00:00.000Z",
+            "fim": "2026-12-10T12:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.739Z",
+            "updatedAt": "2026-12-11T13:51:13.739Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56526",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646e",
+              "nome": "Thiago Barbosa"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-10T13:30:00.000Z",
+            "fim": "2026-12-10T14:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.739Z",
+            "updatedAt": "2026-12-11T13:51:13.739Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56528",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5646e",
+              "nome": "Thiago Barbosa"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56450",
+              "nome": "Dr. Ricardo Alves",
+              "especialidade": "Cardiologia"
+            },
+            "inicio": "2026-12-10T16:20:00.000Z",
+            "fim": "2026-12-10T17:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.739Z",
+            "updatedAt": "2026-12-11T13:51:13.739Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56527",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb56472",
+              "nome": "José Antônio Pereira"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb56450",
+              "nome": "Dr. Ricardo Alves",
+              "especialidade": "Cardiologia"
+            },
+            "inicio": "2026-12-10T17:00:00.000Z",
+            "fim": "2026-12-10T17:40:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Bem Estar Saúde",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.739Z",
+            "updatedAt": "2026-12-11T13:51:13.739Z"
+          },
+          {
+            "_id": "6b1bffd1a223ac666cb56525",
+            "paciente": {
+              "_id": "6b1bffd1a223ac666cb5645c",
+              "nome": "Carlos Eduardo Lima"
+            },
+            "medico": {
+              "_id": "6b1bffd1a223ac666cb5644e",
+              "nome": "Dra. Helena Costa",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-10T19:30:00.000Z",
+            "fim": "2026-12-10T20:00:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1bffd1a223ac666cb56454",
+            "canceladaPor": "6b1bffd1a223ac666cb56454",
+            "motivoCancelamento": "Solicitado pelo paciente por telefone",
+            "lembreteEnviado": true,
+            "__v": 0,
+            "createdAt": "2026-12-11T13:51:13.739Z",
+            "updatedAt": "2026-12-11T13:51:13.739Z"
+          }
+        ]
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:13.756Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "admin",
+      "metodo": "GET",
+      "rota": "/relatorios/financeiro?inicio=2026-12-01&fim=2026-12-11",
+      "status": 200,
+      "duracaoMs": 12,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-12-01",
+          "fim": "2026-12-11"
+        },
+        "receita": 6850,
+        "atendimentos": 27,
+        "ticketMedio": 253.7037037037037,
+        "porMedico": [
+          {
+            "medico": "Dr. Ricardo Alves",
+            "atendimentos": 8,
+            "receita": 2800
+          },
+          {
+            "medico": "Dra. Helena Costa",
+            "atendimentos": 14,
+            "receita": 2800
+          },
+          {
+            "medico": "Dra. Marina Duarte",
+            "atendimentos": 5,
+            "receita": 1250
+          }
+        ],
+        "porConvenio": [
+          {
+            "convenio": "Particular",
+            "atendimentos": 12,
+            "receita": 3000
+          },
+          {
+            "convenio": "Bem Estar Saúde",
+            "atendimentos": 8,
+            "receita": 2200
+          },
+          {
+            "convenio": "Plano Saúde Vida",
+            "atendimentos": 7,
+            "receita": 1650
+          }
+        ]
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:13.761Z",
+      "horarioBrasilia": "11/12/2026, 10:52:13",
+      "perfil": "admin",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas?inicio=2026-13-01&fim=2026-13-02",
+      "status": 200,
+      "duracaoMs": 4,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-13-01",
+          "fim": "2026-13-02"
+        },
+        "total": 0,
+        "porStatus": {
+          "AGENDADA": 0,
+          "CONFIRMADA": 0,
+          "EM_ATENDIMENTO": 0,
+          "REALIZADA": 0,
+          "CANCELADA": 0,
+          "FALTOU": 0
+        },
+        "taxaFaltas": 0,
+        "taxaCancelamento": 0,
+        "porMedico": [],
+        "consultas": []
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:13.813Z",
+      "perfil": "admin",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas.pdf?inicio=2026-12-01&fim=2026-12-11",
+      "status": 200,
+      "arquivo": "exploracao-consultas.pdf"
+    },
+    {
+      "instante": "2026-12-11T13:52:13.839Z",
+      "perfil": "admin",
+      "metodo": "GET",
+      "rota": "/relatorios/financeiro.pdf?inicio=2026-12-01&fim=2026-12-11",
+      "status": 200,
+      "arquivo": "exploracao-financeiro.pdf"
+    }
+  ]
+}

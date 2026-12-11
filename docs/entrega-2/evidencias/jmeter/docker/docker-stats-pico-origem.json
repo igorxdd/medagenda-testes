@@ -1,0 +1,52 @@
+{
+  "coleta": "jmeter/resultados/docker-stats-docker-20261211-135255.jsonl",
+  "instanteUTC": "2026-12-11T17:04:57.3262994Z",
+  "metodo": "Captura de relatório HTML dos dados reais de docker stats; não é captura de terminal nativo.",
+  "dados": [
+    {
+      "instanteUTC": "2026-12-11T17:04:57.3262994Z",
+      "origem": "docker stats --no-stream --format {{json .}}",
+      "dados": {
+        "BlockIO": "0B / 16.4kB",
+        "CPUPerc": "101.54%",
+        "Container": "ecf0f5a91913430864f8366aaac7f88cf38110ab8ca7d596c301a7986c8d8007",
+        "ID": "ecf0f5a91913",
+        "MemPerc": "2.58%",
+        "MemUsage": "203MiB / 7.698GiB",
+        "Name": "medagenda-testes-api-1",
+        "NetIO": "247MB / 297MB",
+        "PIDs": "22"
+      }
+    },
+    {
+      "instanteUTC": "2026-12-11T17:04:57.3262994Z",
+      "origem": "docker stats --no-stream --format {{json .}}",
+      "dados": {
+        "BlockIO": "0B / 10.1MB",
+        "CPUPerc": "117.18%",
+        "Container": "3cbb0a8c6c19450efca95dd7fe4211536e3ea152de986e9cfd6d8be17749d9df",
+        "ID": "3cbb0a8c6c19",
+        "MemPerc": "2.91%",
+        "MemUsage": "229.1MiB / 7.698GiB",
+        "Name": "medagenda-testes-mongo-1",
+        "NetIO": "87.7MB / 184MB",
+        "PIDs": "139"
+      }
+    },
+    {
+      "instanteUTC": "2026-12-11T17:04:57.3262994Z",
+      "origem": "docker stats --no-stream --format {{json .}}",
+      "dados": {
+        "BlockIO": "0B / 8.19kB",
+        "CPUPerc": "0.00%",
+        "Container": "39137b58fbc4ee54a972ebd9ae0e503e50ae11ea933cd6d94bb33bf85ff5b9e2",
+        "ID": "39137b58fbc4",
+        "MemPerc": "0.15%",
+        "MemUsage": "11.64MiB / 7.698GiB",
+        "Name": "medagenda-testes-web-1",
+        "NetIO": "1.04kB / 126B",
+        "PIDs": "13"
+      }
+    }
+  ]
+}

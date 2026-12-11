@@ -1,0 +1,136 @@
+{
+  "inicio": "2026-12-11T15:55:04.352Z",
+  "fim": "2026-12-11T15:55:11.190Z",
+  "ambiente": {
+    "node": "v20.20.2",
+    "api": "Instância HTTP efêmera local com relógio controlado"
+  },
+  "resumo": {
+    "Passou": 2,
+    "Falhou": 0,
+    "Bloqueado": 0
+  },
+  "resultados": [
+    {
+      "id": "CT-045",
+      "inicio": "2026-12-11T15:55:10.891Z",
+      "fim": "2026-12-11T15:55:11.152Z",
+      "via": "Integração HTTP com aplicação original em porta local efêmera; Date.now controlado no processo de teste",
+      "situacao": "Passou",
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:55:11.152Z",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "medicoId": "6b1c1cd80afcc7ceb58044b6",
+            "inicio": "2026-12-11T15:00:00.000Z"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1bf3d00afcc7ceb58044bc",
+            "paciente": {
+              "_id": "6b1c1cd80afcc7ceb58044b1",
+              "nome": "Paciente Limites",
+              "cpf": "304.504.375-58",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c1cd80afcc7ceb58044b6",
+              "nome": "Médico Limites",
+              "crm": "CRM/PB 99999",
+              "especialidade": "Teste"
+            },
+            "inicio": "2026-12-11T15:00:00.000Z",
+            "fim": "2026-12-11T15:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1c1cd80afcc7ceb58044b4",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:55:11.106Z",
+            "updatedAt": "2026-12-11T15:55:11.106Z",
+            "__v": 0
+          },
+          "controleDeTempo": {
+            "DateNow": "2026-12-11T13:00:00.000Z",
+            "antecedenciaMinutos": 120,
+            "escopo": "Processo isolado de teste; relógio do Windows inalterado"
+          }
+        }
+      ],
+      "observacao": "Limite exato de 120 minutos; medição com relógio controlado, não execução em tempo congelado do ambiente principal."
+    },
+    {
+      "id": "CT-064",
+      "inicio": "2026-12-11T15:55:11.152Z",
+      "fim": "2026-12-11T15:55:11.178Z",
+      "via": "Integração HTTP com aplicação original em porta local efêmera; Date.now controlado no processo de teste",
+      "situacao": "Passou",
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:55:11.178Z",
+          "metodo": "PATCH",
+          "rota": "/consultas/6b1c1cdf0afcc7ceb58044c9/cancelar",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "motivo": "Limite exato de 24 horas"
+          },
+          "status": 200,
+          "resposta": {
+            "_id": "6b1c1cdf0afcc7ceb58044c9",
+            "paciente": {
+              "_id": "6b1c1cd80afcc7ceb58044b1",
+              "nome": "Paciente Limites",
+              "cpf": "304.504.375-58",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c1cd80afcc7ceb58044b6",
+              "nome": "Médico Limites",
+              "crm": "CRM/PB 99999",
+              "especialidade": "Teste"
+            },
+            "inicio": "2026-12-12T13:00:00.000Z",
+            "fim": "2026-12-12T13:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "Limite exato de 24 horas",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:55:11.154Z",
+            "updatedAt": "2026-12-11T15:55:11.165Z",
+            "__v": 0,
+            "canceladaPor": "6b1c1cd80afcc7ceb58044b4"
+          },
+          "controleDeTempo": {
+            "DateNow": "2026-12-11T13:00:00.000Z",
+            "antecedenciaMinutos": 1440,
+            "escopo": "Processo isolado de teste; relógio do Windows inalterado"
+          }
+        }
+      ],
+      "observacao": "Limite exato de 1440 minutos; medição com relógio controlado, não execução em tempo congelado do ambiente principal."
+    }
+  ]
+}

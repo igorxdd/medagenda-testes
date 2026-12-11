@@ -1,0 +1,220 @@
+[
+  {
+    "ids": [
+      "CT-013"
+    ],
+    "title": "[BUG] - [USUÁRIOS / PERMISSÕES] - Falha ao restringir criação de conta de paciente pela recepção",
+    "bodyFile": "docs/entrega-2/issues/CT-013-usuarios-permissoes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-027"
+    ],
+    "title": "[BUG] - [PACIENTES / CADASTRO] - Falha ao validar dígitos verificadores do CPF",
+    "bodyFile": "docs/entrega-2/issues/CT-027-pacientes-cadastro.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-029"
+    ],
+    "title": "[BUG] - [PACIENTES / CADASTRO] - Falha ao impedir cadastro de CPF duplicado",
+    "bodyFile": "docs/entrega-2/issues/CT-029-pacientes-cadastro.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-030"
+    ],
+    "title": "[BUG] - [PACIENTES / CADASTRO] - Falha ao recusar data de nascimento futura",
+    "bodyFile": "docs/entrega-2/issues/CT-030-pacientes-cadastro.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-040"
+    ],
+    "title": "[BUG] - [CONSULTAS / AGENDAMENTO] - Falha ao recusar agendamento em data passada",
+    "bodyFile": "docs/entrega-2/issues/CT-040-consultas-agendamento.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-041"
+    ],
+    "title": "[BUG] - [CONSULTAS / AGENDA] - Falha ao impedir consulta com término fora do bloco da agenda",
+    "bodyFile": "docs/entrega-2/issues/CT-041-consultas-agenda.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-042"
+    ],
+    "title": "[BUG] - [CONSULTAS / CONFLITOS] - Falha ao impedir sobreposição parcial de consultas",
+    "bodyFile": "docs/entrega-2/issues/CT-042-consultas-conflitos.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-044"
+    ],
+    "title": "[BUG] - [PORTAL / AGENDAMENTO] - Falha ao exigir duas horas de antecedência",
+    "bodyFile": "docs/entrega-2/issues/CT-044-portal-agendamento.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-049"
+    ],
+    "title": "[BUG] - [CONSULTAS / LIMITE] - Falha ao contar consultas confirmadas no limite de futuras",
+    "bodyFile": "docs/entrega-2/issues/CT-049-consultas-limite.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-052",
+      "CT-053"
+    ],
+    "title": "[BUG] - [CONSULTAS / RETORNO] - Falha ao exigir consulta anterior realizada para autorizar retorno",
+    "bodyFile": "docs/entrega-2/issues/CT-052-consultas-retorno.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-057"
+    ],
+    "title": "[BUG] - [ATENDIMENTO / INÍCIO] - Falha ao restringir início do atendimento ao dia da consulta",
+    "bodyFile": "docs/entrega-2/issues/CT-057-atendimento-inicio.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-060"
+    ],
+    "title": "[BUG] - [CONSULTAS / ESTADOS] - Falha ao impedir cancelamento de consulta realizada",
+    "bodyFile": "docs/entrega-2/issues/CT-060-consultas-estados.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-063"
+    ],
+    "title": "[BUG] - [PORTAL / CANCELAMENTO] - Falha ao aplicar prazo mínimo de 24 horas",
+    "bodyFile": "docs/entrega-2/issues/CT-063-portal-cancelamento.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-066"
+    ],
+    "title": "[BUG] - [PRONTUÁRIO / PERMISSÕES] - Falha ao impedir alteração do prontuário por outro médico",
+    "bodyFile": "docs/entrega-2/issues/CT-066-prontuario-permissoes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-067"
+    ],
+    "title": "[BUG] - [PRONTUÁRIO / ATESTADO] - Falha ao recusar quantidade negativa de dias de atestado",
+    "bodyFile": "docs/entrega-2/issues/CT-067-prontuario-atestado.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-078"
+    ],
+    "title": "[BUG] - [NOTIFICAÇÕES / LEITURA] - Falha ao marcar todas as notificações como lidas",
+    "bodyFile": "docs/entrega-2/issues/CT-078-notificacoes-leitura.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-080"
+    ],
+    "title": "[BUG] - [NOTIFICAÇÕES / LEMBRETES] - Falha ao impedir lembrete de consulta cancelada",
+    "bodyFile": "docs/entrega-2/issues/CT-080-notificacoes-lembretes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-082"
+    ],
+    "title": "[BUG] - [RELATÓRIOS / CONSULTAS] - Falha ao calcular a taxa de faltas conforme RN16",
+    "bodyFile": "docs/entrega-2/issues/CT-082-relatorios-consultas.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-083"
+    ],
+    "title": "[BUG] - [RELATÓRIOS / FINANCEIRO] - Falha ao considerar somente consultas realizadas na receita",
+    "bodyFile": "docs/entrega-2/issues/CT-083-relatorios-financeiro.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-085"
+    ],
+    "title": "[BUG] - [RELATÓRIOS / PERÍODO] - Falha ao limitar o relatório financeiro a um ano",
+    "bodyFile": "docs/entrega-2/issues/CT-085-relatorios-periodo.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-087",
+      "CT-088"
+    ],
+    "title": "[BUG] - [ASSISTENTE / URGÊNCIA] - Falha ao orientar SAMU em mensagens com letras maiúsculas",
+    "bodyFile": "docs/entrega-2/issues/CT-087-assistente-urgencia.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-090"
+    ],
+    "title": "[BUG] - [ASSISTENTE / CONSULTAS] - Falha ao identificar a consulta futura ativa mais próxima",
+    "bodyFile": "docs/entrega-2/issues/CT-090-assistente-consultas.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-091"
+    ],
+    "title": "[BUG] - [RELATÓRIOS / PDF] - Falha ao exibir data e hora da consulta no horário de Brasília",
+    "bodyFile": "docs/entrega-2/issues/CT-091-relatorios-pdf.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-093"
+    ],
+    "title": "[BUG] - [PERFIL / SENHA] - Falha ao exigir senha forte na alteração pelo usuário",
+    "bodyFile": "docs/entrega-2/issues/CT-093-perfil-senha.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-094"
+    ],
+    "title": "[BUG] - [PERFIL / PERMISSÕES] - Falha ao impedir médico de alterar o valor da consulta",
+    "bodyFile": "docs/entrega-2/issues/CT-094-perfil-permissoes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-097"
+    ],
+    "title": "[BUG] - [CONSULTAS / PERMISSÕES] - Falha ao impedir paciente de listar consultas de terceiros",
+    "bodyFile": "docs/entrega-2/issues/CT-097-consultas-permissoes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  },
+  {
+    "ids": [
+      "CT-114"
+    ],
+    "title": "[BUG] - [CONSULTAS / DUPLICIDADE] - Falha ao impedir dois agendamentos simultâneos no mesmo horário",
+    "bodyFile": "docs/entrega-2/issues/CT-114-consultas-duplicidade.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json"
+  }
+]

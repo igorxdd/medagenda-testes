@@ -1,0 +1,52 @@
+{
+  "ambiente": "Docker Desktop/WSL 2, API e MongoDB em containers; JMeter no Windows da mesma máquina",
+  "estado": "Concluído",
+  "versaoDocker": "29.10.1",
+  "versaoDesktop": "Docker Desktop 4.102.0 (247973)",
+  "versaoCompose": "5.8.1",
+  "recursosDocker": {
+    "cpus": 12,
+    "memoriaBytes": 8265539584
+  },
+  "inicioUTC": "2026-12-11T16:47:43.8976656Z",
+  "carga": {
+    "stamp": "docker-20261211-134745",
+    "inicioPreparacaoUTC": "2026-12-11T16:47:45.2942115Z",
+    "estado": "Concluído",
+    "restauracao": "Seed executado imediatamente antes da rodada",
+    "usuarios": 50,
+    "duracaoSegundos": 300,
+    "arquivo": "resultados/carga-docker-20261211-134745.jtl",
+    "relatorio": "relatorios/carga-docker-20261211-134745",
+    "log": "C:\\Users\\igord\\Projects\\medagenda-testes\\.runtime\\jmeter-carga-docker-20261211-134745.log",
+    "inicioUTC": "2026-12-11T16:47:51.8950000+00:00",
+    "fimUTC": "2026-12-11T16:52:54.6204740Z"
+  },
+  "stress": {
+    "stamp": "docker-20261211-135255",
+    "inicioPreparacaoUTC": "2026-12-11T16:52:55.8506066Z",
+    "estado": "Concluído",
+    "restauracao": "Seed executado imediatamente antes da rodada",
+    "usuarios": [
+      50,
+      100,
+      200,
+      400,
+      600,
+      800
+    ],
+    "duracaoSegundos": 900,
+    "arquivo": "resultados/stress-docker-20261211-135255.jtl",
+    "relatorio": "relatorios/stress-docker-20261211-135255",
+    "log": "C:\\Users\\igord\\Projects\\medagenda-testes\\.runtime\\jmeter-stress-docker-20261211-135255.log",
+    "dockerStats": "C:\\Users\\igord\\Projects\\medagenda-testes\\jmeter\\resultados\\docker-stats-docker-20261211-135255.jsonl",
+    "inicioUTC": "2026-12-11T16:53:02.3970000+00:00",
+    "fimUTC": "2026-12-11T17:08:07.3234996Z"
+  },
+  "fimUTC": "2026-12-11T17:08:07.3295001Z",
+  "versoesAplicacao": {
+    "node": "20.20.2",
+    "mongo": "7.0.50",
+    "nginx": "1.27.5"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "arquivo": "carga-statistics.png",
+    "origem": "jmeter/relatorios/carga-20261211-110352/index.html",
+    "instante": "2026-12-11T14:26:20.400Z"
+  },
+  {
+    "arquivo": "stress-statistics.png",
+    "origem": "jmeter/relatorios/stress-20261211-111052/index.html",
+    "instante": "2026-12-11T14:26:20.850Z"
+  },
+  {
+    "arquivo": "stress-responseTimesOverTime.png",
+    "origem": "jmeter/relatorios/stress-20261211-111052/content/pages/OverTime.html#responseTimesOverTime",
+    "instante": "2026-12-11T14:26:21.345Z"
+  },
+  {
+    "arquivo": "stress-responseTimePercentilesOverTime.png",
+    "origem": "jmeter/relatorios/stress-20261211-111052/content/pages/OverTime.html#responseTimePercentilesOverTime",
+    "instante": "2026-12-11T14:26:22.280Z"
+  },
+  {
+    "arquivo": "stress-activeThreadsOverTime.png",
+    "origem": "jmeter/relatorios/stress-20261211-111052/content/pages/OverTime.html#activeThreadsOverTime",
+    "instante": "2026-12-11T14:26:23.203Z"
+  },
+  {
+    "arquivo": "stress-totalTPS.png",
+    "origem": "jmeter/relatorios/stress-20261211-111052/content/pages/Throughput.html#totalTPS",
+    "instante": "2026-12-11T14:26:24.247Z"
+  },
+  {
+    "arquivo": "stress-codesPerSecond.png",
+    "origem": "jmeter/relatorios/stress-20261211-111052/content/pages/Throughput.html#codesPerSecond",
+    "instante": "2026-12-11T14:26:25.166Z"
+  }
+]

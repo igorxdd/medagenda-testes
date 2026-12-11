@@ -1,0 +1,2899 @@
+{
+  "inicio": "2026-12-11T14:27:09.331Z",
+  "fim": "2026-12-11T14:27:12.587Z",
+  "ambiente": "API local; verificacao de autorizacao de acoes e perfis com massa ficticia propria",
+  "resultados": [
+    {
+      "acao": "Criar conta de paciente",
+      "perfil": "ADMIN",
+      "esperado": 201,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:10.242Z",
+      "metodo": "POST",
+      "rota": "/usuarios",
+      "entrada": {
+        "nome": "Conta Paciente Teste",
+        "email": "perm.paciente.1796999230084.3@teste.invalid",
+        "perfil": "PACIENTE",
+        "pacienteId": "6b1c083ef900a1841598c2db"
+      },
+      "status": 201,
+      "resposta": {
+        "nome": "Conta Paciente Teste",
+        "email": "perm.paciente.1796999230084.3@teste.invalid",
+        "perfil": "PACIENTE",
+        "telefone": "",
+        "ativo": true,
+        "crm": "",
+        "especialidade": "",
+        "valorConsulta": 0,
+        "duracaoConsulta": 30,
+        "paciente": "6b1c083ef900a1841598c2db",
+        "_id": "6b1c083ea223ac666cb9f918",
+        "agenda": [],
+        "createdAt": "2026-12-11T14:27:10.165Z",
+        "updatedAt": "2026-12-11T14:27:10.165Z"
+      }
+    },
+    {
+      "acao": "Criar conta de paciente",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Falhou",
+      "hora": "2026-12-11T14:27:10.358Z",
+      "metodo": "POST",
+      "rota": "/usuarios",
+      "entrada": {
+        "nome": "Conta Paciente Teste",
+        "email": "perm.paciente.1796999230254.5@teste.invalid",
+        "perfil": "PACIENTE",
+        "pacienteId": "6b1c083ef900a1841598c2e1"
+      },
+      "status": 201,
+      "resposta": {
+        "nome": "Conta Paciente Teste",
+        "email": "perm.paciente.1796999230254.5@teste.invalid",
+        "perfil": "PACIENTE",
+        "telefone": "",
+        "ativo": true,
+        "crm": "",
+        "especialidade": "",
+        "valorConsulta": 0,
+        "duracaoConsulta": 30,
+        "paciente": "6b1c083ef900a1841598c2e1",
+        "_id": "6b1c083ea223ac666cb9f920",
+        "agenda": [],
+        "createdAt": "2026-12-11T14:27:10.355Z",
+        "updatedAt": "2026-12-11T14:27:10.355Z"
+      }
+    },
+    {
+      "acao": "Criar conta de paciente",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:10.373Z",
+      "metodo": "POST",
+      "rota": "/usuarios",
+      "entrada": {
+        "nome": "Conta Paciente Teste",
+        "email": "perm.paciente.1796999230369.7@teste.invalid",
+        "perfil": "PACIENTE",
+        "pacienteId": "6b1c083ef900a1841598c2e7"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Apenas o administrador pode criar contas"
+      }
+    },
+    {
+      "acao": "Criar conta de paciente",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:10.385Z",
+      "metodo": "POST",
+      "rota": "/usuarios",
+      "entrada": {
+        "nome": "Conta Paciente Teste",
+        "email": "perm.paciente.1796999230382.9@teste.invalid",
+        "perfil": "PACIENTE",
+        "pacienteId": "6b1c083ef900a1841598c2ed"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Apenas o administrador pode criar contas"
+      }
+    },
+    {
+      "acao": "Editar conta",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:10.479Z",
+      "metodo": "PUT",
+      "rota": "/usuarios/6b1c083ef900a1841598c2f3",
+      "entrada": {
+        "nome": "Conta Editada Teste"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ef900a1841598c2f3",
+        "nome": "Conta Editada Teste",
+        "email": "perm.1796999230392.10@teste.invalid",
+        "perfil": "SECRETARIA",
+        "telefone": "",
+        "ativo": true,
+        "crm": "",
+        "especialidade": "",
+        "valorConsulta": 0,
+        "duracaoConsulta": 30,
+        "agenda": [],
+        "createdAt": "2026-12-11T14:27:10.469Z",
+        "updatedAt": "2026-12-11T14:27:10.476Z"
+      }
+    },
+    {
+      "acao": "Editar conta",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:10.557Z",
+      "metodo": "PUT",
+      "rota": "/usuarios/6b1c083ef900a1841598c2f9",
+      "entrada": {
+        "nome": "Conta Editada Teste"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Editar conta",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:10.711Z",
+      "metodo": "PUT",
+      "rota": "/usuarios/6b1c083ef900a1841598c2ff",
+      "entrada": {
+        "nome": "Conta Editada Teste"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Editar conta",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:10.787Z",
+      "metodo": "PUT",
+      "rota": "/usuarios/6b1c083ef900a1841598c305",
+      "entrada": {
+        "nome": "Conta Editada Teste"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Desativar conta",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:10.879Z",
+      "metodo": "PATCH",
+      "rota": "/usuarios/6b1c083ef900a1841598c30b/ativo",
+      "entrada": {
+        "ativo": false
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ef900a1841598c30b",
+        "nome": "Conta Permissoes",
+        "email": "perm.1796999230792.14@teste.invalid",
+        "perfil": "SECRETARIA",
+        "telefone": "",
+        "ativo": false,
+        "crm": "",
+        "especialidade": "",
+        "valorConsulta": 0,
+        "duracaoConsulta": 30,
+        "agenda": [],
+        "createdAt": "2026-12-11T14:27:10.859Z",
+        "updatedAt": "2026-12-11T14:27:10.874Z"
+      }
+    },
+    {
+      "acao": "Desativar conta",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:10.956Z",
+      "metodo": "PATCH",
+      "rota": "/usuarios/6b1c083ef900a1841598c311/ativo",
+      "entrada": {
+        "ativo": false
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Desativar conta",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.069Z",
+      "metodo": "PATCH",
+      "rota": "/usuarios/6b1c083ff900a1841598c317/ativo",
+      "entrada": {
+        "ativo": false
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Desativar conta",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.146Z",
+      "metodo": "PATCH",
+      "rota": "/usuarios/6b1c083ff900a1841598c31d/ativo",
+      "entrada": {
+        "ativo": false
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Redefinir senha de conta",
+      "perfil": "ADMIN",
+      "esperado": 204,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.324Z",
+      "metodo": "POST",
+      "rota": "/usuarios/6b1c083ff900a1841598c323/senha",
+      "entrada": {},
+      "status": 204,
+      "resposta": ""
+    },
+    {
+      "acao": "Redefinir senha de conta",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.403Z",
+      "metodo": "POST",
+      "rota": "/usuarios/6b1c083ff900a1841598c329/senha",
+      "entrada": {},
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Redefinir senha de conta",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.526Z",
+      "metodo": "POST",
+      "rota": "/usuarios/6b1c083ff900a1841598c32f/senha",
+      "entrada": {},
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Redefinir senha de conta",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.605Z",
+      "metodo": "POST",
+      "rota": "/usuarios/6b1c083ff900a1841598c335/senha",
+      "entrada": {},
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Cadastrar ficha",
+      "perfil": "ADMIN",
+      "esperado": 201,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.616Z",
+      "metodo": "POST",
+      "rota": "/pacientes",
+      "entrada": {
+        "nome": "Ficha Teste Permissoes",
+        "cpf": "559.231.633-06",
+        "dataNascimento": "1990-01-01",
+        "telefone": "(83) 99999-9999"
+      },
+      "status": 201,
+      "resposta": {
+        "nome": "Ficha Teste Permissoes",
+        "cpf": "559.231.633-06",
+        "dataNascimento": "1990-01-01T00:00:00.000Z",
+        "sexo": "OUTRO",
+        "telefone": "(83) 99999-9999",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "_id": "6b1c083fa223ac666cb9f93a",
+        "createdAt": "2026-12-11T14:27:11.613Z",
+        "updatedAt": "2026-12-11T14:27:11.613Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Cadastrar ficha",
+      "perfil": "SECRETARIA",
+      "esperado": 201,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.624Z",
+      "metodo": "POST",
+      "rota": "/pacientes",
+      "entrada": {
+        "nome": "Ficha Teste Permissoes",
+        "cpf": "559.231.642-99",
+        "dataNascimento": "1990-01-01",
+        "telefone": "(83) 99999-9999"
+      },
+      "status": 201,
+      "resposta": {
+        "nome": "Ficha Teste Permissoes",
+        "cpf": "559.231.642-99",
+        "dataNascimento": "1990-01-01T00:00:00.000Z",
+        "sexo": "OUTRO",
+        "telefone": "(83) 99999-9999",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "_id": "6b1c083fa223ac666cb9f93c",
+        "createdAt": "2026-12-11T14:27:11.621Z",
+        "updatedAt": "2026-12-11T14:27:11.621Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Cadastrar ficha",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.631Z",
+      "metodo": "POST",
+      "rota": "/pacientes",
+      "entrada": {
+        "nome": "Ficha Teste Permissoes",
+        "cpf": "559.231.652-60",
+        "dataNascimento": "1990-01-01",
+        "telefone": "(83) 99999-9999"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Cadastrar ficha",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.637Z",
+      "metodo": "POST",
+      "rota": "/pacientes",
+      "entrada": {
+        "nome": "Ficha Teste Permissoes",
+        "cpf": "559.231.659-37",
+        "dataNascimento": "1990-01-01",
+        "telefone": "(83) 99999-9999"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Editar ficha",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.649Z",
+      "metodo": "PUT",
+      "rota": "/pacientes/6b1c083ff900a1841598c34b",
+      "entrada": {
+        "nome": "Ficha Editada Teste"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c34b",
+        "nome": "Ficha Editada Teste",
+        "cpf": "559.231.667-47",
+        "dataNascimento": "1990-01-01T00:00:00.000Z",
+        "sexo": "OUTRO",
+        "telefone": "(83) 99999-9999",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-11T14:27:11.642Z",
+        "updatedAt": "2026-12-11T14:27:11.645Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Editar ficha",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.659Z",
+      "metodo": "PUT",
+      "rota": "/pacientes/6b1c083ff900a1841598c351",
+      "entrada": {
+        "nome": "Ficha Editada Teste"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c351",
+        "nome": "Ficha Editada Teste",
+        "cpf": "559.231.679-80",
+        "dataNascimento": "1990-01-01T00:00:00.000Z",
+        "sexo": "OUTRO",
+        "telefone": "(83) 99999-9999",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-11T14:27:11.653Z",
+        "updatedAt": "2026-12-11T14:27:11.656Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Editar ficha",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.667Z",
+      "metodo": "PUT",
+      "rota": "/pacientes/6b1c083ff900a1841598c357",
+      "entrada": {
+        "nome": "Ficha Editada Teste"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Editar ficha",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.681Z",
+      "metodo": "PUT",
+      "rota": "/pacientes/6b1c083ff900a1841598c35d",
+      "entrada": {
+        "nome": "Ficha Editada Teste"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Ver ficha autorizada",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.698Z",
+      "metodo": "GET",
+      "rota": "/pacientes/6b1c083df900a1841598c2d7",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083df900a1841598c2d7",
+        "nome": "Paciente Permissoes Base",
+        "cpf": "559.229.382-82",
+        "dataNascimento": "1990-01-01T00:00:00.000Z",
+        "sexo": "OUTRO",
+        "telefone": "(83) 99999-9999",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-11T14:27:09.388Z",
+        "updatedAt": "2026-12-11T14:27:09.388Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver ficha autorizada",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.711Z",
+      "metodo": "GET",
+      "rota": "/pacientes/6b1c083df900a1841598c2d7",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083df900a1841598c2d7",
+        "nome": "Paciente Permissoes Base",
+        "cpf": "559.229.382-82",
+        "dataNascimento": "1990-01-01T00:00:00.000Z",
+        "sexo": "OUTRO",
+        "telefone": "(83) 99999-9999",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-11T14:27:09.388Z",
+        "updatedAt": "2026-12-11T14:27:09.388Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver ficha autorizada",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.724Z",
+      "metodo": "GET",
+      "rota": "/pacientes/6b1c083df900a1841598c2d7",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083df900a1841598c2d7",
+        "nome": "Paciente Permissoes Base",
+        "cpf": "559.229.382-82",
+        "dataNascimento": "1990-01-01T00:00:00.000Z",
+        "sexo": "OUTRO",
+        "telefone": "(83) 99999-9999",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-11T14:27:09.388Z",
+        "updatedAt": "2026-12-11T14:27:09.388Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver ficha autorizada",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.738Z",
+      "metodo": "GET",
+      "rota": "/pacientes/eu",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083df900a1841598c2d7",
+        "nome": "Paciente Permissoes Base",
+        "cpf": "559.229.382-82",
+        "dataNascimento": "1990-01-01T00:00:00.000Z",
+        "sexo": "OUTRO",
+        "telefone": "(83) 99999-9999",
+        "email": "",
+        "convenio": "Particular",
+        "carteirinha": "",
+        "alergias": "",
+        "observacoes": "",
+        "createdAt": "2026-12-11T14:27:09.388Z",
+        "updatedAt": "2026-12-11T14:27:09.388Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver consulta autorizada",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.753Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c083ff900a1841598c37b",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c37b",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "AGENDADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.745Z",
+        "updatedAt": "2026-12-11T14:27:11.745Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver consulta autorizada",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.764Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c083ff900a1841598c381",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c381",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "AGENDADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.758Z",
+        "updatedAt": "2026-12-11T14:27:11.758Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver consulta autorizada",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.775Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c083ff900a1841598c387",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c387",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "AGENDADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.768Z",
+        "updatedAt": "2026-12-11T14:27:11.768Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver consulta autorizada",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.784Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c083ff900a1841598c38d",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c38d",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "AGENDADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.778Z",
+        "updatedAt": "2026-12-11T14:27:11.778Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Agendar consulta",
+      "perfil": "ADMIN",
+      "esperado": 201,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.802Z",
+      "metodo": "POST",
+      "rota": "/consultas",
+      "entrada": {
+        "pacienteId": "6b1c083df900a1841598c2d7",
+        "medicoId": "6b1c0469012b0d61b5e5136c",
+        "inicio": "2027-03-22T17:00:00.000Z"
+      },
+      "status": 201,
+      "resposta": {
+        "_id": "6b1c083fa223ac666cb9f955",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "AGENDADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "criadaPor": "6b1c0469012b0d61b5e5136a",
+        "motivoCancelamento": "",
+        "prontuario": null,
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.794Z",
+        "updatedAt": "2026-12-11T14:27:11.794Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Agendar consulta",
+      "perfil": "SECRETARIA",
+      "esperado": 201,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.819Z",
+      "metodo": "POST",
+      "rota": "/consultas",
+      "entrada": {
+        "pacienteId": "6b1c083df900a1841598c2d7",
+        "medicoId": "6b1c0469012b0d61b5e5136c",
+        "inicio": "2027-03-22T17:00:00.000Z"
+      },
+      "status": 201,
+      "resposta": {
+        "_id": "6b1c083fa223ac666cb9f966",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "AGENDADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "criadaPor": "6b1c0469012b0d61b5e51372",
+        "motivoCancelamento": "",
+        "prontuario": null,
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.812Z",
+        "updatedAt": "2026-12-11T14:27:11.812Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Agendar consulta",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.831Z",
+      "metodo": "POST",
+      "rota": "/consultas",
+      "entrada": {
+        "pacienteId": "6b1c083df900a1841598c2d7",
+        "medicoId": "6b1c0469012b0d61b5e5136c",
+        "inicio": "2027-03-22T17:00:00.000Z"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Agendar consulta",
+      "perfil": "PACIENTE",
+      "esperado": 201,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.855Z",
+      "metodo": "POST",
+      "rota": "/consultas",
+      "entrada": {
+        "pacienteId": "6b1c083df900a1841598c2d7",
+        "medicoId": "6b1c0469012b0d61b5e5136c",
+        "inicio": "2027-03-22T17:00:00.000Z"
+      },
+      "status": 201,
+      "resposta": {
+        "_id": "6b1c083fa223ac666cb9f977",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "AGENDADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "criadaPor": "6b1c083df900a1841598c2d9",
+        "motivoCancelamento": "",
+        "prontuario": null,
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.843Z",
+        "updatedAt": "2026-12-11T14:27:11.843Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Confirmar consulta",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.875Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3a3/confirmar",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c3a3",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "CONFIRMADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.860Z",
+        "updatedAt": "2026-12-11T14:27:11.868Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Confirmar consulta",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.891Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3a9/confirmar",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c3a9",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "CONFIRMADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.879Z",
+        "updatedAt": "2026-12-11T14:27:11.885Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Confirmar consulta",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.899Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3af/confirmar",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Confirmar consulta",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.908Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3b5/confirmar",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Registrar falta",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.920Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3bb/falta",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c3bb",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-11T13:27:11.911Z",
+        "fim": "2026-12-11T13:57:11.911Z",
+        "tipo": "PRIMEIRA",
+        "status": "FALTOU",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.912Z",
+        "updatedAt": "2026-12-11T14:27:11.918Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Registrar falta",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.932Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3c1/falta",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c3c1",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-11T13:27:11.923Z",
+        "fim": "2026-12-11T13:57:11.923Z",
+        "tipo": "PRIMEIRA",
+        "status": "FALTOU",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.924Z",
+        "updatedAt": "2026-12-11T14:27:11.929Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Registrar falta",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.940Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3c7/falta",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Registrar falta",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.947Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3cd/falta",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Cancelar consulta",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.964Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3d3/cancelar",
+      "entrada": {
+        "motivo": "Teste de permissao"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c3d3",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "CANCELADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "Teste de permissao",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.951Z",
+        "updatedAt": "2026-12-11T14:27:11.957Z",
+        "__v": 0,
+        "canceladaPor": "6b1c0469012b0d61b5e5136a"
+      }
+    },
+    {
+      "acao": "Cancelar consulta",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.980Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3d9/cancelar",
+      "entrada": {
+        "motivo": "Teste de permissao"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c3d9",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "CANCELADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "Teste de permissao",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.968Z",
+        "updatedAt": "2026-12-11T14:27:11.974Z",
+        "__v": 0,
+        "canceladaPor": "6b1c0469012b0d61b5e51372"
+      }
+    },
+    {
+      "acao": "Cancelar consulta",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:11.989Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3df/cancelar",
+      "entrada": {
+        "motivo": "Teste de permissao"
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Cancelar consulta",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.006Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c083ff900a1841598c3e5/cancelar",
+      "entrada": {
+        "motivo": "Teste de permissao"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083ff900a1841598c3e5",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2027-03-22T17:00:00.000Z",
+        "fim": "2027-03-22T17:30:00.000Z",
+        "tipo": "PRIMEIRA",
+        "status": "CANCELADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "Teste de permissao",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:11.993Z",
+        "updatedAt": "2026-12-11T14:27:12.000Z",
+        "__v": 0,
+        "canceladaPor": "6b1c083df900a1841598c2d9"
+      }
+    },
+    {
+      "acao": "Iniciar atendimento",
+      "perfil": "ADMIN",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.014Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c0840f900a1841598c3eb/iniciar",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Iniciar atendimento",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.023Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c0840f900a1841598c3f1/iniciar",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Iniciar atendimento",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.034Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c0840f900a1841598c3f7/iniciar",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0840f900a1841598c3f7",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-11T13:27:12.027Z",
+        "fim": "2026-12-11T13:57:12.027Z",
+        "tipo": "PRIMEIRA",
+        "status": "EM_ATENDIMENTO",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:12.027Z",
+        "updatedAt": "2026-12-11T14:27:12.033Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Iniciar atendimento",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.042Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c0840f900a1841598c3fd/iniciar",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Finalizar atendimento",
+      "perfil": "ADMIN",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.050Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c0840f900a1841598c403/finalizar",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Finalizar atendimento",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.057Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c0840f900a1841598c409/finalizar",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Finalizar atendimento",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.074Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c0840f900a1841598c40f/finalizar",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0840f900a1841598c40f",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-11T13:27:12.061Z",
+        "fim": "2026-12-11T13:57:12.061Z",
+        "tipo": "PRIMEIRA",
+        "status": "REALIZADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:12.061Z",
+        "updatedAt": "2026-12-11T14:27:12.067Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Finalizar atendimento",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.082Z",
+      "metodo": "PATCH",
+      "rota": "/consultas/6b1c0840f900a1841598c415/finalizar",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Registrar prontuario",
+      "perfil": "ADMIN",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.090Z",
+      "metodo": "PUT",
+      "rota": "/consultas/6b1c0840f900a1841598c41b/prontuario",
+      "entrada": {
+        "diagnostico": "Teste ficticio",
+        "atestadoDias": 0
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Registrar prontuario",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.099Z",
+      "metodo": "PUT",
+      "rota": "/consultas/6b1c0840f900a1841598c421/prontuario",
+      "entrada": {
+        "diagnostico": "Teste ficticio",
+        "atestadoDias": 0
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Registrar prontuario",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.114Z",
+      "metodo": "PUT",
+      "rota": "/consultas/6b1c0840f900a1841598c427/prontuario",
+      "entrada": {
+        "diagnostico": "Teste ficticio",
+        "atestadoDias": 0
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0840f900a1841598c427",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-11T13:27:12.102Z",
+        "fim": "2026-12-11T13:57:12.102Z",
+        "tipo": "PRIMEIRA",
+        "status": "EM_ATENDIMENTO",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "queixa": "",
+          "anamnese": "",
+          "diagnostico": "Teste ficticio",
+          "conduta": "",
+          "prescricao": [],
+          "atestadoDias": 0,
+          "registradoPor": "6b1c0469012b0d61b5e5136c",
+          "registradoEm": "2026-12-11T14:27:12.110Z"
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:12.103Z",
+        "updatedAt": "2026-12-11T14:27:12.111Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Registrar prontuario",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.124Z",
+      "metodo": "PUT",
+      "rota": "/consultas/6b1c0840f900a1841598c42d/prontuario",
+      "entrada": {
+        "diagnostico": "Teste ficticio",
+        "atestadoDias": 0
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Ver prontuario",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.137Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c433",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0840f900a1841598c433",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-11T13:27:12.128Z",
+        "fim": "2026-12-11T13:57:12.128Z",
+        "tipo": "PRIMEIRA",
+        "status": "REALIZADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:12.128Z",
+        "updatedAt": "2026-12-11T14:27:12.128Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver prontuario",
+      "perfil": "SECRETARIA",
+      "esperado": "403 ou dados administrativos sem prontuario",
+      "situacao": "Falhou",
+      "hora": "2026-12-11T14:27:12.150Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c439",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0840f900a1841598c439",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-11T13:27:12.142Z",
+        "fim": "2026-12-11T13:57:12.142Z",
+        "tipo": "PRIMEIRA",
+        "status": "REALIZADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:12.143Z",
+        "updatedAt": "2026-12-11T14:27:12.143Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver prontuario",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.164Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c43f",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0840f900a1841598c43f",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-11T13:27:12.154Z",
+        "fim": "2026-12-11T13:57:12.154Z",
+        "tipo": "PRIMEIRA",
+        "status": "REALIZADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:12.156Z",
+        "updatedAt": "2026-12-11T14:27:12.156Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Ver prontuario",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.175Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c445",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0840f900a1841598c445",
+        "paciente": {
+          "_id": "6b1c083df900a1841598c2d7",
+          "nome": "Paciente Permissoes Base",
+          "cpf": "559.229.382-82",
+          "dataNascimento": "1990-01-01T00:00:00.000Z",
+          "telefone": "(83) 99999-9999",
+          "convenio": "Particular",
+          "alergias": ""
+        },
+        "medico": {
+          "_id": "6b1c0469012b0d61b5e5136c",
+          "nome": "Dra. Helena Costa",
+          "crm": "CRM/PB 10234",
+          "especialidade": "Clínica Geral"
+        },
+        "inicio": "2026-12-11T13:27:12.167Z",
+        "fim": "2026-12-11T13:57:12.167Z",
+        "tipo": "PRIMEIRA",
+        "status": "REALIZADA",
+        "motivo": "",
+        "valor": 200,
+        "convenio": "Particular",
+        "motivoCancelamento": "",
+        "prontuario": {
+          "diagnostico": "Teste ficticio",
+          "prescricao": [
+            {
+              "medicamento": "Ficticio",
+              "posologia": "Teste"
+            }
+          ],
+          "atestadoDias": 2
+        },
+        "lembreteEnviado": false,
+        "createdAt": "2026-12-11T14:27:12.167Z",
+        "updatedAt": "2026-12-11T14:27:12.167Z",
+        "__v": 0
+      }
+    },
+    {
+      "acao": "Baixar comprovante PDF",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.194Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c44b/comprovante.pdf",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "tipo": "application/pdf",
+        "bytes": 2211
+      }
+    },
+    {
+      "acao": "Baixar comprovante PDF",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.203Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c451/comprovante.pdf",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Documentos clínicos são restritos ao médico e ao paciente"
+      }
+    },
+    {
+      "acao": "Baixar comprovante PDF",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.231Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c457/comprovante.pdf",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "tipo": "application/pdf",
+        "bytes": 2210
+      }
+    },
+    {
+      "acao": "Baixar comprovante PDF",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.253Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c45d/comprovante.pdf",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "tipo": "application/pdf",
+        "bytes": 2211
+      }
+    },
+    {
+      "acao": "Baixar receita PDF",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.278Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c463/receita.pdf",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "tipo": "application/pdf",
+        "bytes": 2139
+      }
+    },
+    {
+      "acao": "Baixar receita PDF",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.289Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c469/receita.pdf",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Documentos clínicos são restritos ao médico e ao paciente"
+      }
+    },
+    {
+      "acao": "Baixar receita PDF",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.313Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c46f/receita.pdf",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "tipo": "application/pdf",
+        "bytes": 2138
+      }
+    },
+    {
+      "acao": "Baixar receita PDF",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.332Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c475/receita.pdf",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "tipo": "application/pdf",
+        "bytes": 2139
+      }
+    },
+    {
+      "acao": "Baixar atestado PDF",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.355Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c47b/atestado.pdf",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "tipo": "application/pdf",
+        "bytes": 2314
+      }
+    },
+    {
+      "acao": "Baixar atestado PDF",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.364Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c481/atestado.pdf",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Documentos clínicos são restritos ao médico e ao paciente"
+      }
+    },
+    {
+      "acao": "Baixar atestado PDF",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.383Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c487/atestado.pdf",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "tipo": "application/pdf",
+        "bytes": 2314
+      }
+    },
+    {
+      "acao": "Baixar atestado PDF",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.401Z",
+      "metodo": "GET",
+      "rota": "/consultas/6b1c0840f900a1841598c48d/atestado.pdf",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "tipo": "application/pdf",
+        "bytes": 2315
+      }
+    },
+    {
+      "acao": "Relatorio de consultas",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.410Z",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas?inicio=2026-01-01&fim=2026-01-02",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-01-01",
+          "fim": "2026-01-02"
+        },
+        "total": 0,
+        "porStatus": {
+          "AGENDADA": 0,
+          "CONFIRMADA": 0,
+          "EM_ATENDIMENTO": 0,
+          "REALIZADA": 0,
+          "CANCELADA": 0,
+          "FALTOU": 0
+        },
+        "taxaFaltas": 0,
+        "taxaCancelamento": 0,
+        "porMedico": [],
+        "consultas": []
+      }
+    },
+    {
+      "acao": "Relatorio de consultas",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.417Z",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas?inicio=2026-01-01&fim=2026-01-02",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-01-01",
+          "fim": "2026-01-02"
+        },
+        "total": 0,
+        "porStatus": {
+          "AGENDADA": 0,
+          "CONFIRMADA": 0,
+          "EM_ATENDIMENTO": 0,
+          "REALIZADA": 0,
+          "CANCELADA": 0,
+          "FALTOU": 0
+        },
+        "taxaFaltas": 0,
+        "taxaCancelamento": 0,
+        "porMedico": [],
+        "consultas": []
+      }
+    },
+    {
+      "acao": "Relatorio de consultas",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.424Z",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas?inicio=2026-01-01&fim=2026-01-02",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-01-01",
+          "fim": "2026-01-02"
+        },
+        "total": 0,
+        "porStatus": {
+          "AGENDADA": 0,
+          "CONFIRMADA": 0,
+          "EM_ATENDIMENTO": 0,
+          "REALIZADA": 0,
+          "CANCELADA": 0,
+          "FALTOU": 0
+        },
+        "taxaFaltas": 0,
+        "taxaCancelamento": 0,
+        "porMedico": [],
+        "consultas": []
+      }
+    },
+    {
+      "acao": "Relatorio de consultas",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.429Z",
+      "metodo": "GET",
+      "rota": "/relatorios/consultas?inicio=2026-01-01&fim=2026-01-02",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Relatorio financeiro",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.436Z",
+      "metodo": "GET",
+      "rota": "/relatorios/financeiro?inicio=2026-01-01&fim=2026-01-02",
+      "entrada": null,
+      "status": 200,
+      "resposta": {
+        "periodo": {
+          "inicio": "2026-01-01",
+          "fim": "2026-01-02"
+        },
+        "receita": 0,
+        "atendimentos": 0,
+        "ticketMedio": 0,
+        "porMedico": [],
+        "porConvenio": []
+      }
+    },
+    {
+      "acao": "Relatorio financeiro",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.442Z",
+      "metodo": "GET",
+      "rota": "/relatorios/financeiro?inicio=2026-01-01&fim=2026-01-02",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Relatorio financeiro",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.448Z",
+      "metodo": "GET",
+      "rota": "/relatorios/financeiro?inicio=2026-01-01&fim=2026-01-02",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Relatorio financeiro",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.453Z",
+      "metodo": "GET",
+      "rota": "/relatorios/financeiro?inicio=2026-01-01&fim=2026-01-02",
+      "entrada": null,
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Editar proprio nome e telefone",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.465Z",
+      "metodo": "PUT",
+      "rota": "/perfil",
+      "entrada": {
+        "nome": "Administrador do Sistema",
+        "telefone": "(83) 3333-0000"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0469012b0d61b5e5136a",
+        "nome": "Administrador do Sistema",
+        "email": "admin@medagenda.dev",
+        "perfil": "ADMIN",
+        "telefone": "(83) 3333-0000",
+        "ativo": true,
+        "crm": "",
+        "especialidade": "",
+        "valorConsulta": 0,
+        "duracaoConsulta": 30,
+        "agenda": [],
+        "createdAt": "2026-12-11T14:10:49.513Z",
+        "updatedAt": "2026-12-11T14:10:49.513Z"
+      }
+    },
+    {
+      "acao": "Editar proprio nome e telefone",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.476Z",
+      "metodo": "PUT",
+      "rota": "/perfil",
+      "entrada": {
+        "nome": "Joana Lima",
+        "telefone": "(83) 98822-3001"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0469012b0d61b5e51372",
+        "nome": "Joana Lima",
+        "email": "joana.lima@medagenda.dev",
+        "perfil": "SECRETARIA",
+        "telefone": "(83) 98822-3001",
+        "ativo": true,
+        "crm": "",
+        "especialidade": "",
+        "valorConsulta": 0,
+        "duracaoConsulta": 30,
+        "agenda": [],
+        "createdAt": "2026-12-11T14:10:49.657Z",
+        "updatedAt": "2026-12-11T14:10:49.657Z"
+      }
+    },
+    {
+      "acao": "Editar proprio nome e telefone",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.487Z",
+      "metodo": "PUT",
+      "rota": "/perfil",
+      "entrada": {
+        "nome": "Dra. Helena Costa",
+        "telefone": "(83) 98811-2001"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0469012b0d61b5e5136c",
+        "nome": "Dra. Helena Costa",
+        "email": "helena.costa@medagenda.dev",
+        "perfil": "MEDICO",
+        "telefone": "(83) 98811-2001",
+        "ativo": true,
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral",
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ],
+        "createdAt": "2026-12-11T14:10:49.585Z",
+        "updatedAt": "2026-12-11T14:10:49.585Z"
+      }
+    },
+    {
+      "acao": "Editar proprio nome e telefone",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.500Z",
+      "metodo": "PUT",
+      "rota": "/perfil",
+      "entrada": {
+        "nome": "Paciente Permissoes Base",
+        "telefone": "(83) 99999-9999"
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c083df900a1841598c2d9",
+        "nome": "Paciente Permissoes Base",
+        "email": "perm.base.1796999229393@teste.invalid",
+        "perfil": "PACIENTE",
+        "telefone": "(83) 99999-9999",
+        "ativo": true,
+        "crm": "",
+        "especialidade": "",
+        "valorConsulta": 0,
+        "duracaoConsulta": 30,
+        "paciente": "6b1c083df900a1841598c2d7",
+        "agenda": [],
+        "createdAt": "2026-12-11T14:27:09.470Z",
+        "updatedAt": "2026-12-11T14:27:12.498Z"
+      }
+    },
+    {
+      "acao": "Alterar dados administrativos do medico",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.509Z",
+      "metodo": "PUT",
+      "rota": "/usuarios/6b1c0469012b0d61b5e5136c",
+      "entrada": {
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "crm": "CRM/PB 10234",
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      "status": 200,
+      "resposta": {
+        "_id": "6b1c0469012b0d61b5e5136c",
+        "nome": "Dra. Helena Costa",
+        "email": "helena.costa@medagenda.dev",
+        "perfil": "MEDICO",
+        "telefone": "(83) 98811-2001",
+        "ativo": true,
+        "crm": "CRM/PB 10234",
+        "especialidade": "Clínica Geral",
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ],
+        "createdAt": "2026-12-11T14:10:49.585Z",
+        "updatedAt": "2026-12-11T14:10:49.585Z"
+      }
+    },
+    {
+      "acao": "Alterar dados administrativos do medico",
+      "perfil": "SECRETARIA",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.516Z",
+      "metodo": "PUT",
+      "rota": "/usuarios/6b1c0469012b0d61b5e5136c",
+      "entrada": {
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "crm": "CRM/PB 10234",
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Alterar dados administrativos do medico",
+      "perfil": "MEDICO",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.521Z",
+      "metodo": "PUT",
+      "rota": "/usuarios/6b1c0469012b0d61b5e5136c",
+      "entrada": {
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "crm": "CRM/PB 10234",
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Alterar dados administrativos do medico",
+      "perfil": "PACIENTE",
+      "esperado": 403,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.527Z",
+      "metodo": "PUT",
+      "rota": "/usuarios/6b1c0469012b0d61b5e5136c",
+      "entrada": {
+        "valorConsulta": 200,
+        "duracaoConsulta": 30,
+        "crm": "CRM/PB 10234",
+        "agenda": [
+          {
+            "diaSemana": 1,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 1,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 2,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 3,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 4,
+            "inicio": "14:00",
+            "fim": "18:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "08:00",
+            "fim": "12:00"
+          },
+          {
+            "diaSemana": 5,
+            "inicio": "14:00",
+            "fim": "18:00"
+          }
+        ]
+      },
+      "status": 403,
+      "resposta": {
+        "erro": "Você não tem permissão para esta ação"
+      }
+    },
+    {
+      "acao": "Consultar notificacoes",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.534Z",
+      "metodo": "GET",
+      "rota": "/notificacoes",
+      "entrada": null,
+      "status": 200,
+      "resposta": [
+        {
+          "_id": "6b1c0469012b0d61b5e5146f",
+          "usuario": "6b1c0469012b0d61b5e5136a",
+          "tipo": "INFO",
+          "titulo": "Sistema pronto",
+          "mensagem": "Dados de demonstração carregados.",
+          "lida": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T14:10:49.837Z",
+          "updatedAt": "2026-12-11T14:10:49.837Z"
+        }
+      ]
+    },
+    {
+      "acao": "Consultar notificacoes",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.540Z",
+      "metodo": "GET",
+      "rota": "/notificacoes",
+      "entrada": null,
+      "status": 200,
+      "resposta": [
+        {
+          "_id": "6b1c0469012b0d61b5e5146e",
+          "usuario": "6b1c0469012b0d61b5e51372",
+          "tipo": "INFO",
+          "titulo": "Bem-vinda ao MedAgenda",
+          "mensagem": "Confirme as consultas das próximas 48 horas.",
+          "lida": false,
+          "__v": 0,
+          "createdAt": "2026-12-11T14:10:49.837Z",
+          "updatedAt": "2026-12-11T14:10:49.837Z"
+        }
+      ]
+    },
+    {
+      "acao": "Consultar notificacoes",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.547Z",
+      "metodo": "GET",
+      "rota": "/notificacoes",
+      "entrada": null,
+      "status": 200,
+      "resposta": [
+        {
+          "_id": "6b1c0469012b0d61b5e5146d",
+          "usuario": "6b1c0469012b0d61b5e5136c",
+          "tipo": "CONSULTA",
+          "titulo": "Agenda de hoje",
+          "mensagem": "Confira os pacientes do dia.",
+          "lida": false,
+          "__v": 0,
+          "createdAt": "2026-12-11T14:10:49.837Z",
+          "updatedAt": "2026-12-11T14:10:49.837Z"
+        }
+      ]
+    },
+    {
+      "acao": "Consultar notificacoes",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.553Z",
+      "metodo": "GET",
+      "rota": "/notificacoes",
+      "entrada": null,
+      "status": 200,
+      "resposta": []
+    },
+    {
+      "acao": "Consultar conversa do assistente",
+      "perfil": "ADMIN",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.560Z",
+      "metodo": "GET",
+      "rota": "/chat",
+      "entrada": null,
+      "status": 200,
+      "resposta": []
+    },
+    {
+      "acao": "Consultar conversa do assistente",
+      "perfil": "SECRETARIA",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.566Z",
+      "metodo": "GET",
+      "rota": "/chat",
+      "entrada": null,
+      "status": 200,
+      "resposta": []
+    },
+    {
+      "acao": "Consultar conversa do assistente",
+      "perfil": "MEDICO",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.573Z",
+      "metodo": "GET",
+      "rota": "/chat",
+      "entrada": null,
+      "status": 200,
+      "resposta": []
+    },
+    {
+      "acao": "Consultar conversa do assistente",
+      "perfil": "PACIENTE",
+      "esperado": 200,
+      "situacao": "Passou",
+      "hora": "2026-12-11T14:27:12.579Z",
+      "metodo": "GET",
+      "rota": "/chat",
+      "entrada": null,
+      "status": 200,
+      "resposta": []
+    }
+  ]
+}

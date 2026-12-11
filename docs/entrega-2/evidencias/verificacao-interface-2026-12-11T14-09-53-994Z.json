@@ -1,0 +1,306 @@
+{
+    "inicio":  "2026-12-11T14:09:53.994Z",
+    "fim":  "2026-12-11T14:10:10.957Z",
+    "via":  "Navegadores de teste headless; não substitui inspeção visual nem sessão manual de teclado.",
+    "registros":  [
+                      {
+                          "instante":  "2026-12-11T14:09:54.668Z",
+                          "navegador":  "Chrome for Testing",
+                          "versao":  "160.0.8195.19",
+                          "width":  1280,
+                          "tela":  "/login",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/chrome-1280-login.png"
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:55.358Z",
+                          "navegador":  "Chrome for Testing",
+                          "versao":  "160.0.8195.19",
+                          "width":  1280,
+                          "tela":  "/consultas/nova",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/chrome-1280-nova.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:55.788Z",
+                          "navegador":  "Chrome for Testing",
+                          "versao":  "160.0.8195.19",
+                          "width":  1280,
+                          "tela":  "/notificacoes",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/chrome-1280-notificacoes.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:56.314Z",
+                          "navegador":  "Chrome for Testing",
+                          "versao":  "160.0.8195.19",
+                          "width":  1280,
+                          "tela":  "/assistente",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/chrome-1280-assistente.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:56.471Z",
+                          "navegador":  "Chrome for Testing",
+                          "width":  1280,
+                          "mensagem":  "falta de ar",
+                          "status":  201,
+                          "resposta":  "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência."
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:56.554Z",
+                          "navegador":  "Chrome for Testing",
+                          "width":  1280,
+                          "mensagem":  "FALTA DE AR",
+                          "status":  201,
+                          "resposta":  "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios."
+                      },
+                      {
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/bug-urgencia-maiusculas.png"
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:56.704Z",
+                          "navegador":  "Chrome for Testing",
+                          "width":  1280,
+                          "mensagem":  "Quando é minha próxima consulta?",
+                          "status":  201,
+                          "resposta":  "Sua próxima consulta é em 23/12/2026, 14:30, com Dra. Helena Costa (Clínica Geral). Status: agendada."
+                      },
+                      {
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/bug-proxima-consulta-assistente.png"
+                      },
+                      {
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/comparacao-proximas-consultas.png"
+                      },
+                      {
+                          "id":  "CT-010",
+                          "situacao":  "Passou",
+                          "navegador":  "Chrome for Testing",
+                          "teste":  "Sair e tentar abrir consultas redireciona ao login."
+                      },
+                      {
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/agenda-do-dia.png"
+                      },
+                      {
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/bug-relatorio-mesmo-dia.png"
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:58.046Z",
+                          "navegador":  "Chrome for Testing",
+                          "versao":  "160.0.8195.19",
+                          "width":  390,
+                          "tela":  "/login",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/chrome-390-login.png"
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:58.597Z",
+                          "navegador":  "Chrome for Testing",
+                          "versao":  "160.0.8195.19",
+                          "width":  390,
+                          "tela":  "/consultas/nova",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/chrome-390-nova.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:58.996Z",
+                          "navegador":  "Chrome for Testing",
+                          "versao":  "160.0.8195.19",
+                          "width":  390,
+                          "tela":  "/notificacoes",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/chrome-390-notificacoes.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:09:59.437Z",
+                          "navegador":  "Chrome for Testing",
+                          "versao":  "160.0.8195.19",
+                          "width":  390,
+                          "tela":  "/assistente",
+                          "violacoes":  [
+                                            {
+                                                "id":  "scrollable-region-focusable",
+                                                "impact":  "serious",
+                                                "description":  "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+                                                "helpUrl":  "https://dequeuniversity.com/rules/axe/4.11/scrollable-region-focusable?application=playwright",
+                                                "nodes":  [
+                                                              {
+                                                                  "html":  "\u003cdiv class=\"chat-mensagens\" aria-live=\"polite\"\u003e",
+                                                                  "target":  [
+                                                                                 ".chat-mensagens"
+                                                                             ],
+                                                                  "failureSummary":  "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+                                                              }
+                                                          ]
+                                            }
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/chrome-390-assistente.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:10:02.387Z",
+                          "navegador":  "Firefox",
+                          "versao":  "162.0",
+                          "width":  1280,
+                          "tela":  "/login",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/firefox-1280-login.png"
+                      },
+                      {
+                          "instante":  "2026-12-11T14:10:03.980Z",
+                          "navegador":  "Firefox",
+                          "versao":  "162.0",
+                          "width":  1280,
+                          "tela":  "/consultas/nova",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/firefox-1280-nova.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:10:04.882Z",
+                          "navegador":  "Firefox",
+                          "versao":  "162.0",
+                          "width":  1280,
+                          "tela":  "/notificacoes",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/firefox-1280-notificacoes.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:10:05.853Z",
+                          "navegador":  "Firefox",
+                          "versao":  "162.0",
+                          "width":  1280,
+                          "tela":  "/assistente",
+                          "violacoes":  [
+                                            {
+                                                "id":  "scrollable-region-focusable",
+                                                "impact":  "serious",
+                                                "description":  "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+                                                "helpUrl":  "https://dequeuniversity.com/rules/axe/4.11/scrollable-region-focusable?application=playwright",
+                                                "nodes":  [
+                                                              {
+                                                                  "html":  "\u003cdiv class=\"chat-mensagens\" aria-live=\"polite\"\u003e",
+                                                                  "target":  [
+                                                                                 ".chat-mensagens"
+                                                                             ],
+                                                                  "failureSummary":  "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+                                                              }
+                                                          ]
+                                            }
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/firefox-1280-assistente.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:10:07.130Z",
+                          "navegador":  "Firefox",
+                          "versao":  "162.0",
+                          "width":  390,
+                          "tela":  "/login",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/firefox-390-login.png"
+                      },
+                      {
+                          "instante":  "2026-12-11T14:10:08.326Z",
+                          "navegador":  "Firefox",
+                          "versao":  "162.0",
+                          "width":  390,
+                          "tela":  "/consultas/nova",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/firefox-390-nova.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:10:09.296Z",
+                          "navegador":  "Firefox",
+                          "versao":  "162.0",
+                          "width":  390,
+                          "tela":  "/notificacoes",
+                          "violacoes":  [
+
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/firefox-390-notificacoes.png",
+                          "errosJS":  [
+
+                                      ]
+                      },
+                      {
+                          "instante":  "2026-12-11T14:10:10.274Z",
+                          "navegador":  "Firefox",
+                          "versao":  "162.0",
+                          "width":  390,
+                          "tela":  "/assistente",
+                          "violacoes":  [
+                                            {
+                                                "id":  "scrollable-region-focusable",
+                                                "impact":  "serious",
+                                                "description":  "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+                                                "helpUrl":  "https://dequeuniversity.com/rules/axe/4.11/scrollable-region-focusable?application=playwright",
+                                                "nodes":  [
+                                                              {
+                                                                  "html":  "\u003cdiv class=\"chat-mensagens\" aria-live=\"polite\"\u003e",
+                                                                  "target":  [
+                                                                                 ".chat-mensagens"
+                                                                             ],
+                                                                  "failureSummary":  "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+                                                              }
+                                                          ]
+                                            }
+                                        ],
+                          "evidencia":  "interface/2026-12-11T14-09-53-994Z/firefox-390-assistente.png",
+                          "errosJS":  [
+
+                                      ]
+                      }
+                  ]
+}

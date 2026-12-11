@@ -1,0 +1,300 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796997776078,106,01 Login,200,OK,Usuários da clínica 1-1,text,true,,866,268,3,3,http://127.0.0.1:3000/api/auth/login,106,0,26
+1796997777051,81,01 Login,200,OK,Usuários da clínica 1-2,text,true,,851,278,5,5,http://127.0.0.1:3000/api/auth/login,81,0,1
+1796997777387,15,02 Painel inicial,200,OK,Usuários da clínica 1-1,text,true,,5235,447,5,5,http://127.0.0.1:3000/api/dashboard,15,0,0
+1796997778293,71,01 Login,200,OK,Usuários da clínica 1-3,text,true,,1358,276,7,7,http://127.0.0.1:3000/api/auth/login,71,0,1
+1796997778592,70,01 Login,200,OK,Usuários da clínica 1-6,text,true,,866,268,7,7,http://127.0.0.1:3000/api/auth/login,70,0,1
+1796997779021,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-1,text,true,,280,459,8,8,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997779154,70,01 Login,200,OK,Usuários da clínica 1-4,text,true,,979,277,8,8,http://127.0.0.1:3000/api/auth/login,70,0,1
+1796997779190,44,02 Painel inicial,200,OK,Usuários da clínica 1-2,text,true,,5127,435,8,8,http://127.0.0.1:3000/api/dashboard,44,0,0
+1796997779528,70,01 Login,200,OK,Usuários da clínica 1-5,text,true,,925,271,9,9,http://127.0.0.1:3000/api/auth/login,70,0,1
+1796997779827,13,02 Painel inicial,200,OK,Usuários da clínica 1-6,text,true,,5235,447,9,9,http://127.0.0.1:3000/api/dashboard,13,0,0
+1796997780010,13,02 Painel inicial,200,OK,Usuários da clínica 1-3,text,true,,6829,439,10,10,http://127.0.0.1:3000/api/dashboard,13,0,0
+1796997780341,71,01 Login,200,OK,Usuários da clínica 1-8,text,true,,1358,276,10,10,http://127.0.0.1:3000/api/auth/login,71,0,1
+1796997780580,71,01 Login,200,OK,Usuários da clínica 1-7,text,true,,851,278,11,11,http://127.0.0.1:3000/api/auth/login,70,0,2
+1796997780798,71,01 Login,200,OK,Usuários da clínica 1-9,text,true,,979,277,11,11,http://127.0.0.1:3000/api/auth/login,71,0,1
+1796997781199,5,04 Médicos ativos,200,OK,Usuários da clínica 1-1,text,true,,1473,445,12,12,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997781227,71,01 Login,200,OK,Usuários da clínica 1-10,text,true,,925,271,12,12,http://127.0.0.1:3000/api/auth/login,71,0,2
+1796997781524,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-6,text,true,,280,459,12,12,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997781722,11,02 Painel inicial,200,OK,Usuários da clínica 1-5,text,true,,5019,471,12,12,http://127.0.0.1:3000/api/dashboard,11,0,0
+1796997782180,9,02 Painel inicial,200,OK,Usuários da clínica 1-4,text,true,,2139,439,13,13,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997782187,5,03 Notificações não lidas,200,OK,Usuários da clínica 1-2,text,true,,280,447,13,13,http://127.0.0.1:3000/api/notificacoes/contagem,5,0,0
+1796997782351,69,01 Login,200,OK,Usuários da clínica 1-11,text,true,,866,268,14,14,http://127.0.0.1:3000/api/auth/login,69,0,1
+1796997782461,10,02 Painel inicial,200,OK,Usuários da clínica 1-9,text,true,,2139,439,14,14,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997782546,13,02 Painel inicial,200,OK,Usuários da clínica 1-7,text,true,,5127,435,14,14,http://127.0.0.1:3000/api/dashboard,13,0,0
+1796997782662,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-3,text,true,,280,451,14,14,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997782770,4,04 Médicos ativos,200,OK,Usuários da clínica 1-6,text,true,,1473,445,14,14,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997782946,12,02 Painel inicial,200,OK,Usuários da clínica 1-8,text,true,,6829,439,14,14,http://127.0.0.1:3000/api/dashboard,12,0,0
+1796997783270,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-4,text,true,,280,451,15,15,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997783609,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-7,text,true,,280,447,16,16,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997783620,11,02 Painel inicial,200,OK,Usuários da clínica 1-10,text,true,,5019,471,16,16,http://127.0.0.1:3000/api/dashboard,11,0,0
+1796997783756,69,01 Login,200,OK,Usuários da clínica 1-14,text,true,,979,277,16,16,http://127.0.0.1:3000/api/auth/login,69,0,1
+1796997783924,70,01 Login,200,OK,Usuários da clínica 1-12,text,true,,851,278,16,16,http://127.0.0.1:3000/api/auth/login,70,0,1
+1796997783918,82,02 Painel inicial,200,OK,Usuários da clínica 1-11,text,true,,5235,447,16,16,http://127.0.0.1:3000/api/dashboard,82,0,0
+1796997783965,36,04 Médicos ativos,200,OK,Usuários da clínica 1-3,text,true,,1473,437,16,16,http://127.0.0.1:3000/api/medicos,36,0,0
+1796997784162,6,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-1,text,true,,315,495,16,16,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,6,0,0
+1796997784412,71,01 Login,200,OK,Usuários da clínica 1-13,text,true,,1358,276,17,17,http://127.0.0.1:3000/api/auth/login,71,0,2
+1796997784429,57,03 Notificações não lidas,200,OK,Usuários da clínica 1-5,text,true,,281,483,17,17,http://127.0.0.1:3000/api/notificacoes/contagem,57,0,0
+1796997784488,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-9,text,true,,280,451,17,17,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997784629,7,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-6,text,true,,315,495,17,17,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,7,0,0
+1796997784635,5,03 Notificações não lidas,200,OK,Usuários da clínica 1-8,text,true,,280,451,17,17,http://127.0.0.1:3000/api/notificacoes/contagem,5,0,0
+1796997785111,4,04 Médicos ativos,200,OK,Usuários da clínica 1-2,text,true,,1473,433,18,18,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997785504,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-11,text,true,,280,459,19,19,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997785538,10,02 Painel inicial,200,OK,Usuários da clínica 1-12,text,true,,5127,435,19,19,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997785609,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-10,text,true,,281,483,19,19,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997785650,10,02 Painel inicial,200,OK,Usuários da clínica 1-14,text,true,,2139,439,19,19,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997785789,4,04 Médicos ativos,200,OK,Usuários da clínica 1-7,text,true,,1473,433,19,19,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997785885,8,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-6,text,true,,6122,463,19,19,http://127.0.0.1:3000/api/consultas?data=2026-12-11,8,0,0
+1796997785954,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-3,text,true,,315,487,19,19,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,5,0,0
+1796997785975,71,01 Login,200,OK,Usuários da clínica 1-15,text,true,,925,271,20,20,http://127.0.0.1:3000/api/auth/login,71,0,1
+1796997786063,73,01 Login,200,OK,Usuários da clínica 1-16,text,true,,866,268,20,20,http://127.0.0.1:3000/api/auth/login,73,0,1
+1796997786101,50,02 Painel inicial,200,OK,Usuários da clínica 1-13,text,true,,6829,439,20,20,http://127.0.0.1:3000/api/dashboard,50,0,0
+1796997786262,6,04 Médicos ativos,200,OK,Usuários da clínica 1-4,text,true,,1473,437,20,20,http://127.0.0.1:3000/api/medicos,6,0,0
+1796997786401,9,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-1,text,true,,6122,463,20,20,http://127.0.0.1:3000/api/consultas?data=2026-12-11,9,0,0
+1796997786481,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-2,text,true,,315,483,20,20,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,5,0,0
+1796997786489,72,01 Login,200,OK,Usuários da clínica 1-17,text,true,,851,278,20,20,http://127.0.0.1:3000/api/auth/login,72,0,2
+1796997786692,5,04 Médicos ativos,200,OK,Usuários da clínica 1-8,text,true,,1473,437,21,21,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997786839,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-14,text,true,,280,451,21,21,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997786977,6,04 Médicos ativos,200,OK,Usuários da clínica 1-5,text,true,,1473,469,21,21,http://127.0.0.1:3000/api/medicos,6,0,0
+1796997786985,73,01 Login,200,OK,Usuários da clínica 1-18,text,true,,1358,276,21,21,http://127.0.0.1:3000/api/auth/login,73,0,1
+1796997787296,5,04 Médicos ativos,200,OK,Usuários da clínica 1-9,text,true,,1473,437,22,22,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997787395,5,03 Notificações não lidas,200,OK,Usuários da clínica 1-12,text,true,,280,447,22,22,http://127.0.0.1:3000/api/notificacoes/contagem,5,0,0
+1796997787395,13,02 Painel inicial,200,OK,Usuários da clínica 1-15,text,true,,5019,471,22,22,http://127.0.0.1:3000/api/dashboard,13,0,0
+1796997787484,6,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-7,text,true,,315,483,22,22,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,6,0,0
+1796997787532,12,02 Painel inicial,200,OK,Usuários da clínica 1-16,text,true,,5235,447,22,22,http://127.0.0.1:3000/api/dashboard,12,0,0
+1796997787603,71,01 Login,200,OK,Usuários da clínica 1-19,text,true,,979,277,22,22,http://127.0.0.1:3000/api/auth/login,71,0,2
+1796997787632,112,01 Login,200,OK,Usuários da clínica 1-20,text,true,,866,268,22,22,http://127.0.0.1:3000/api/auth/login,112,0,2
+1796997787709,43,04 Médicos ativos,200,OK,Usuários da clínica 1-11,text,true,,1473,445,22,22,http://127.0.0.1:3000/api/medicos,43,0,0
+1796997787690,64,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-3,text,true,,6122,455,22,22,http://127.0.0.1:3000/api/consultas?data=2026-12-11,64,0,0
+1796997787848,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-13,text,true,,280,451,23,23,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997788028,18,02 Painel inicial,200,OK,Usuários da clínica 1-6,text,true,,5235,447,23,23,http://127.0.0.1:3000/api/dashboard,18,0,0
+1796997788152,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-5,text,true,,315,519,23,23,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,5,0,0
+1796997788259,6,04 Médicos ativos,200,OK,Usuários da clínica 1-10,text,true,,1473,469,23,23,http://127.0.0.1:3000/api/medicos,6,0,0
+1796997788579,9,02 Painel inicial,200,OK,Usuários da clínica 1-17,text,true,,5127,435,24,24,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997788759,6,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-4,text,true,,315,487,24,24,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,6,0,0
+1796997788771,7,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-7,text,true,,6122,451,24,24,http://127.0.0.1:3000/api/consultas?data=2026-12-11,7,0,0
+1796997788829,13,02 Painel inicial,200,OK,Usuários da clínica 1-1,text,true,,5235,447,24,24,http://127.0.0.1:3000/api/dashboard,13,0,0
+1796997788919,71,01 Login,200,OK,Usuários da clínica 1-23,text,true,,866,268,25,25,http://127.0.0.1:3000/api/auth/login,71,0,1
+1796997788924,74,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-2,text,true,,6122,451,25,25,http://127.0.0.1:3000/api/consultas?data=2026-12-11,74,0,0
+1796997788995,74,01 Login,200,OK,Usuários da clínica 1-21,text,true,,1358,276,25,25,http://127.0.0.1:3000/api/auth/login,74,0,1
+1796997789226,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-9,text,true,,315,487,25,25,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,5,0,0
+1796997789306,4,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-11,text,true,,315,495,25,25,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,4,0,0
+1796997789348,4,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-5,text,true,,267,487,25,25,http://127.0.0.1:3000/api/consultas?data=2026-12-11,4,0,0
+1796997789410,4,04 Médicos ativos,200,OK,Usuários da clínica 1-14,text,true,,1473,437,25,25,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997789464,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-10,text,true,,315,519,25,25,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,5,0,0
+1796997789484,69,01 Login,200,OK,Usuários da clínica 1-24,text,true,,851,278,25,25,http://127.0.0.1:3000/api/auth/login,69,0,1
+1796997789540,17,04 Médicos ativos,200,OK,Usuários da clínica 1-12,text,true,,1473,433,25,25,http://127.0.0.1:3000/api/medicos,17,0,0
+1796997789631,6,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-8,text,true,,315,487,26,26,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,6,0,0
+1796997789729,72,01 Login,200,OK,Usuários da clínica 1-22,text,true,,979,277,26,26,http://127.0.0.1:3000/api/auth/login,72,0,2
+1796997789878,12,02 Painel inicial,200,OK,Usuários da clínica 1-18,text,true,,6829,439,26,26,http://127.0.0.1:3000/api/dashboard,11,0,0
+1796997789932,5,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-4,text,true,,267,455,26,26,http://127.0.0.1:3000/api/consultas?data=2026-12-11,5,0,0
+1796997789967,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-16,text,true,,280,459,26,26,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997790093,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-15,text,true,,281,483,26,26,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997790136,10,02 Painel inicial,200,OK,Usuários da clínica 1-19,text,true,,2139,439,26,26,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997790215,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-1,text,true,,280,459,27,27,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997790229,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-17,text,true,,280,447,27,27,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997790286,11,02 Painel inicial,200,OK,Usuários da clínica 1-3,text,true,,6829,439,27,27,http://127.0.0.1:3000/api/dashboard,11,0,0
+1796997790282,16,02 Painel inicial,200,OK,Usuários da clínica 1-20,text,true,,5235,447,27,27,http://127.0.0.1:3000/api/dashboard,16,0,0
+1796997790373,11,02 Painel inicial,200,OK,Usuários da clínica 1-5,text,true,,5019,471,27,27,http://127.0.0.1:3000/api/dashboard,11,0,0
+1796997790443,4,04 Médicos ativos,200,OK,Usuários da clínica 1-13,text,true,,1473,437,27,27,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997790680,16,02 Painel inicial,200,OK,Usuários da clínica 1-21,text,true,,6829,439,27,27,http://127.0.0.1:3000/api/dashboard,16,0,0
+1796997790683,14,02 Painel inicial,200,OK,Usuários da clínica 1-2,text,true,,5127,435,27,27,http://127.0.0.1:3000/api/dashboard,13,0,0
+1796997790916,6,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-8,text,true,,6122,455,28,28,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997790971,4,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-10,text,true,,267,487,28,28,http://127.0.0.1:3000/api/consultas?data=2026-12-11,4,0,0
+1796997790983,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-6,text,true,,280,459,28,28,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997791222,9,02 Painel inicial,200,OK,Usuários da clínica 1-4,text,true,,2139,439,28,28,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997791360,8,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-11,text,true,,6122,463,29,29,http://127.0.0.1:3000/api/consultas?data=2026-12-11,8,0,0
+1796997791379,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-20,text,true,,280,459,29,29,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997791391,2,03 Notificações não lidas,200,OK,Usuários da clínica 1-19,text,true,,280,451,29,29,http://127.0.0.1:3000/api/notificacoes/contagem,2,0,0
+1796997791422,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-5,text,true,,281,483,29,29,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997791531,4,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-9,text,true,,267,455,29,29,http://127.0.0.1:3000/api/consultas?data=2026-12-11,4,0,0
+1796997791648,10,02 Painel inicial,200,OK,Usuários da clínica 1-7,text,true,,5127,435,29,29,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997791659,81,01 Login,200,OK,Usuários da clínica 1-25,text,true,,979,277,29,29,http://127.0.0.1:3000/api/auth/login,81,0,1
+1796997791721,28,04 Médicos ativos,200,OK,Usuários da clínica 1-15,text,true,,1473,469,29,29,http://127.0.0.1:3000/api/medicos,27,0,0
+1796997791691,131,01 Login,200,OK,Usuários da clínica 1-26,text,true,,851,278,29,29,http://127.0.0.1:3000/api/auth/login,131,0,1
+1796997791876,6,04 Médicos ativos,200,OK,Usuários da clínica 1-17,text,true,,1473,433,29,29,http://127.0.0.1:3000/api/medicos,6,0,0
+1796997791984,14,02 Painel inicial,200,OK,Usuários da clínica 1-23,text,true,,5235,447,30,30,http://127.0.0.1:3000/api/dashboard,14,0,0
+1796997792009,73,01 Login,200,OK,Usuários da clínica 1-27,text,true,,979,277,30,30,http://127.0.0.1:3000/api/auth/login,73,0,1
+1796997792065,20,03 Notificações não lidas,200,OK,Usuários da clínica 1-18,text,true,,280,451,30,30,http://127.0.0.1:3000/api/notificacoes/contagem,20,0,0
+1796997792232,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-14,text,true,,315,487,30,30,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,5,0,0
+1796997792251,4,04 Médicos ativos,200,OK,Usuários da clínica 1-16,text,true,,1473,445,30,30,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997792344,7,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-12,text,true,,315,483,30,30,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,7,0,0
+1796997792384,9,02 Painel inicial,200,OK,Usuários da clínica 1-24,text,true,,5127,435,30,30,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997792393,5,04 Médicos ativos,200,OK,Usuários da clínica 1-1,text,true,,1473,445,30,30,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997792433,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-2,text,true,,280,447,30,30,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997792442,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-3,text,true,,280,451,30,30,http://127.0.0.1:3000/api/notificacoes/contagem,2,0,0
+1796997792517,12,02 Painel inicial,200,OK,Usuários da clínica 1-11,text,true,,5235,447,30,30,http://127.0.0.1:3000/api/dashboard,12,0,0
+1796997792644,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-4,text,true,,280,451,31,31,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997792722,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-13,text,true,,315,487,31,31,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,5,0,0
+1796997792726,10,02 Painel inicial,200,OK,Usuários da clínica 1-22,text,true,,2139,439,31,31,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997792756,4,04 Médicos ativos,200,OK,Usuários da clínica 1-5,text,true,,1473,469,31,31,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997792776,5,04 Médicos ativos,200,OK,Usuários da clínica 1-6,text,true,,1473,445,31,31,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997792917,5,03 Notificações não lidas,200,OK,Usuários da clínica 1-7,text,true,,280,447,31,31,http://127.0.0.1:3000/api/notificacoes/contagem,5,0,0
+1796997792918,70,01 Login,200,OK,Usuários da clínica 1-28,text,true,,925,271,31,31,http://127.0.0.1:3000/api/auth/login,70,0,1
+1796997792911,80,02 Painel inicial,200,OK,Usuários da clínica 1-10,text,true,,5019,471,31,31,http://127.0.0.1:3000/api/dashboard,80,0,0
+1796997792936,59,04 Médicos ativos,200,OK,Usuários da clínica 1-20,text,true,,1473,445,31,31,http://127.0.0.1:3000/api/medicos,59,0,0
+1796997793365,12,02 Painel inicial,200,OK,Usuários da clínica 1-8,text,true,,6829,439,32,32,http://127.0.0.1:3000/api/dashboard,12,0,0
+1796997793406,72,01 Login,200,OK,Usuários da clínica 1-30,text,true,,866,268,32,32,http://127.0.0.1:3000/api/auth/login,72,0,1
+1796997793475,76,01 Login,200,OK,Usuários da clínica 1-29,text,true,,1358,276,32,32,http://127.0.0.1:3000/api/auth/login,76,0,1
+1796997793480,72,03 Notificações não lidas,200,OK,Usuários da clínica 1-21,text,true,,280,451,32,32,http://127.0.0.1:3000/api/notificacoes/contagem,72,0,0
+1796997793742,16,02 Painel inicial,200,OK,Usuários da clínica 1-9,text,true,,2139,439,32,32,http://127.0.0.1:3000/api/dashboard,16,0,0
+1796997793748,17,02 Painel inicial,200,OK,Usuários da clínica 1-25,text,true,,2139,439,33,33,http://127.0.0.1:3000/api/dashboard,17,0,0
+1796997793815,9,02 Painel inicial,200,OK,Usuários da clínica 1-26,text,true,,5127,435,33,33,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997793927,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-15,text,true,,315,519,33,33,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,5,0,0
+1796997793999,4,04 Médicos ativos,200,OK,Usuários da clínica 1-7,text,true,,1473,433,33,33,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997794089,6,04 Médicos ativos,200,OK,Usuários da clínica 1-19,text,true,,1473,437,33,33,http://127.0.0.1:3000/api/medicos,6,0,0
+1796997794144,6,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-17,text,true,,315,483,33,33,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,6,0,0
+1796997794178,6,03 Notificações não lidas,200,OK,Usuários da clínica 1-23,text,true,,280,459,33,33,http://127.0.0.1:3000/api/notificacoes/contagem,6,0,0
+1796997794276,9,02 Painel inicial,200,OK,Usuários da clínica 1-27,text,true,,2139,439,33,33,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997794296,4,04 Médicos ativos,200,OK,Usuários da clínica 1-18,text,true,,1473,437,33,33,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997794339,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-22,text,true,,280,451,33,33,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997794404,5,04 Médicos ativos,200,OK,Usuários da clínica 1-3,text,true,,1473,437,34,34,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997794438,4,04 Médicos ativos,200,OK,Usuários da clínica 1-2,text,true,,1473,433,34,34,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997794475,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-11,text,true,,280,459,34,34,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997794480,4,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-16,text,true,,315,495,34,34,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,4,0,0
+1796997794640,70,01 Login,200,OK,Usuários da clínica 1-32,text,true,,1358,276,34,34,http://127.0.0.1:3000/api/auth/login,70,0,1
+1796997794703,13,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-14,text,true,,267,455,34,34,http://127.0.0.1:3000/api/consultas?data=2026-12-11,13,0,0
+1796997794671,46,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-5,text,true,,315,519,34,34,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,46,0,0
+1796997794765,8,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-13,text,true,,6122,455,34,34,http://127.0.0.1:3000/api/consultas?data=2026-12-11,8,0,0
+1796997794780,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-20,text,true,,315,495,34,34,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,5,0,0
+1796997794786,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-1,text,true,,315,495,34,34,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,5,0,0
+1796997794932,6,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-12,text,true,,6122,451,34,34,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997795088,4,04 Médicos ativos,200,OK,Usuários da clínica 1-21,text,true,,1473,437,35,35,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997795100,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-6,text,true,,315,495,35,35,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,5,0,0
+1796997795119,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-24,text,true,,280,447,35,35,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997795125,67,01 Login,200,OK,Usuários da clínica 1-31,text,true,,851,278,35,35,http://127.0.0.1:3000/api/auth/login,67,0,1
+1796997795152,50,02 Painel inicial,200,OK,Usuários da clínica 1-30,text,true,,5235,447,35,35,http://127.0.0.1:3000/api/dashboard,50,0,0
+1796997795223,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-10,text,true,,281,483,35,35,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997795325,7,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-17,text,true,,6122,451,35,35,http://127.0.0.1:3000/api/consultas?data=2026-12-11,7,0,0
+1796997795349,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-19,text,true,,315,487,35,35,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,5,0,0
+1796997795552,4,04 Médicos ativos,200,OK,Usuários da clínica 1-4,text,true,,1473,437,35,35,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997795760,70,01 Login,200,OK,Usuários da clínica 1-34,text,true,,925,271,36,36,http://127.0.0.1:3000/api/auth/login,70,0,1
+1796997795815,19,03 Notificações não lidas,200,OK,Usuários da clínica 1-25,text,true,,280,451,36,36,http://127.0.0.1:3000/api/notificacoes/contagem,19,0,0
+1796997795763,150,01 Login,200,OK,Usuários da clínica 1-33,text,true,,979,277,36,36,http://127.0.0.1:3000/api/auth/login,150,0,1
+1796997795935,7,02 Painel inicial,200,OK,Usuários da clínica 1-14,text,true,,2139,439,36,36,http://127.0.0.1:3000/api/dashboard,7,0,0
+1796997795942,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-8,text,true,,280,451,36,36,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997795960,4,04 Médicos ativos,200,OK,Usuários da clínica 1-23,text,true,,1473,445,36,36,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997795962,12,02 Painel inicial,200,OK,Usuários da clínica 1-28,text,true,,5019,471,36,36,http://127.0.0.1:3000/api/dashboard,12,0,0
+1796997796137,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-3,text,true,,315,487,36,36,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,5,0,0
+1796997796168,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-9,text,true,,280,451,37,37,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997796240,4,04 Médicos ativos,200,OK,Usuários da clínica 1-11,text,true,,1473,445,37,37,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997796272,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-27,text,true,,280,451,37,37,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997796276,4,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-15,text,true,,267,487,37,37,http://127.0.0.1:3000/api/consultas?data=2026-12-11,4,0,0
+1796997796332,7,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-1,text,true,,6122,463,37,37,http://127.0.0.1:3000/api/consultas?data=2026-12-11,7,0,0
+1796997796347,9,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-7,text,true,,315,483,37,37,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,9,0,0
+1796997796362,6,04 Médicos ativos,200,OK,Usuários da clínica 1-24,text,true,,1473,433,37,37,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997796368,4,04 Médicos ativos,200,OK,Usuários da clínica 1-22,text,true,,1473,437,37,37,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997796407,10,02 Painel inicial,200,OK,Usuários da clínica 1-12,text,true,,5127,435,37,37,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997796441,14,02 Painel inicial,200,OK,Usuários da clínica 1-32,text,true,,6829,439,37,37,http://127.0.0.1:3000/api/dashboard,14,0,0
+1796997796485,6,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-5,text,true,,267,487,37,37,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997796537,18,02 Painel inicial,200,OK,Usuários da clínica 1-29,text,true,,6829,439,37,37,http://127.0.0.1:3000/api/dashboard,18,0,0
+1796997796546,11,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-18,text,true,,315,487,37,37,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,11,0,0
+1796997796772,10,02 Painel inicial,200,OK,Usuários da clínica 1-17,text,true,,5127,435,38,38,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997796796,5,03 Notificações não lidas,200,OK,Usuários da clínica 1-26,text,true,,280,447,38,38,http://127.0.0.1:3000/api/notificacoes/contagem,5,0,0
+1796997796907,4,04 Médicos ativos,200,OK,Usuários da clínica 1-10,text,true,,1473,469,38,38,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997796929,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-21,text,true,,315,487,38,38,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,5,0,0
+1796997796950,4,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-19,text,true,,267,455,38,38,http://127.0.0.1:3000/api/consultas?data=2026-12-11,4,0,0
+1796997796944,11,02 Painel inicial,200,OK,Usuários da clínica 1-13,text,true,,6829,439,38,38,http://127.0.0.1:3000/api/dashboard,11,0,0
+1796997797119,8,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-16,text,true,,6122,463,38,38,http://127.0.0.1:3000/api/consultas?data=2026-12-11,8,0,0
+1796997797122,6,04 Médicos ativos,200,OK,Usuários da clínica 1-25,text,true,,1473,437,38,38,http://127.0.0.1:3000/api/medicos,6,0,0
+1796997797185,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-4,text,true,,315,487,38,38,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,4,0,0
+1796997797281,4,04 Médicos ativos,200,OK,Usuários da clínica 1-9,text,true,,1473,437,38,38,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997797289,6,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-6,text,true,,6122,463,38,38,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997797373,4,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-2,text,true,,315,483,39,39,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,4,0,0
+1796997797379,69,01 Login,200,OK,Usuários da clínica 1-35,text,true,,979,277,39,39,http://127.0.0.1:3000/api/auth/login,69,0,2
+1796997797394,61,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-20,text,true,,6122,463,39,39,http://127.0.0.1:3000/api/consultas?data=2026-12-11,61,0,0
+1796997797478,8,02 Painel inicial,200,OK,Usuários da clínica 1-33,text,true,,2139,439,39,39,http://127.0.0.1:3000/api/dashboard,8,0,0
+1796997797535,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-28,text,true,,281,483,39,39,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997797615,6,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-3,text,true,,6122,455,39,39,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997797690,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-23,text,true,,315,495,39,39,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,5,0,0
+1796997797804,72,01 Login,200,OK,Usuários da clínica 1-36,text,true,,866,268,39,39,http://127.0.0.1:3000/api/auth/login,72,0,2
+1796997797909,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-29,text,true,,280,451,39,39,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997797938,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-30,text,true,,280,459,39,39,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997797976,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-22,text,true,,315,487,40,40,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,5,0,0
+1796997797999,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-12,text,true,,280,447,40,40,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997798043,8,02 Painel inicial,200,OK,Usuários da clínica 1-31,text,true,,5127,435,40,40,http://127.0.0.1:3000/api/dashboard,8,0,0
+1796997798052,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-32,text,true,,280,451,40,40,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997798057,10,02 Painel inicial,200,OK,Usuários da clínica 1-1,text,true,,5235,447,40,40,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997798193,10,02 Painel inicial,200,OK,Usuários da clínica 1-15,text,true,,5019,471,40,40,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997798205,70,01 Login,200,OK,Usuários da clínica 1-38,text,true,,866,268,40,40,http://127.0.0.1:3000/api/auth/login,70,0,1
+1796997798264,14,03 Notificações não lidas,200,OK,Usuários da clínica 1-14,text,true,,280,451,40,40,http://127.0.0.1:3000/api/notificacoes/contagem,14,0,0
+1796997798340,71,01 Login,200,OK,Usuários da clínica 1-37,text,true,,851,278,40,40,http://127.0.0.1:3000/api/auth/login,71,0,2
+1796997798435,7,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-7,text,true,,6122,451,40,40,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997798445,4,04 Médicos ativos,200,OK,Usuários da clínica 1-27,text,true,,1473,437,40,40,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997798521,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-33,text,true,,280,451,40,40,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997798557,9,02 Painel inicial,200,OK,Usuários da clínica 1-34,text,true,,5019,471,41,41,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997798581,4,04 Médicos ativos,200,OK,Usuários da clínica 1-8,text,true,,1473,437,41,41,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997798793,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-11,text,true,,315,495,41,41,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,5,0,0
+1796997798819,4,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-24,text,true,,315,483,41,41,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,4,0,0
+1796997798857,6,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-23,text,true,,6122,463,41,41,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997798863,8,02 Painel inicial,200,OK,Usuários da clínica 1-35,text,true,,2139,439,41,41,http://127.0.0.1:3000/api/dashboard,8,0,0
+1796997798879,11,02 Painel inicial,200,OK,Usuários da clínica 1-20,text,true,,5235,447,41,41,http://127.0.0.1:3000/api/dashboard,11,0,0
+1796997798964,7,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-18,text,true,,6122,455,41,41,http://127.0.0.1:3000/api/consultas?data=2026-12-11,7,0,0
+1796997799032,4,04 Médicos ativos,200,OK,Usuários da clínica 1-29,text,true,,1473,437,41,41,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997799199,9,02 Painel inicial,200,OK,Usuários da clínica 1-5,text,true,,5019,471,42,42,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997799261,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-13,text,true,,280,451,42,42,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997799488,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-1,text,true,,280,459,42,42,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997799488,6,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-2,text,true,,6122,451,42,42,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997799511,9,02 Painel inicial,200,OK,Usuários da clínica 1-3,text,true,,6829,439,42,42,http://127.0.0.1:3000/api/dashboard,9,0,0
+1796997799520,4,04 Médicos ativos,200,OK,Usuários da clínica 1-26,text,true,,1473,433,42,42,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997799611,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-10,text,true,,315,519,42,42,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,5,0,0
+1796997799636,7,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-21,text,true,,6122,455,42,42,http://127.0.0.1:3000/api/consultas?data=2026-12-11,7,0,0
+1796997799638,73,01 Login,200,OK,Usuários da clínica 1-41,text,true,,925,271,42,42,http://127.0.0.1:3000/api/auth/login,73,0,2
+1796997799707,11,03 Notificações não lidas,200,OK,Usuários da clínica 1-17,text,true,,280,447,42,42,http://127.0.0.1:3000/api/notificacoes/contagem,11,0,0
+1796997799681,39,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-25,text,true,,315,487,42,42,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56450/horarios?data=2026-12-12,39,0,0
+1796997799712,8,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-27,text,true,,315,487,42,42,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,8,0,0
+1796997799746,5,03 Notificações não lidas,200,OK,Usuários da clínica 1-31,text,true,,280,447,42,42,http://127.0.0.1:3000/api/notificacoes/contagem,5,0,0
+1796997799791,10,02 Painel inicial,200,OK,Usuários da clínica 1-19,text,true,,2139,439,43,43,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997799811,13,02 Painel inicial,200,OK,Usuários da clínica 1-16,text,true,,5235,447,43,43,http://127.0.0.1:3000/api/dashboard,13,0,0
+1796997799932,5,03 Notificações não lidas,200,OK,Usuários da clínica 1-15,text,true,,281,483,43,43,http://127.0.0.1:3000/api/notificacoes/contagem,5,0,0
+1796997799934,4,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-22,text,true,,267,455,43,43,http://127.0.0.1:3000/api/consultas?data=2026-12-11,4,0,0
+1796997799981,73,01 Login,200,OK,Usuários da clínica 1-39,text,true,,925,271,43,43,http://127.0.0.1:3000/api/auth/login,73,0,2
+1796997799983,73,04 Médicos ativos,200,OK,Usuários da clínica 1-30,text,true,,1473,445,43,43,http://127.0.0.1:3000/api/medicos,73,0,0
+1796997800067,11,02 Painel inicial,200,OK,Usuários da clínica 1-6,text,true,,5235,447,43,43,http://127.0.0.1:3000/api/dashboard,11,0,0
+1796997800144,4,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-4,text,true,,267,455,43,43,http://127.0.0.1:3000/api/consultas?data=2026-12-11,4,0,0
+1796997800186,8,02 Painel inicial,200,OK,Usuários da clínica 1-18,text,true,,6829,439,43,43,http://127.0.0.1:3000/api/dashboard,8,0,0
+1796997800208,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-9,text,true,,315,487,43,43,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,5,0,0
+1796997800238,6,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-11,text,true,,6122,463,43,43,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997800251,4,04 Médicos ativos,200,OK,Usuários da clínica 1-28,text,true,,1473,469,43,43,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997800280,4,04 Médicos ativos,200,OK,Usuários da clínica 1-14,text,true,,1473,437,43,43,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997800387,68,01 Login,200,OK,Usuários da clínica 1-42,text,true,,1358,276,44,44,http://127.0.0.1:3000/api/auth/login,68,0,1
+1796997800405,54,04 Médicos ativos,200,OK,Usuários da clínica 1-32,text,true,,1473,437,44,44,http://127.0.0.1:3000/api/medicos,54,0,0
+1796997800481,8,02 Painel inicial,200,OK,Usuários da clínica 1-37,text,true,,5127,435,44,44,http://127.0.0.1:3000/api/dashboard,8,0,0
+1796997800497,4,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-29,text,true,,315,487,44,44,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,4,0,0
+1796997800667,68,01 Login,200,OK,Usuários da clínica 1-40,text,true,,1358,276,44,44,http://127.0.0.1:3000/api/auth/login,68,0,1
+1796997800700,39,03 Notificações não lidas,200,OK,Usuários da clínica 1-34,text,true,,281,483,44,44,http://127.0.0.1:3000/api/notificacoes/contagem,39,0,0
+1796997800737,10,02 Painel inicial,200,OK,Usuários da clínica 1-36,text,true,,5235,447,44,44,http://127.0.0.1:3000/api/dashboard,10,0,0
+1796997800803,4,04 Médicos ativos,200,OK,Usuários da clínica 1-12,text,true,,1473,433,44,44,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997800846,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-5,text,true,,281,483,44,44,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997800964,6,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-24,text,true,,6122,451,45,45,http://127.0.0.1:3000/api/consultas?data=2026-12-11,6,0,0
+1796997800959,14,02 Painel inicial,200,OK,Usuários da clínica 1-23,text,true,,5235,447,45,45,http://127.0.0.1:3000/api/dashboard,13,0,0
+1796997801012,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-19,text,true,,280,451,45,45,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997801023,4,04 Médicos ativos,200,OK,Usuários da clínica 1-15,text,true,,1473,469,45,45,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997801030,5,04 Médicos ativos,200,OK,Usuários da clínica 1-33,text,true,,1473,437,45,45,http://127.0.0.1:3000/api/medicos,4,0,0
+1796997801024,14,02 Painel inicial,200,OK,Usuários da clínica 1-38,text,true,,5235,447,45,45,http://127.0.0.1:3000/api/dashboard,14,0,0
+1796997801034,5,03 Notificações não lidas,200,OK,Usuários da clínica 1-20,text,true,,280,459,45,45,http://127.0.0.1:3000/api/notificacoes/contagem,5,0,0
+1796997801133,5,04 Médicos ativos,200,OK,Usuários da clínica 1-17,text,true,,1473,433,45,45,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997801229,4,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-25,text,true,,267,455,45,45,http://127.0.0.1:3000/api/consultas?data=2026-12-11,4,0,0
+1796997801265,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-16,text,true,,280,459,45,45,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997801277,8,02 Painel inicial,200,OK,Usuários da clínica 1-22,text,true,,2139,439,45,45,http://127.0.0.1:3000/api/dashboard,8,0,0
+1796997801296,8,02 Painel inicial,200,OK,Usuários da clínica 1-7,text,true,,5127,435,45,45,http://127.0.0.1:3000/api/dashboard,8,0,0
+1796997801317,9,02 Painel inicial,200,OK,Usuários da clínica 1-41,text,true,,5019,471,45,45,http://127.0.0.1:3000/api/dashboard,8,0,0
+1796997801343,4,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-27,text,true,,267,455,45,45,http://127.0.0.1:3000/api/consultas?data=2026-12-11,4,0,0
+1796997801363,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-6,text,true,,280,459,45,45,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997801414,4,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-8,text,true,,315,487,45,45,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,4,0,0
+1796997801446,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-35,text,true,,280,451,45,45,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997801493,15,02 Painel inicial,200,OK,Usuários da clínica 1-2,text,true,,5127,435,45,45,http://127.0.0.1:3000/api/dashboard,15,0,0
+1796997801492,17,02 Painel inicial,200,OK,Usuários da clínica 1-42,text,true,,6829,439,45,45,http://127.0.0.1:3000/api/dashboard,17,0,0
+1796997801535,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-32,text,true,,315,487,45,45,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,5,0,0
+1796997801673,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-3,text,true,,280,451,46,46,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997801839,5,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-26,text,true,,315,483,46,46,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb5644e/horarios?data=2026-12-12,5,0,0
+1796997801854,5,04 Médicos ativos,200,OK,Usuários da clínica 1-1,text,true,,1473,445,46,46,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997801893,3,03 Notificações não lidas,200,OK,Usuários da clínica 1-37,text,true,,280,447,46,46,http://127.0.0.1:3000/api/notificacoes/contagem,3,0,0
+1796997801988,74,01 Login,200,OK,Usuários da clínica 1-45,text,true,,866,268,46,46,http://127.0.0.1:3000/api/auth/login,74,0,2
+1796997801987,82,02 Painel inicial,200,OK,Usuários da clínica 1-4,text,true,,2139,439,46,46,http://127.0.0.1:3000/api/dashboard,82,0,0
+1796997802039,31,04 Médicos ativos,200,OK,Usuários da clínica 1-13,text,true,,1473,437,46,46,http://127.0.0.1:3000/api/medicos,31,0,0
+1796997802069,5,04 Médicos ativos,200,OK,Usuários da clínica 1-5,text,true,,1473,469,46,46,http://127.0.0.1:3000/api/medicos,5,0,0
+1796997802098,14,02 Painel inicial,200,OK,Usuários da clínica 1-11,text,true,,5235,447,46,46,http://127.0.0.1:3000/api/dashboard,14,0,0
+1796997802130,5,06 Agenda do dia (RNF03),200,OK,Usuários da clínica 1-10,text,true,,267,487,46,46,http://127.0.0.1:3000/api/consultas?data=2026-12-11,5,0,0
+1796997802141,4,03 Notificações não lidas,200,OK,Usuários da clínica 1-18,text,true,,280,451,46,46,http://127.0.0.1:3000/api/notificacoes/contagem,4,0,0
+1796997802158,6,05 Horários livres (RNF03),200,OK,Usuários da clínica 1-12,text,true,,315,483,47,47,http://127.0.0.1:3000/api/medicos/6b1bffd1a223ac666cb56452/horarios?data=2026-12-12,5,0,0

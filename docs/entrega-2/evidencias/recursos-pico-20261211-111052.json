@@ -1,0 +1,22 @@
+{
+    "instanteUTC":  "2026-12-11T14:21:52.8991545Z",
+    "horarioBrasilia":  "2026-12-11T11:21:52.9035203-03:00",
+    "fase":  "Pico do stress com alvo de 800 usuarios",
+    "metodo":  "Get-Process no Windows local; nao e docker stats",
+    "processos":  [
+                      {
+                          "processo":  "api",
+                          "pid":  20372,
+                          "cpuAcumuladaSegundos":  396.59375,
+                          "memoriaBytes":  240398336,
+                          "threads":  12
+                      },
+                      {
+                          "processo":  "mongo",
+                          "pid":  8568,
+                          "cpuAcumuladaSegundos":  122.953125,
+                          "memoriaBytes":  73916416,
+                          "threads":  134
+                      }
+                  ]
+}

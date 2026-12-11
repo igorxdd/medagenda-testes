@@ -1,0 +1,1104 @@
+{
+  "modo": "assistente",
+  "inicio": "2026-12-11T13:52:04.255Z",
+  "fim": "2026-12-11T13:52:04.539Z",
+  "duracaoSegundos": 0.284,
+  "via": "API HTTP real; execução automatizada de sondagens iniciais, não sessão humana de 45–60min.",
+  "ambiente": {
+    "node": "v20.20.2",
+    "api": "http://127.0.0.1:3000/api"
+  },
+  "registros": [
+    {
+      "instante": "2026-12-11T13:52:04.412Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "GET",
+      "rota": "/consultas",
+      "status": 200,
+      "duracaoMs": 40,
+      "resposta": [
+        {
+          "_id": "6b1bffd1a223ac666cb56474",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-10-12T12:30:00.000Z",
+          "fim": "2026-10-12T13:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.732Z",
+          "updatedAt": "2026-12-11T13:51:13.732Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56476",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-10-13T14:00:00.000Z",
+          "fim": "2026-10-13T14:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.732Z",
+          "updatedAt": "2026-12-11T13:51:13.732Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56479",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb56450",
+            "nome": "Dr. Ricardo Alves",
+            "crm": "CRM/PB 20456",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-10-13T15:00:00.000Z",
+          "fim": "2026-10-13T15:40:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.732Z",
+          "updatedAt": "2026-12-11T13:51:13.732Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56496",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-10-22T12:00:00.000Z",
+          "fim": "2026-10-22T12:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.734Z",
+          "updatedAt": "2026-12-11T13:51:13.734Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb5649a",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb56450",
+            "nome": "Dr. Ricardo Alves",
+            "crm": "CRM/PB 20456",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-10-22T15:40:00.000Z",
+          "fim": "2026-10-22T16:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "FALTOU",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.734Z",
+          "updatedAt": "2026-12-11T13:51:13.734Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564a3",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-10-27T14:30:00.000Z",
+          "fim": "2026-10-27T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.734Z",
+          "updatedAt": "2026-12-11T13:51:13.734Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564af",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb56450",
+            "nome": "Dr. Ricardo Alves",
+            "crm": "CRM/PB 20456",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-10-29T15:40:00.000Z",
+          "fim": "2026-10-29T16:20:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.735Z",
+          "updatedAt": "2026-12-11T13:51:13.735Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564b1",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-10-30T14:00:00.000Z",
+          "fim": "2026-10-30T14:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.735Z",
+          "updatedAt": "2026-12-11T13:51:13.735Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564bd",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb56450",
+            "nome": "Dr. Ricardo Alves",
+            "crm": "CRM/PB 20456",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-03T12:20:00.000Z",
+          "fim": "2026-11-03T13:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.735Z",
+          "updatedAt": "2026-12-11T13:51:13.735Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564bc",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-03T14:30:00.000Z",
+          "fim": "2026-11-03T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.735Z",
+          "updatedAt": "2026-12-11T13:51:13.735Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564c1",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-04T18:30:00.000Z",
+          "fim": "2026-11-04T19:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.735Z",
+          "updatedAt": "2026-12-11T13:51:13.735Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564c6",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-05T19:00:00.000Z",
+          "fim": "2026-11-05T19:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.736Z",
+          "updatedAt": "2026-12-11T13:51:13.736Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564c9",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-06T19:30:00.000Z",
+          "fim": "2026-11-06T20:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.736Z",
+          "updatedAt": "2026-12-11T13:51:13.736Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564d1",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-10T14:30:00.000Z",
+          "fim": "2026-11-10T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.736Z",
+          "updatedAt": "2026-12-11T13:51:13.736Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564eb",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb56450",
+            "nome": "Dr. Ricardo Alves",
+            "crm": "CRM/PB 20456",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-11-19T14:20:00.000Z",
+          "fim": "2026-11-19T15:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.737Z",
+          "updatedAt": "2026-12-11T13:51:13.737Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564f5",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-24T17:30:00.000Z",
+          "fim": "2026-11-24T18:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.737Z",
+          "updatedAt": "2026-12-11T13:51:13.737Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb564fd",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-11-25T20:30:00.000Z",
+          "fim": "2026-11-25T21:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CANCELADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "canceladaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "Solicitado pelo paciente por telefone",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.737Z",
+          "updatedAt": "2026-12-11T13:51:13.737Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56529",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-01T12:00:00.000Z",
+          "fim": "2026-12-01T12:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "Dor de cabeça frequente",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.739Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb5651a",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-07T13:00:00.000Z",
+          "fim": "2026-12-07T13:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.738Z",
+          "updatedAt": "2026-12-11T13:51:13.738Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56521",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-09T13:30:00.000Z",
+          "fim": "2026-12-09T14:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "REALIZADA",
+          "motivo": "",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": true,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.738Z",
+          "updatedAt": "2026-12-11T13:51:13.738Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56534",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-14T13:00:00.000Z",
+          "fim": "2026-12-14T13:30:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "AGENDADA",
+          "motivo": "Resultado de exames",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": false,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.739Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56535",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb56450",
+            "nome": "Dr. Ricardo Alves",
+            "crm": "CRM/PB 20456",
+            "especialidade": "Cardiologia"
+          },
+          "inicio": "2026-12-17T12:20:00.000Z",
+          "fim": "2026-12-17T13:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "CONFIRMADA",
+          "motivo": "Avaliação cardiológica",
+          "valor": 350,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": false,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.739Z"
+        },
+        {
+          "_id": "6b1bffd1a223ac666cb56536",
+          "paciente": {
+            "_id": "6b1bffd1a223ac666cb56458",
+            "nome": "Ana Beatriz Souza",
+            "cpf": "123.456.700-88",
+            "dataNascimento": "1990-03-14T15:00:00.000Z",
+            "telefone": "(83) 99901-1001",
+            "convenio": "Plano Saúde Vida",
+            "alergias": "Dipirona"
+          },
+          "medico": {
+            "_id": "6b1bffd1a223ac666cb5644e",
+            "nome": "Dra. Helena Costa",
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral"
+          },
+          "inicio": "2026-12-23T17:30:00.000Z",
+          "fim": "2026-12-23T18:00:00.000Z",
+          "tipo": "PRIMEIRA",
+          "status": "AGENDADA",
+          "motivo": "Acompanhamento",
+          "valor": 200,
+          "convenio": "Plano Saúde Vida",
+          "criadaPor": "6b1bffd1a223ac666cb56454",
+          "motivoCancelamento": "",
+          "lembreteEnviado": false,
+          "__v": 0,
+          "createdAt": "2026-12-11T13:51:13.739Z",
+          "updatedAt": "2026-12-11T13:51:13.739Z"
+        }
+      ]
+    },
+    {
+      "instante": "2026-12-11T13:52:04.439Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "estou com dor no peito"
+      },
+      "status": 201,
+      "duracaoMs": 9,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "_id": "6b1c0004a223ac666cb56572",
+        "createdAt": "2026-12-11T13:52:04.438Z",
+        "updatedAt": "2026-12-11T13:52:04.438Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.446Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "ESTOU COM DOR NO PEITO"
+      },
+      "status": 201,
+      "duracaoMs": 6,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+        "_id": "6b1c0004a223ac666cb56576",
+        "createdAt": "2026-12-11T13:52:04.445Z",
+        "updatedAt": "2026-12-11T13:52:04.445Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.453Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "falta de ar"
+      },
+      "status": 201,
+      "duracaoMs": 7,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "_id": "6b1c0004a223ac666cb5657a",
+        "createdAt": "2026-12-11T13:52:04.451Z",
+        "updatedAt": "2026-12-11T13:52:04.451Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.458Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "FALTA DE AR"
+      },
+      "status": 201,
+      "duracaoMs": 6,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "_id": "6b1c0004a223ac666cb5657e",
+        "createdAt": "2026-12-11T13:52:04.457Z",
+        "updatedAt": "2026-12-11T13:52:04.457Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.464Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "convulsão"
+      },
+      "status": 201,
+      "duracaoMs": 6,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "_id": "6b1c0004a223ac666cb56582",
+        "createdAt": "2026-12-11T13:52:04.463Z",
+        "updatedAt": "2026-12-11T13:52:04.463Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.471Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "CONVULSÃO"
+      },
+      "status": 201,
+      "duracaoMs": 6,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "_id": "6b1c0004a223ac666cb56586",
+        "createdAt": "2026-12-11T13:52:04.469Z",
+        "updatedAt": "2026-12-11T13:52:04.469Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.477Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "convulsao"
+      },
+      "status": 201,
+      "duracaoMs": 7,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "_id": "6b1c0004a223ac666cb5658a",
+        "createdAt": "2026-12-11T13:52:04.476Z",
+        "updatedAt": "2026-12-11T13:52:04.476Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.485Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "sangramento"
+      },
+      "status": 201,
+      "duracaoMs": 7,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "_id": "6b1c0004a223ac666cb5658e",
+        "createdAt": "2026-12-11T13:52:04.483Z",
+        "updatedAt": "2026-12-11T13:52:04.483Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.490Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "SANGRAMENTO"
+      },
+      "status": 201,
+      "duracaoMs": 5,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "_id": "6b1c0004a223ac666cb56592",
+        "createdAt": "2026-12-11T13:52:04.489Z",
+        "updatedAt": "2026-12-11T13:52:04.489Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.495Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "desmaio"
+      },
+      "status": 201,
+      "duracaoMs": 5,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Isso pode ser uma emergência. Ligue agora para o SAMU (192) ou procure a UPA ou o pronto-socorro mais próximo. O agendamento de consultas não é indicado para situações de urgência.",
+        "_id": "6b1c0004a223ac666cb56596",
+        "createdAt": "2026-12-11T13:52:04.494Z",
+        "updatedAt": "2026-12-11T13:52:04.494Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.502Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "DESMAIO"
+      },
+      "status": 201,
+      "duracaoMs": 7,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "_id": "6b1c0004a223ac666cb5659a",
+        "createdAt": "2026-12-11T13:52:04.500Z",
+        "updatedAt": "2026-12-11T13:52:04.500Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.511Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "Quando é minha próxima consulta?"
+      },
+      "status": 201,
+      "duracaoMs": 9,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Sua próxima consulta é em 23/12/2026, 14:30, com Dra. Helena Costa (Clínica Geral). Status: agendada.",
+        "_id": "6b1c0004a223ac666cb565a0",
+        "createdAt": "2026-12-11T13:52:04.510Z",
+        "updatedAt": "2026-12-11T13:52:04.510Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.516Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "Qual medicamento posso tomar?"
+      },
+      "status": 201,
+      "duracaoMs": 6,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+        "_id": "6b1c0004a223ac666cb565a4",
+        "createdAt": "2026-12-11T13:52:04.515Z",
+        "updatedAt": "2026-12-11T13:52:04.515Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.522Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "Qual o horário de funcionamento?"
+      },
+      "status": 201,
+      "duracaoMs": 5,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "A clínica funciona de segunda a sexta, das 7h às 19h. Os horários de cada médico aparecem na tela de agendamento.",
+        "_id": "6b1c0004a223ac666cb565a8",
+        "createdAt": "2026-12-11T13:52:04.521Z",
+        "updatedAt": "2026-12-11T13:52:04.521Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.527Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "Como cancelo uma consulta?"
+      },
+      "status": 201,
+      "duracaoMs": 5,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+        "_id": "6b1c0004a223ac666cb565ac",
+        "createdAt": "2026-12-11T13:52:04.526Z",
+        "updatedAt": "2026-12-11T13:52:04.526Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.534Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "Quais médicos atendem aqui?"
+      },
+      "status": 201,
+      "duracaoMs": 7,
+      "resposta": {
+        "usuario": "6b1bffd1a223ac666cb5645a",
+        "autor": "ASSISTENTE",
+        "texto": "Nossos médicos: Dr. Ricardo Alves (Cardiologia); Dra. Helena Costa (Clínica Geral); Dra. Marina Duarte (Pediatria).",
+        "_id": "6b1c0004a223ac666cb565b1",
+        "createdAt": "2026-12-11T13:52:04.533Z",
+        "updatedAt": "2026-12-11T13:52:04.533Z",
+        "__v": 0
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.537Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      },
+      "status": 400,
+      "duracaoMs": 3,
+      "resposta": {
+        "erro": "Mensagem com no máximo 500 caracteres"
+      }
+    },
+    {
+      "instante": "2026-12-11T13:52:04.539Z",
+      "horarioBrasilia": "11/12/2026, 10:52:04",
+      "perfil": "ana",
+      "metodo": "POST",
+      "rota": "/chat",
+      "entrada": {
+        "mensagem": ""
+      },
+      "status": 400,
+      "duracaoMs": 2,
+      "resposta": {
+        "erro": "Escreva uma mensagem"
+      }
+    }
+  ]
+}

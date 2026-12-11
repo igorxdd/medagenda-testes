@@ -1,0 +1,140 @@
+{
+  "inicio": "2026-12-11T16:00:13.979Z",
+  "fim": "2026-12-11T16:00:26.305Z",
+  "ambiente": {
+    "node": "v20.20.2",
+    "api": "http://127.0.0.1:8080"
+  },
+  "resultados": [
+    {
+      "id": "CT-112",
+      "inicio": "2026-12-11T16:00:14.229Z",
+      "fim": "2026-12-11T16:00:17.307Z",
+      "via": "Interface real automatizada por Playwright; ambiente local",
+      "situacao": "Falhou",
+      "erro": "Conteúdo ultrapassa a largura da página: {\"viewport\":390,\"documento\":415}",
+      "requisicoes": [],
+      "observacao": "Agendamento pela interface retornou 201 e abriu o detalhe.; Agenda filtrada; notificações filtradas; mensagem enviada; relatório filtrado e PDF exportado.; Agendamento pela interface retornou 201 e abriu o detalhe.; Agenda filtrada; notificações filtradas; mensagem enviada; relatório filtrado e PDF exportado."
+    },
+    {
+      "id": "CT-113",
+      "inicio": "2026-12-11T16:00:17.308Z",
+      "fim": "2026-12-11T16:00:26.042Z",
+      "via": "Interface real automatizada por Playwright; ambiente local",
+      "situacao": "Falhou",
+      "erro": "Conteúdo ultrapassa a largura da página: {\"viewport\":390,\"documento\":416}",
+      "requisicoes": [],
+      "observacao": "Agendamento pela interface retornou 201 e abriu o detalhe.; Agenda filtrada; notificações filtradas; mensagem enviada; relatório filtrado e PDF exportado.; Agendamento pela interface retornou 201 e abriu o detalhe.; Agenda filtrada; notificações filtradas; mensagem enviada; relatório filtrado e PDF exportado."
+    }
+  ],
+  "registros": [
+    {
+      "caso": "CT-112",
+      "nome": "Chrome",
+      "versao": "160.0.8195.19",
+      "width": 1280,
+      "instante": "2026-12-11T16:00:15.015Z",
+      "resumo": "Agendamento pela interface retornou 201 e abriu o detalhe.",
+      "evidencia": "interface/complementar-2026-12-11T16-00-13-979Z/Chrome-1280-agendamento.png"
+    },
+    {
+      "caso": "CT-112",
+      "nome": "Chrome",
+      "width": 1280,
+      "instante": "2026-12-11T16:00:15.714Z",
+      "resumo": "Agenda filtrada; notificações filtradas; mensagem enviada; relatório filtrado e PDF exportado.",
+      "evidencia": "interface/complementar-2026-12-11T16-00-13-979Z/Chrome-1280-relatorio.png"
+    },
+    {
+      "caso": "CT-112",
+      "nome": "Chrome",
+      "width": 1280,
+      "tela": "relatorios",
+      "geometria": {
+        "viewport": 1280,
+        "documento": 1280
+      }
+    },
+    {
+      "caso": "CT-112",
+      "nome": "Chrome",
+      "versao": "160.0.8195.19",
+      "width": 390,
+      "instante": "2026-12-11T16:00:16.483Z",
+      "resumo": "Agendamento pela interface retornou 201 e abriu o detalhe.",
+      "evidencia": "interface/complementar-2026-12-11T16-00-13-979Z/Chrome-390-agendamento.png"
+    },
+    {
+      "caso": "CT-112",
+      "nome": "Chrome",
+      "width": 390,
+      "instante": "2026-12-11T16:00:17.163Z",
+      "resumo": "Agenda filtrada; notificações filtradas; mensagem enviada; relatório filtrado e PDF exportado.",
+      "evidencia": "interface/complementar-2026-12-11T16-00-13-979Z/Chrome-390-relatorio.png"
+    },
+    {
+      "caso": "CT-112",
+      "nome": "Chrome",
+      "width": 390,
+      "tela": "relatorios",
+      "geometria": {
+        "viewport": 390,
+        "documento": 415
+      }
+    },
+    {
+      "caso": "CT-113",
+      "nome": "Firefox",
+      "versao": "162.0",
+      "width": 1280,
+      "instante": "2026-12-11T16:00:20.784Z",
+      "resumo": "Agendamento pela interface retornou 201 e abriu o detalhe.",
+      "evidencia": "interface/complementar-2026-12-11T16-00-13-979Z/Firefox-1280-agendamento.png"
+    },
+    {
+      "caso": "CT-113",
+      "nome": "Firefox",
+      "width": 1280,
+      "instante": "2026-12-11T16:00:22.450Z",
+      "resumo": "Agenda filtrada; notificações filtradas; mensagem enviada; relatório filtrado e PDF exportado.",
+      "evidencia": "interface/complementar-2026-12-11T16-00-13-979Z/Firefox-1280-relatorio.png"
+    },
+    {
+      "caso": "CT-113",
+      "nome": "Firefox",
+      "width": 1280,
+      "tela": "relatorios",
+      "geometria": {
+        "viewport": 1280,
+        "documento": 1280
+      }
+    },
+    {
+      "caso": "CT-113",
+      "nome": "Firefox",
+      "versao": "162.0",
+      "width": 390,
+      "instante": "2026-12-11T16:00:23.980Z",
+      "resumo": "Agendamento pela interface retornou 201 e abriu o detalhe.",
+      "evidencia": "interface/complementar-2026-12-11T16-00-13-979Z/Firefox-390-agendamento.png"
+    },
+    {
+      "caso": "CT-113",
+      "nome": "Firefox",
+      "width": 390,
+      "instante": "2026-12-11T16:00:25.134Z",
+      "resumo": "Agenda filtrada; notificações filtradas; mensagem enviada; relatório filtrado e PDF exportado.",
+      "evidencia": "interface/complementar-2026-12-11T16-00-13-979Z/Firefox-390-relatorio.png"
+    },
+    {
+      "caso": "CT-113",
+      "nome": "Firefox",
+      "width": 390,
+      "tela": "relatorios",
+      "geometria": {
+        "viewport": 390,
+        "documento": 416
+      }
+    }
+  ]
+}

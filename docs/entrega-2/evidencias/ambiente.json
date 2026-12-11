@@ -1,0 +1,15 @@
+{
+    "registroBrasilia":  "2026-12-11T11:27:10.2393830-03:00",
+    "cpu":  "AMD Ryzen 5 5500",
+    "nucleos":  6,
+    "processadoresLogicos":  12,
+    "memoriaFisicaBytes":  17062346752,
+    "sistema":  "Microsoft Windows 11 Home Single Language",
+    "versaoWindows":  "10.0.26200",
+    "node":  "20.20.2",
+    "mongo":  "7.0.24",
+    "java":  "21.0.11 Temurin",
+    "jmeter":  "5.6.3",
+    "docker":  "Indisponivel",
+    "servidorWeb":  "Vite em localhost:8080; diferenca em relacao ao Nginx/Docker do ambiente previsto"
+}

@@ -1,0 +1,12 @@
+{
+  "casos": 117,
+  "requisitos": 41,
+  "coberturaDeProjeto": 100,
+  "situacoes": {
+    "Passou": 80,
+    "Falhou": 37,
+    "Bloqueado": 0,
+    "Não executado": 0
+  },
+  "pendentes": []
+}

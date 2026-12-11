@@ -1,0 +1,24 @@
+[
+  {
+    "arquivo": "exploracao-consultas.pdf",
+    "paginas": [
+      {
+        "pagina": 1,
+        "texto": "Clínica MedAgenda \nRua das Acácias, 120 · Centro · (83) 3333-0000 \nRelatório de consultas \nPeríodo:   01/12/2026 a 11/12/2026 \nEmitido por:   Administrador do Sistema \nResumo \nTotal   Agend.   Confirm.   Em atend.   Realiz.   Cancel.   Faltas   % faltas   % cancel. \n35   0   0   0   21   6   8   22,9%   17,1% \nPor médico \nMédico   Total   Realizadas   Faltas \nDra. Helena Costa   19   11   5 \nDr. Ricardo Alves   9   5   1 \nDra. Marina Duarte   7   5   2 \nConsultas do período \nData/hora   Paciente   Médico   Tipo   Situação \n01/12 11:40   Patrícia Gomes   Dr. Ricardo Alves   Primeira   Cancelada \n01/12 12:00   Ana Beatriz Souza   Dra. Helena Costa   Primeira   Realizada \n01/12 12:20   Carlos Eduardo Lima   Dr. Ricardo Alves   Primeira   Realizada \n01/12 14:30   Carlos Eduardo Lima   Dra. Helena Costa   Primeira   Faltou \n01/12 16:20   Thiago Barbosa   Dr. Ricardo Alves   Primeira   Cancelada \n01/12 19:30   Patrícia Gomes   Dra. Helena Costa   Primeira   Faltou \n02/12 13:30   Roberto Farias   Dra. Helena Costa   Primeira   Faltou \n02/12 17:20   Helena Vitória Ramos   Dra. Marina Duarte   Primeira   Realizada \n02/12 19:20   Helena Vitória Ramos   Dra. Marina Duarte   Primeira   Faltou \n03/12 15:00   Fernanda Rocha Alves   Dr. Ricardo Alves   Primeira   Realizada \n03/12 17:40   Carlos Eduardo Lima   Dr. Ricardo Alves   Primeira   Faltou \n03/12 18:00   Carlos Eduardo Lima   Dra. Helena Costa   Primeira   Faltou \n03/12 19:00   Carlos Eduardo Lima   Dra. Helena Costa   Primeira   Realizada \n03/12 20:30   Luíza Martins Costa   Dra. Helena Costa   Primeira   Realizada \n04/12 17:00   Miguel Duarte Neves   Dra. Marina Duarte   Primeira   Realizada \n04/12 18:00   José Antônio Pereira   Dra. Helena Costa   Primeira   Cancelada \n04/12 18:40   Helena Vitória Ramos   Dra. Marina Duarte   Primeira   Faltou \n04/12 19:00   Roberto Farias   Dra. Helena Costa   Primeira   Realizada \n07/12 13:00   Ana Beatriz Souza   Dra. Helena Costa   Primeira   Realizada \n07/12 14:00   Patrícia Gomes   Dra. Helena Costa   Primeira   Faltou "
+      },
+      {
+        "pagina": 2,
+        "texto": "07/12 17:00   Roberto Farias   Dra. Helena Costa   Primeira   Cancelada \n07/12 19:00   Helena Vitória Ramos   Dra. Marina Duarte   Primeira   Realizada \n07/12 19:40   Miguel Duarte Neves   Dra. Marina Duarte   Primeira   Realizada \n08/12 14:30   Fernanda Rocha Alves   Dra. Helena Costa   Primeira   Realizada \n08/12 15:00   Roberto Farias   Dr. Ricardo Alves   Primeira   Realizada \n08/12 17:00   José Antônio Pereira   Dr. Ricardo Alves   Primeira   Cancelada \n09/12 13:00   Roberto Farias   Dra. Helena Costa   Primeira   Realizada \n09/12 13:30   Ana Beatriz Souza   Dra. Helena Costa   Primeira   Realizada \n09/12 16:00   Helena Vitória Ramos   Dra. Marina Duarte   Primeira   Realizada \n09/12 20:30   Patrícia Gomes   Dra. Helena Costa   Primeira   Realizada \n10/12 12:00   Luíza Martins Costa   Dra. Helena Costa   Primeira   Realizada \n10/12 13:30   Thiago Barbosa   Dra. Helena Costa   Primeira   Realizada \n10/12 16:20   Thiago Barbosa   Dr. Ricardo Alves   Primeira   Realizada \n10/12 17:00   José Antônio Pereira   Dr. Ricardo Alves   Primeira   Realizada \n10/12 19:30   Carlos Eduardo Lima   Dra. Helena Costa   Primeira   Cancelada \nGerado em 11/12/2026, 10:52 · Clínica MedAgenda "
+      }
+    ]
+  },
+  {
+    "arquivo": "exploracao-financeiro.pdf",
+    "paginas": [
+      {
+        "pagina": 1,
+        "texto": "Clínica MedAgenda \nRua das Acácias, 120 · Centro · (83) 3333-0000 \nRelatório financeiro \nPeríodo:   01/12/2026 a 11/12/2026 \nReceita total:   R$ 6.850,00 \nAtendimentos:   27 \nTicket médio:   R$ 253,70 \nPor médico \nMédico   Atendimentos   Receita \nDr. Ricardo Alves   8   R$ 2.800,00 \nDra. Helena Costa   14   R$ 2.800,00 \nDra. Marina Duarte   5   R$ 1.250,00 \nPor convênio \nConvênio   Atendimentos   Receita \nParticular   12   R$ 3.000,00 \nBem Estar Saúde   8   R$ 2.200,00 \nPlano Saúde Vida   7   R$ 1.650,00 \nGerado em 11/12/2026, 10:52 · Documento de uso interno "
+      }
+    ]
+  }
+]

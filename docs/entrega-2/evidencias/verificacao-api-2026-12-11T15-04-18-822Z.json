@@ -1,0 +1,3679 @@
+{
+  "inicio": "2026-12-11T15:04:18.822Z",
+  "fim": "2026-12-11T15:04:22.224Z",
+  "ambiente": {
+    "node": "v20.20.2",
+    "api": "http://127.0.0.1:3000/api",
+    "mongo": "mongodb://127.0.0.1:27017/medagenda"
+  },
+  "resumo": {
+    "Passou": 0,
+    "Falhou": 29,
+    "Bloqueado": 0
+  },
+  "resultados": [
+    {
+      "id": "CT-013",
+      "titulo": "Recepção não cria conta de paciente",
+      "inicio": "2026-12-11T15:04:19.277Z",
+      "fim": "2026-12-11T15:04:19.377Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 403; {\"nome\":\"Recepção Teste\",\"email\":\"conta.1797001459288.2@teste.invalid\",\"perfil\":\"PACIENTE\",\"telefone\":\"\",\"ativo\":true,\"crm\":\"\",\"especialidade\":\"\",\"valorConsulta\":0,\"duracaoConsulta\":30,\"paciente\":\"6b1c10f3e9454aab1466f64e\",\"_id\":\"6b1c10f3a2\n\n201 !== 403\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.278-60",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f64e",
+            "createdAt": "2026-12-11T15:04:19.283Z",
+            "updatedAt": "2026-12-11T15:04:19.283Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.365Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/usuarios",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "nome": "Recepção Teste",
+            "email": "conta.1797001459288.2@teste.invalid",
+            "perfil": "PACIENTE",
+            "pacienteId": "6b1c10f3e9454aab1466f64e"
+          },
+          "status": 201,
+          "resposta": {
+            "nome": "Recepção Teste",
+            "email": "conta.1797001459288.2@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f3e9454aab1466f64e",
+            "_id": "6b1c10f3a223ac666cb9fa27",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:19.362Z",
+            "updatedAt": "2026-12-11T15:04:19.362Z"
+          },
+          "ms": 77
+        }
+      ]
+    },
+    {
+      "id": "CT-027",
+      "titulo": "CPF com dígitos verificadores inválidos",
+      "inicio": "2026-12-11T15:04:19.378Z",
+      "fim": "2026-12-11T15:04:19.390Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 400; {\"nome\":\"Paciente Fase Dois\",\"cpf\":\"123.456.789-00\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"(83) 99999-9999\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"_id\":\"6b1c10f3a2\n\n201 !== 400\n",
+      "preparacoes": [],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.383Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/pacientes",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "123.456.789-00",
+            "dataNascimento": "1995-05-15",
+            "telefone": "(83) 99999-9999"
+          },
+          "status": 201,
+          "resposta": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "123.456.789-00",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3a223ac666cb9fa29",
+            "createdAt": "2026-12-11T15:04:19.381Z",
+            "updatedAt": "2026-12-11T15:04:19.381Z",
+            "__v": 0
+          },
+          "ms": 5
+        }
+      ]
+    },
+    {
+      "id": "CT-029",
+      "titulo": "CPF já cadastrado",
+      "inicio": "2026-12-11T15:04:19.391Z",
+      "fim": "2026-12-11T15:04:19.405Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 409; {\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.395-24\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"(83) 99999-9999\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"_id\":\"6b1c10f3a2\n\n201 !== 409\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.395-24",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f65a",
+            "createdAt": "2026-12-11T15:04:19.391Z",
+            "updatedAt": "2026-12-11T15:04:19.391Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.398Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/pacientes",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.395-24",
+            "dataNascimento": "1995-05-15",
+            "telefone": "(83) 99999-9999"
+          },
+          "status": 201,
+          "resposta": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.395-24",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3a223ac666cb9fa2b",
+            "createdAt": "2026-12-11T15:04:19.396Z",
+            "updatedAt": "2026-12-11T15:04:19.396Z",
+            "__v": 0
+          },
+          "ms": 5
+        }
+      ]
+    },
+    {
+      "id": "CT-030",
+      "titulo": "Nascimento amanhã",
+      "inicio": "2026-12-11T15:04:19.405Z",
+      "fim": "2026-12-11T15:04:19.438Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 400; {\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.430-41\",\"dataNascimento\":\"2026-12-12T00:00:00.000Z\",\"sexo\":\"OUTRO\",\"telefone\":\"(83) 99999-9999\",\"email\":\"\",\"convenio\":\"Particular\",\"carteirinha\":\"\",\"alergias\":\"\",\"observacoes\":\"\",\"_id\":\"6b1c10f3a2\n\n201 !== 400\n",
+      "preparacoes": [],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.431Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/pacientes",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.430-41",
+            "dataNascimento": "2026-12-12",
+            "telefone": "(83) 99999-9999"
+          },
+          "status": 201,
+          "resposta": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.430-41",
+            "dataNascimento": "2026-12-12T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3a223ac666cb9fa2d",
+            "createdAt": "2026-12-11T15:04:19.428Z",
+            "updatedAt": "2026-12-11T15:04:19.428Z",
+            "__v": 0
+          },
+          "ms": 7
+        }
+      ]
+    },
+    {
+      "id": "CT-040",
+      "titulo": "Recepção não agenda no passado",
+      "inicio": "2026-12-11T15:04:19.438Z",
+      "fim": "2026-12-11T15:04:19.469Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 422; {\"_id\":\"6b1c10f3a223ac666cb9fa33\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f666\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.445-28\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n201 !== 422\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.445-28",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f666",
+            "createdAt": "2026-12-11T15:04:19.439Z",
+            "updatedAt": "2026-12-11T15:04:19.439Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.462Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "pacienteId": "6b1c10f3e9454aab1466f666",
+            "medicoId": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2026-10-12T17:00:00.000Z"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1c10f3a223ac666cb9fa33",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f666",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.445-28",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-10-12T17:00:00.000Z",
+            "fim": "2026-10-12T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1c0469012b0d61b5e51372",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:19.449Z",
+            "updatedAt": "2026-12-11T15:04:19.449Z",
+            "__v": 0
+          },
+          "ms": 21
+        }
+      ]
+    },
+    {
+      "id": "CT-041",
+      "titulo": "Encaixe não termina depois do bloco",
+      "inicio": "2026-12-11T15:04:19.469Z",
+      "fim": "2026-12-11T15:04:19.497Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 422; {\"_id\":\"6b1c10f3a223ac666cb9fa42\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f66d\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.477-05\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n201 !== 422\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.477-05",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f66d",
+            "createdAt": "2026-12-11T15:04:19.471Z",
+            "updatedAt": "2026-12-11T15:04:19.471Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.491Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "pacienteId": "6b1c10f3e9454aab1466f66d",
+            "medicoId": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T20:45:00.000Z"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1c10f3a223ac666cb9fa42",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f66d",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.477-05",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-02-15T20:45:00.000Z",
+            "fim": "2027-02-15T21:15:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1c0469012b0d61b5e51372",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:19.480Z",
+            "updatedAt": "2026-12-11T15:04:19.480Z",
+            "__v": 0
+          },
+          "ms": 18
+        }
+      ]
+    },
+    {
+      "id": "CT-042",
+      "titulo": "Sobreposição parcial recusada",
+      "inicio": "2026-12-11T15:04:19.497Z",
+      "fim": "2026-12-11T15:04:19.531Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 409; {\"_id\":\"6b1c10f3a223ac666cb9fa51\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f678\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.512-22\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n201 !== 409\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.506-84",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f674",
+            "createdAt": "2026-12-11T15:04:19.498Z",
+            "updatedAt": "2026-12-11T15:04:19.498Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f3e9454aab1466f674",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f3e9454aab1466f676",
+            "createdAt": "2026-12-11T15:04:19.500Z",
+            "updatedAt": "2026-12-11T15:04:19.500Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.512-22",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f678",
+            "createdAt": "2026-12-11T15:04:19.503Z",
+            "updatedAt": "2026-12-11T15:04:19.503Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.525Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "pacienteId": "6b1c10f3e9454aab1466f678",
+            "medicoId": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:15:00.000Z"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1c10f3a223ac666cb9fa51",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f678",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.512-22",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-02-15T17:15:00.000Z",
+            "fim": "2027-02-15T17:45:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1c0469012b0d61b5e51372",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:19.512Z",
+            "updatedAt": "2026-12-11T15:04:19.512Z",
+            "__v": 0
+          },
+          "ms": 21
+        }
+      ]
+    },
+    {
+      "id": "CT-044",
+      "titulo": "Paciente agenda com 119 minutos de antecedência",
+      "inicio": "2026-12-11T15:04:19.531Z",
+      "fim": "2026-12-11T15:04:19.783Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 422; {\"_id\":\"6b1c10f3a223ac666cb9fa61\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f67f\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.542-48\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n201 !== 422\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.542-48",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f67f",
+            "createdAt": "2026-12-11T15:04:19.532Z",
+            "updatedAt": "2026-12-11T15:04:19.532Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Paciente Teste Fase Dois",
+            "email": "fase2.1797001459534.12@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f3e9454aab1466f67f",
+            "_id": "6b1c10f3e9454aab1466f681",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:19.612Z",
+            "updatedAt": "2026-12-11T15:04:19.612Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Médico Teste Fase Dois",
+            "email": "medico.1797001459688.13@teste.invalid",
+            "perfil": "MEDICO",
+            "telefone": "",
+            "ativo": true,
+            "crm": "CRM/PB 99999",
+            "especialidade": "Teste",
+            "valorConsulta": 200,
+            "duracaoConsulta": 30,
+            "agenda": [
+              {
+                "diaSemana": 0,
+                "inicio": "00:00",
+                "fim": "23:59"
+              },
+              {
+                "diaSemana": 1,
+                "inicio": "00:00",
+                "fim": "23:59"
+              },
+              {
+                "diaSemana": 2,
+                "inicio": "00:00",
+                "fim": "23:59"
+              },
+              {
+                "diaSemana": 3,
+                "inicio": "00:00",
+                "fim": "23:59"
+              },
+              {
+                "diaSemana": 4,
+                "inicio": "00:00",
+                "fim": "23:59"
+              },
+              {
+                "diaSemana": 5,
+                "inicio": "00:00",
+                "fim": "23:59"
+              },
+              {
+                "diaSemana": 6,
+                "inicio": "00:00",
+                "fim": "23:59"
+              }
+            ],
+            "_id": "6b1c10f3e9454aab1466f683",
+            "createdAt": "2026-12-11T15:04:19.757Z",
+            "updatedAt": "2026-12-11T15:04:19.757Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.688Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "entrada": {
+            "email": "fase2.1797001459534.12@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c10f3e9454aab1466f681",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1797001459534.12@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c10f3e9454aab1466f67f",
+              "agenda": [],
+              "createdAt": "2026-12-11T15:04:19.612Z",
+              "updatedAt": "2026-12-11T15:04:19.612Z"
+            }
+          },
+          "ms": 74
+        },
+        {
+          "hora": "2026-12-11T15:04:19.778Z",
+          "perfil": "teste",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "pacienteId": "6b1c10f3e9454aab1466f67f",
+            "medicoId": "6b1c10f3e9454aab1466f683",
+            "inicio": "2026-12-11T17:03:19.760Z"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1c10f3a223ac666cb9fa61",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f67f",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.542-48",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c10f3e9454aab1466f683",
+              "nome": "Médico Teste Fase Dois",
+              "crm": "CRM/PB 99999",
+              "especialidade": "Teste"
+            },
+            "inicio": "2026-12-11T17:03:19.760Z",
+            "fim": "2026-12-11T17:33:19.760Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1c10f3e9454aab1466f681",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:19.767Z",
+            "updatedAt": "2026-12-11T15:04:19.767Z",
+            "__v": 0
+          },
+          "ms": 18
+        }
+      ]
+    },
+    {
+      "id": "CT-049",
+      "titulo": "Quarta consulta com confirmadas na contagem",
+      "inicio": "2026-12-11T15:04:19.783Z",
+      "fim": "2026-12-11T15:04:19.814Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 422; {\"_id\":\"6b1c10f3a223ac666cb9fa72\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f68a\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.797-47\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n201 !== 422\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.797-47",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f68a",
+            "createdAt": "2026-12-11T15:04:19.783Z",
+            "updatedAt": "2026-12-11T15:04:19.783Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f3e9454aab1466f68a",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-03-01T17:00:00.000Z",
+            "fim": "2027-03-01T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f3e9454aab1466f68c",
+            "createdAt": "2026-12-11T15:04:19.786Z",
+            "updatedAt": "2026-12-11T15:04:19.786Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f3e9454aab1466f68a",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-03-08T17:00:00.000Z",
+            "fim": "2027-03-08T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f3e9454aab1466f68e",
+            "createdAt": "2026-12-11T15:04:19.788Z",
+            "updatedAt": "2026-12-11T15:04:19.788Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f3e9454aab1466f68a",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-03-15T17:00:00.000Z",
+            "fim": "2027-03-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CONFIRMADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f3e9454aab1466f690",
+            "createdAt": "2026-12-11T15:04:19.789Z",
+            "updatedAt": "2026-12-11T15:04:19.789Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.808Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "pacienteId": "6b1c10f3e9454aab1466f68a",
+            "medicoId": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1c10f3a223ac666cb9fa72",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f68a",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.797-47",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1c0469012b0d61b5e51372",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:19.797Z",
+            "updatedAt": "2026-12-11T15:04:19.797Z",
+            "__v": 0
+          },
+          "ms": 19
+        }
+      ]
+    },
+    {
+      "id": "CT-052",
+      "titulo": "Retorno após faltou há 10 dias",
+      "inicio": "2026-12-11T15:04:19.814Z",
+      "fim": "2026-12-11T15:04:19.854Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 422; {\"_id\":\"6b1c10f3a223ac666cb9fa82\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f697\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.829-69\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n201 !== 422\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.829-69",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f697",
+            "createdAt": "2026-12-11T15:04:19.815Z",
+            "updatedAt": "2026-12-11T15:04:19.815Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f3e9454aab1466f697",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-05T17:00:00.000Z",
+            "fim": "2027-02-05T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f3e9454aab1466f699",
+            "createdAt": "2026-12-11T15:04:19.817Z",
+            "updatedAt": "2026-12-11T15:04:19.817Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.846Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "pacienteId": "6b1c10f3e9454aab1466f697",
+            "medicoId": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "tipo": "RETORNO"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1c10f3a223ac666cb9fa82",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f697",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.829-69",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "RETORNO",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 0,
+            "convenio": "Particular",
+            "criadaPor": "6b1c0469012b0d61b5e51372",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:19.830Z",
+            "updatedAt": "2026-12-11T15:04:19.830Z",
+            "__v": 0
+          },
+          "ms": 28
+        }
+      ]
+    },
+    {
+      "id": "CT-053",
+      "titulo": "Retorno após cancelada há 10 dias",
+      "inicio": "2026-12-11T15:04:19.854Z",
+      "fim": "2026-12-11T15:04:19.882Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 201; esperado 422; {\"_id\":\"6b1c10f3a223ac666cb9fa92\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f6a0\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.870-90\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n201 !== 422\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.870-90",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f6a0",
+            "createdAt": "2026-12-11T15:04:19.855Z",
+            "updatedAt": "2026-12-11T15:04:19.855Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f3e9454aab1466f6a0",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-05T17:00:00.000Z",
+            "fim": "2027-02-05T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f3e9454aab1466f6a2",
+            "createdAt": "2026-12-11T15:04:19.858Z",
+            "updatedAt": "2026-12-11T15:04:19.858Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.878Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "pacienteId": "6b1c10f3e9454aab1466f6a0",
+            "medicoId": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "tipo": "RETORNO"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1c10f3a223ac666cb9fa92",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f6a0",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.870-90",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "RETORNO",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 0,
+            "convenio": "Particular",
+            "criadaPor": "6b1c0469012b0d61b5e51372",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:19.868Z",
+            "updatedAt": "2026-12-11T15:04:19.868Z",
+            "__v": 0
+          },
+          "ms": 18
+        }
+      ]
+    },
+    {
+      "id": "CT-057",
+      "titulo": "Atendimento não começa em outro dia",
+      "inicio": "2026-12-11T15:04:19.882Z",
+      "fim": "2026-12-11T15:04:19.901Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 200; esperado 422; {\"_id\":\"6b1c10f3e9454aab1466f6ab\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f6a9\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.900-40\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n200 !== 422\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.900-40",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f6a9",
+            "createdAt": "2026-12-11T15:04:19.883Z",
+            "updatedAt": "2026-12-11T15:04:19.883Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f3e9454aab1466f6a9",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CONFIRMADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f3e9454aab1466f6ab",
+            "createdAt": "2026-12-11T15:04:19.885Z",
+            "updatedAt": "2026-12-11T15:04:19.885Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.896Z",
+          "perfil": "helena",
+          "metodo": "PATCH",
+          "rota": "/consultas/6b1c10f3e9454aab1466f6ab/iniciar",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "motivo": "Teste"
+          },
+          "status": 200,
+          "resposta": {
+            "_id": "6b1c10f3e9454aab1466f6ab",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f6a9",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.900-40",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "EM_ATENDIMENTO",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:19.885Z",
+            "updatedAt": "2026-12-11T15:04:19.893Z",
+            "__v": 0
+          },
+          "ms": 10
+        }
+      ]
+    },
+    {
+      "id": "CT-060",
+      "titulo": "Realizada não pode virar Cancelada",
+      "inicio": "2026-12-11T15:04:19.901Z",
+      "fim": "2026-12-11T15:04:19.925Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 200; esperado 422; {\"_id\":\"6b1c10f3e9454aab1466f6b4\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f6b2\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.919-50\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n200 !== 422\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.919-50",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f6b2",
+            "createdAt": "2026-12-11T15:04:19.902Z",
+            "updatedAt": "2026-12-11T15:04:19.902Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f3e9454aab1466f6b2",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f3e9454aab1466f6b4",
+            "createdAt": "2026-12-11T15:04:19.904Z",
+            "updatedAt": "2026-12-11T15:04:19.904Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:19.919Z",
+          "perfil": "recepcao",
+          "metodo": "PATCH",
+          "rota": "/consultas/6b1c10f3e9454aab1466f6b4/cancelar",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "motivo": "Teste"
+          },
+          "status": 200,
+          "resposta": {
+            "_id": "6b1c10f3e9454aab1466f6b4",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f6b2",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.919-50",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "Teste",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:19.904Z",
+            "updatedAt": "2026-12-11T15:04:19.912Z",
+            "__v": 0,
+            "canceladaPor": "6b1c0469012b0d61b5e51372"
+          },
+          "ms": 13
+        }
+      ]
+    },
+    {
+      "id": "CT-063",
+      "titulo": "Paciente cancela com 1439 minutos de antecedência",
+      "inicio": "2026-12-11T15:04:19.925Z",
+      "fim": "2026-12-11T15:04:20.098Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 200; esperado 422; {\"_id\":\"6b1c10f4e9454aab1466f6bf\",\"paciente\":{\"_id\":\"6b1c10f3e9454aab1466f6bb\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.459.945-41\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n200 !== 422\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.459.945-41",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f3e9454aab1466f6bb",
+            "createdAt": "2026-12-11T15:04:19.926Z",
+            "updatedAt": "2026-12-11T15:04:19.926Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Paciente Teste Fase Dois",
+            "email": "fase2.1797001459928.20@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f3e9454aab1466f6bb",
+            "_id": "6b1c10f3e9454aab1466f6bd",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:19.994Z",
+            "updatedAt": "2026-12-11T15:04:19.994Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f3e9454aab1466f6bb",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2026-12-12T15:03:20.075Z",
+            "fim": "2026-12-12T15:33:20.075Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f6bf",
+            "createdAt": "2026-12-11T15:04:20.076Z",
+            "updatedAt": "2026-12-11T15:04:20.076Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.075Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "entrada": {
+            "email": "fase2.1797001459928.20@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c10f3e9454aab1466f6bd",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1797001459928.20@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c10f3e9454aab1466f6bb",
+              "agenda": [],
+              "createdAt": "2026-12-11T15:04:19.994Z",
+              "updatedAt": "2026-12-11T15:04:19.994Z"
+            }
+          },
+          "ms": 79
+        },
+        {
+          "hora": "2026-12-11T15:04:20.092Z",
+          "perfil": "teste",
+          "metodo": "PATCH",
+          "rota": "/consultas/6b1c10f4e9454aab1466f6bf/cancelar",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "motivo": "Teste de prazo"
+          },
+          "status": 200,
+          "resposta": {
+            "_id": "6b1c10f4e9454aab1466f6bf",
+            "paciente": {
+              "_id": "6b1c10f3e9454aab1466f6bb",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.459.945-41",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2026-12-12T15:03:20.075Z",
+            "fim": "2026-12-12T15:33:20.075Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "Teste de prazo",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:20.076Z",
+            "updatedAt": "2026-12-11T15:04:20.084Z",
+            "__v": 0,
+            "canceladaPor": "6b1c10f3e9454aab1466f6bd"
+          },
+          "ms": 15
+        }
+      ]
+    },
+    {
+      "id": "CT-066",
+      "titulo": "Outro médico não altera prontuário",
+      "inicio": "2026-12-11T15:04:20.098Z",
+      "fim": "2026-12-11T15:04:20.117Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 200; esperado 403; {\"_id\":\"6b1c10f4e9454aab1466f6c8\",\"paciente\":{\"_id\":\"6b1c10f4e9454aab1466f6c6\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.460.119-08\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n200 !== 403\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.119-08",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f6c6",
+            "createdAt": "2026-12-11T15:04:20.099Z",
+            "updatedAt": "2026-12-11T15:04:20.099Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f6c6",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "EM_ATENDIMENTO",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f6c8",
+            "createdAt": "2026-12-11T15:04:20.100Z",
+            "updatedAt": "2026-12-11T15:04:20.100Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.112Z",
+          "perfil": "ricardo",
+          "metodo": "PUT",
+          "rota": "/consultas/6b1c10f4e9454aab1466f6c8/prontuario",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "diagnostico": "Teste",
+            "atestadoDias": 0
+          },
+          "status": 200,
+          "resposta": {
+            "_id": "6b1c10f4e9454aab1466f6c8",
+            "paciente": {
+              "_id": "6b1c10f4e9454aab1466f6c6",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.460.119-08",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "EM_ATENDIMENTO",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": {
+              "queixa": "",
+              "anamnese": "",
+              "diagnostico": "Teste",
+              "conduta": "",
+              "prescricao": [],
+              "atestadoDias": 0,
+              "registradoPor": "6b1c0469012b0d61b5e5136e",
+              "registradoEm": "2026-12-11T15:04:20.108Z"
+            },
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:20.100Z",
+            "updatedAt": "2026-12-11T15:04:20.110Z",
+            "__v": 0
+          },
+          "ms": 11
+        }
+      ]
+    },
+    {
+      "id": "CT-067",
+      "titulo": "Atestado de -1 dias",
+      "inicio": "2026-12-11T15:04:20.117Z",
+      "fim": "2026-12-11T15:04:20.134Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 200; esperado 400; {\"_id\":\"6b1c10f4e9454aab1466f6d1\",\"paciente\":{\"_id\":\"6b1c10f4e9454aab1466f6cf\",\"nome\":\"Paciente Fase Dois\",\"cpf\":\"761.460.139-43\",\"dataNascimento\":\"1995-05-15T00:00:00.000Z\",\"telefone\":\"(83) 99999-9999\",\"convenio\":\"Particular\",\"alergias\":\"\"\n\n200 !== 400\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.139-43",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f6cf",
+            "createdAt": "2026-12-11T15:04:20.117Z",
+            "updatedAt": "2026-12-11T15:04:20.117Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f6cf",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "EM_ATENDIMENTO",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f6d1",
+            "createdAt": "2026-12-11T15:04:20.119Z",
+            "updatedAt": "2026-12-11T15:04:20.119Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.130Z",
+          "perfil": "helena",
+          "metodo": "PUT",
+          "rota": "/consultas/6b1c10f4e9454aab1466f6d1/prontuario",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "diagnostico": "Teste",
+            "atestadoDias": -1
+          },
+          "status": 200,
+          "resposta": {
+            "_id": "6b1c10f4e9454aab1466f6d1",
+            "paciente": {
+              "_id": "6b1c10f4e9454aab1466f6cf",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.460.139-43",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "EM_ATENDIMENTO",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": {
+              "queixa": "",
+              "anamnese": "",
+              "diagnostico": "Teste",
+              "conduta": "",
+              "prescricao": [],
+              "atestadoDias": -1,
+              "registradoPor": "6b1c0469012b0d61b5e5136c",
+              "registradoEm": "2026-12-11T15:04:20.127Z"
+            },
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:20.119Z",
+            "updatedAt": "2026-12-11T15:04:20.127Z",
+            "__v": 0
+          },
+          "ms": 9
+        }
+      ]
+    },
+    {
+      "id": "CT-078",
+      "titulo": "Marcar todas quando há mais de dez notificações",
+      "inicio": "2026-12-11T15:04:20.134Z",
+      "fim": "2026-12-11T15:04:20.319Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "Expected values to be strictly equal:\n\n4 !== 0\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.157-25",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f6d8",
+            "createdAt": "2026-12-11T15:04:20.135Z",
+            "updatedAt": "2026-12-11T15:04:20.135Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Paciente Teste Fase Dois",
+            "email": "fase2.1797001460136.24@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f4e9454aab1466f6d8",
+            "_id": "6b1c10f4e9454aab1466f6da",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:20.203Z",
+            "updatedAt": "2026-12-11T15:04:20.203Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6dc",
+            "createdAt": "2026-12-11T15:04:20.285Z",
+            "updatedAt": "2026-12-11T15:04:20.285Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6de",
+            "createdAt": "2026-12-11T15:04:20.288Z",
+            "updatedAt": "2026-12-11T15:04:20.288Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6e0",
+            "createdAt": "2026-12-11T15:04:20.289Z",
+            "updatedAt": "2026-12-11T15:04:20.289Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6e2",
+            "createdAt": "2026-12-11T15:04:20.290Z",
+            "updatedAt": "2026-12-11T15:04:20.290Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6e4",
+            "createdAt": "2026-12-11T15:04:20.291Z",
+            "updatedAt": "2026-12-11T15:04:20.291Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6e6",
+            "createdAt": "2026-12-11T15:04:20.292Z",
+            "updatedAt": "2026-12-11T15:04:20.292Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6e8",
+            "createdAt": "2026-12-11T15:04:20.294Z",
+            "updatedAt": "2026-12-11T15:04:20.294Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6ea",
+            "createdAt": "2026-12-11T15:04:20.295Z",
+            "updatedAt": "2026-12-11T15:04:20.295Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6ec",
+            "createdAt": "2026-12-11T15:04:20.296Z",
+            "updatedAt": "2026-12-11T15:04:20.296Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6ee",
+            "createdAt": "2026-12-11T15:04:20.297Z",
+            "updatedAt": "2026-12-11T15:04:20.297Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6f0",
+            "createdAt": "2026-12-11T15:04:20.298Z",
+            "updatedAt": "2026-12-11T15:04:20.298Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6f2",
+            "createdAt": "2026-12-11T15:04:20.299Z",
+            "updatedAt": "2026-12-11T15:04:20.299Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6f4",
+            "createdAt": "2026-12-11T15:04:20.299Z",
+            "updatedAt": "2026-12-11T15:04:20.299Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Notificacao",
+          "dados": {
+            "usuario": "6b1c10f4e9454aab1466f6da",
+            "tipo": "INFO",
+            "titulo": "Teste",
+            "lida": false,
+            "_id": "6b1c10f4e9454aab1466f6f6",
+            "createdAt": "2026-12-11T15:04:20.300Z",
+            "updatedAt": "2026-12-11T15:04:20.300Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.285Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "entrada": {
+            "email": "fase2.1797001460136.24@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c10f4e9454aab1466f6da",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1797001460136.24@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c10f4e9454aab1466f6d8",
+              "agenda": [],
+              "createdAt": "2026-12-11T15:04:20.203Z",
+              "updatedAt": "2026-12-11T15:04:20.203Z"
+            }
+          },
+          "ms": 80
+        },
+        {
+          "hora": "2026-12-11T15:04:20.310Z",
+          "perfil": "teste",
+          "metodo": "PATCH",
+          "rota": "/notificacoes/lidas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "status": 200,
+          "resposta": {
+            "marcadas": 10
+          },
+          "ms": 9
+        },
+        {
+          "hora": "2026-12-11T15:04:20.314Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/notificacoes/contagem",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "status": 200,
+          "resposta": {
+            "naoLidas": 4
+          },
+          "ms": 4
+        }
+      ]
+    },
+    {
+      "id": "CT-082",
+      "titulo": "Taxa de faltas usa realizadas e faltas",
+      "inicio": "2026-12-11T15:04:20.319Z",
+      "fim": "2026-12-11T15:04:20.349Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 0.2\n- 0.3333333333333333",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.344-36",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f6fd",
+            "createdAt": "2026-12-11T15:04:20.320Z",
+            "updatedAt": "2026-12-11T15:04:20.320Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f6fd",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-06-14T17:00:00.000Z",
+            "fim": "2027-06-14T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f6ff",
+            "createdAt": "2026-12-11T15:04:20.323Z",
+            "updatedAt": "2026-12-11T15:04:20.323Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.350-84",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f701",
+            "createdAt": "2026-12-11T15:04:20.325Z",
+            "updatedAt": "2026-12-11T15:04:20.325Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f701",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-06-14T17:00:00.000Z",
+            "fim": "2027-06-14T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f703",
+            "createdAt": "2026-12-11T15:04:20.326Z",
+            "updatedAt": "2026-12-11T15:04:20.326Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.354-08",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f705",
+            "createdAt": "2026-12-11T15:04:20.328Z",
+            "updatedAt": "2026-12-11T15:04:20.328Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f705",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-06-14T17:00:00.000Z",
+            "fim": "2027-06-14T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "FALTOU",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f707",
+            "createdAt": "2026-12-11T15:04:20.329Z",
+            "updatedAt": "2026-12-11T15:04:20.329Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.358-31",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f709",
+            "createdAt": "2026-12-11T15:04:20.330Z",
+            "updatedAt": "2026-12-11T15:04:20.330Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f709",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-06-14T17:00:00.000Z",
+            "fim": "2027-06-14T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f70b",
+            "createdAt": "2026-12-11T15:04:20.332Z",
+            "updatedAt": "2026-12-11T15:04:20.332Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.362-18",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f70d",
+            "createdAt": "2026-12-11T15:04:20.333Z",
+            "updatedAt": "2026-12-11T15:04:20.333Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f70d",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-06-14T17:00:00.000Z",
+            "fim": "2027-06-14T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f70f",
+            "createdAt": "2026-12-11T15:04:20.334Z",
+            "updatedAt": "2026-12-11T15:04:20.334Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.344Z",
+          "perfil": "admin",
+          "metodo": "GET",
+          "rota": "/relatorios/consultas?inicio=2027-06-14&fim=2027-06-15",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "status": 200,
+          "resposta": {
+            "periodo": {
+              "inicio": "2027-06-14",
+              "fim": "2027-06-15"
+            },
+            "total": 5,
+            "porStatus": {
+              "AGENDADA": 1,
+              "CONFIRMADA": 0,
+              "EM_ATENDIMENTO": 0,
+              "REALIZADA": 2,
+              "CANCELADA": 1,
+              "FALTOU": 1
+            },
+            "taxaFaltas": 0.2,
+            "taxaCancelamento": 0.2,
+            "porMedico": [
+              {
+                "medico": "Dra. Helena Costa",
+                "total": 5,
+                "realizadas": 2,
+                "faltas": 1
+              }
+            ],
+            "consultas": [
+              {
+                "_id": "6b1c10f4e9454aab1466f6ff",
+                "paciente": {
+                  "_id": "6b1c10f4e9454aab1466f6fd",
+                  "nome": "Paciente Fase Dois"
+                },
+                "medico": {
+                  "_id": "6b1c0469012b0d61b5e5136c",
+                  "nome": "Dra. Helena Costa",
+                  "especialidade": "Clínica Geral"
+                },
+                "inicio": "2027-06-14T17:00:00.000Z",
+                "fim": "2027-06-14T17:30:00.000Z",
+                "tipo": "PRIMEIRA",
+                "status": "REALIZADA",
+                "motivo": "",
+                "valor": 200,
+                "convenio": "Particular",
+                "motivoCancelamento": "",
+                "lembreteEnviado": false,
+                "createdAt": "2026-12-11T15:04:20.323Z",
+                "updatedAt": "2026-12-11T15:04:20.323Z",
+                "__v": 0
+              },
+              {
+                "_id": "6b1c10f4e9454aab1466f703",
+                "paciente": {
+                  "_id": "6b1c10f4e9454aab1466f701",
+                  "nome": "Paciente Fase Dois"
+                },
+                "medico": {
+                  "_id": "6b1c0469012b0d61b5e5136c",
+                  "nome": "Dra. Helena Costa",
+                  "especialidade": "Clínica Geral"
+                },
+                "inicio": "2027-06-14T17:00:00.000Z",
+                "fim": "2027-06-14T17:30:00.000Z",
+                "tipo": "PRIMEIRA",
+                "status": "REALIZADA",
+                "motivo": "",
+                "valor": 200,
+                "convenio": "Particular",
+                "motivoCancelamento": "",
+                "lembreteEnviado": false,
+                "createdAt": "2026-12-11T15:04:20.326Z",
+                "updatedAt": "2026-12-11T15:04:20.326Z",
+                "__v": 0
+              },
+              {
+                "_id": "6b1c10f4e9454aab1466f707",
+                "paciente": {
+                  "_id": "6b1c10f4e9454aab1466f705",
+                  "nome": "Paciente Fase Dois"
+                },
+                "medico": {
+                  "_id": "6b1c0469012b0d61b5e5136c",
+                  "nome": "Dra. Helena Costa",
+                  "especialidade": "Clínica Geral"
+                },
+                "inicio": "2027-06-14T17:00:00.000Z",
+                "fim": "2027-06-14T17:30:00.000Z",
+                "tipo": "PRIMEIRA",
+                "status": "FALTOU",
+                "motivo": "",
+                "valor": 200,
+                "convenio": "Particular",
+                "motivoCancelamento": "",
+                "lembreteEnviado": false,
+                "createdAt": "2026-12-11T15:04:20.329Z",
+                "updatedAt": "2026-12-11T15:04:20.329Z",
+                "__v": 0
+              },
+              {
+                "_id": "6b1c10f4e9454aab1466f70b",
+                "paciente": {
+                  "_id": "6b1c10f4e9454aab1466f709",
+                  "nome": "Paciente Fase Dois"
+                },
+                "medico": {
+                  "_id": "6b1c0469012b0d61b5e5136c",
+                  "nome": "Dra. Helena Costa",
+                  "especialidade": "Clínica Geral"
+                },
+                "inicio": "2027-06-14T17:00:00.000Z",
+                "fim": "2027-06-14T17:30:00.000Z",
+                "tipo": "PRIMEIRA",
+                "status": "CANCELADA",
+                "motivo": "",
+                "valor": 200,
+                "convenio": "Particular",
+                "motivoCancelamento": "",
+                "lembreteEnviado": false,
+                "createdAt": "2026-12-11T15:04:20.332Z",
+                "updatedAt": "2026-12-11T15:04:20.332Z",
+                "__v": 0
+              },
+              {
+                "_id": "6b1c10f4e9454aab1466f70f",
+                "paciente": {
+                  "_id": "6b1c10f4e9454aab1466f70d",
+                  "nome": "Paciente Fase Dois"
+                },
+                "medico": {
+                  "_id": "6b1c0469012b0d61b5e5136c",
+                  "nome": "Dra. Helena Costa",
+                  "especialidade": "Clínica Geral"
+                },
+                "inicio": "2027-06-14T17:00:00.000Z",
+                "fim": "2027-06-14T17:30:00.000Z",
+                "tipo": "PRIMEIRA",
+                "status": "AGENDADA",
+                "motivo": "",
+                "valor": 200,
+                "convenio": "Particular",
+                "motivoCancelamento": "",
+                "lembreteEnviado": false,
+                "createdAt": "2026-12-11T15:04:20.334Z",
+                "updatedAt": "2026-12-11T15:04:20.334Z",
+                "__v": 0
+              }
+            ]
+          },
+          "ms": 9
+        }
+      ]
+    },
+    {
+      "id": "CT-083",
+      "titulo": "Financeiro considera somente realizadas",
+      "inicio": "2026-12-11T15:04:20.349Z",
+      "fim": "2026-12-11T15:04:20.370Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "Expected values to be strictly equal:\n\n800 !== 200\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.380-08",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f716",
+            "createdAt": "2026-12-11T15:04:20.350Z",
+            "updatedAt": "2026-12-11T15:04:20.350Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f716",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-06-21T17:00:00.000Z",
+            "fim": "2027-06-21T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "REALIZADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f718",
+            "createdAt": "2026-12-11T15:04:20.352Z",
+            "updatedAt": "2026-12-11T15:04:20.352Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.384-23",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f71a",
+            "createdAt": "2026-12-11T15:04:20.353Z",
+            "updatedAt": "2026-12-11T15:04:20.353Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f71a",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-06-21T17:00:00.000Z",
+            "fim": "2027-06-21T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 350,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f71c",
+            "createdAt": "2026-12-11T15:04:20.355Z",
+            "updatedAt": "2026-12-11T15:04:20.355Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.388-57",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f71e",
+            "createdAt": "2026-12-11T15:04:20.356Z",
+            "updatedAt": "2026-12-11T15:04:20.356Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f71e",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-06-21T17:00:00.000Z",
+            "fim": "2027-06-21T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 250,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f720",
+            "createdAt": "2026-12-11T15:04:20.357Z",
+            "updatedAt": "2026-12-11T15:04:20.357Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.364Z",
+          "perfil": "admin",
+          "metodo": "GET",
+          "rota": "/relatorios/financeiro?inicio=2027-06-21&fim=2027-06-22",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "status": 200,
+          "resposta": {
+            "periodo": {
+              "inicio": "2027-06-21",
+              "fim": "2027-06-22"
+            },
+            "receita": 800,
+            "atendimentos": 3,
+            "ticketMedio": 266.6666666666667,
+            "porMedico": [
+              {
+                "medico": "Dra. Helena Costa",
+                "atendimentos": 3,
+                "receita": 800
+              }
+            ],
+            "porConvenio": [
+              {
+                "convenio": "Particular",
+                "atendimentos": 3,
+                "receita": 800
+              }
+            ]
+          },
+          "ms": 5
+        }
+      ]
+    },
+    {
+      "id": "CT-085",
+      "titulo": "Financeiro acima de um ano",
+      "inicio": "2026-12-11T15:04:20.370Z",
+      "fim": "2026-12-11T15:04:20.379Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 200; esperado 400; {\"periodo\":{\"inicio\":\"2025-01-01\",\"fim\":\"2026-01-02\"},\"receita\":0,\"atendimentos\":0,\"ticketMedio\":0,\"porMedico\":[],\"porConvenio\":[]}\n\n200 !== 400\n",
+      "preparacoes": [],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.374Z",
+          "perfil": "admin",
+          "metodo": "GET",
+          "rota": "/relatorios/financeiro?inicio=2025-01-01&fim=2026-01-02",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "status": 200,
+          "resposta": {
+            "periodo": {
+              "inicio": "2025-01-01",
+              "fim": "2026-01-02"
+            },
+            "receita": 0,
+            "atendimentos": 0,
+            "ticketMedio": 0,
+            "porMedico": [],
+            "porConvenio": []
+          },
+          "ms": 4
+        }
+      ]
+    },
+    {
+      "id": "CT-087",
+      "titulo": "Urgência em maiúsculas",
+      "inicio": "2026-12-11T15:04:20.379Z",
+      "fim": "2026-12-11T15:04:20.532Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "Resposta não orienta SAMU 192",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.412-11",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f72c",
+            "createdAt": "2026-12-11T15:04:20.379Z",
+            "updatedAt": "2026-12-11T15:04:20.379Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Paciente Teste Fase Dois",
+            "email": "fase2.1797001460380.34@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f4e9454aab1466f72c",
+            "_id": "6b1c10f4e9454aab1466f72e",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:20.447Z",
+            "updatedAt": "2026-12-11T15:04:20.447Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.521Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "entrada": {
+            "email": "fase2.1797001460380.34@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c10f4e9454aab1466f72e",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1797001460380.34@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c10f4e9454aab1466f72c",
+              "agenda": [],
+              "createdAt": "2026-12-11T15:04:20.447Z",
+              "updatedAt": "2026-12-11T15:04:20.447Z"
+            }
+          },
+          "ms": 73
+        },
+        {
+          "hora": "2026-12-11T15:04:20.528Z",
+          "perfil": "teste",
+          "metodo": "POST",
+          "rota": "/chat",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "mensagem": "ESTOU COM DOR NO PEITO"
+          },
+          "status": 201,
+          "resposta": {
+            "usuario": "6b1c10f4e9454aab1466f72e",
+            "autor": "ASSISTENTE",
+            "texto": "Não posso avaliar sintomas, indicar diagnósticos ou medicamentos. Para isso, agende uma consulta com um de nossos médicos. Se os sintomas forem intensos ou piorarem, procure atendimento de urgência.",
+            "_id": "6b1c10f4a223ac666cb9facd",
+            "createdAt": "2026-12-11T15:04:20.526Z",
+            "updatedAt": "2026-12-11T15:04:20.526Z",
+            "__v": 0
+          },
+          "ms": 7
+        }
+      ]
+    },
+    {
+      "id": "CT-088",
+      "titulo": "Urgência com variação de acento",
+      "inicio": "2026-12-11T15:04:20.532Z",
+      "fim": "2026-12-11T15:04:20.690Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "Resposta não orienta SAMU 192",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.567-58",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f735",
+            "createdAt": "2026-12-11T15:04:20.533Z",
+            "updatedAt": "2026-12-11T15:04:20.533Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Paciente Teste Fase Dois",
+            "email": "fase2.1797001460534.36@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f4e9454aab1466f735",
+            "_id": "6b1c10f4e9454aab1466f737",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:20.600Z",
+            "updatedAt": "2026-12-11T15:04:20.600Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.678Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "entrada": {
+            "email": "fase2.1797001460534.36@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c10f4e9454aab1466f737",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1797001460534.36@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c10f4e9454aab1466f735",
+              "agenda": [],
+              "createdAt": "2026-12-11T15:04:20.600Z",
+              "updatedAt": "2026-12-11T15:04:20.600Z"
+            }
+          },
+          "ms": 76
+        },
+        {
+          "hora": "2026-12-11T15:04:20.683Z",
+          "perfil": "teste",
+          "metodo": "POST",
+          "rota": "/chat",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "mensagem": "CONVULSÃO"
+          },
+          "status": 201,
+          "resposta": {
+            "usuario": "6b1c10f4e9454aab1466f737",
+            "autor": "ASSISTENTE",
+            "texto": "Não entendi. Posso ajudar com: próxima consulta, agendar, cancelar, médicos e especialidades, horários, documentos e convênios.",
+            "_id": "6b1c10f4a223ac666cb9fad2",
+            "createdAt": "2026-12-11T15:04:20.682Z",
+            "updatedAt": "2026-12-11T15:04:20.682Z",
+            "__v": 0
+          },
+          "ms": 5
+        }
+      ]
+    },
+    {
+      "id": "CT-090",
+      "titulo": "Próxima consulta é a mais próxima",
+      "inicio": "2026-12-11T15:04:20.690Z",
+      "fim": "2026-12-11T15:04:20.858Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "Resposta aponta a consulta mais distante",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.727-96",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f73e",
+            "createdAt": "2026-12-11T15:04:20.691Z",
+            "updatedAt": "2026-12-11T15:04:20.691Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Paciente Teste Fase Dois",
+            "email": "fase2.1797001460692.38@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f4e9454aab1466f73e",
+            "_id": "6b1c10f4e9454aab1466f740",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:20.763Z",
+            "updatedAt": "2026-12-11T15:04:20.763Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f73e",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f742",
+            "createdAt": "2026-12-11T15:04:20.840Z",
+            "updatedAt": "2026-12-11T15:04:20.840Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f73e",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-22T17:00:00.000Z",
+            "fim": "2027-02-22T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f744",
+            "createdAt": "2026-12-11T15:04:20.841Z",
+            "updatedAt": "2026-12-11T15:04:20.841Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f4e9454aab1466f73e",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-03-01T17:00:00.000Z",
+            "fim": "2027-03-01T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f4e9454aab1466f746",
+            "createdAt": "2026-12-11T15:04:20.843Z",
+            "updatedAt": "2026-12-11T15:04:20.843Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:20.839Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "entrada": {
+            "email": "fase2.1797001460692.38@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c10f4e9454aab1466f740",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1797001460692.38@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c10f4e9454aab1466f73e",
+              "agenda": [],
+              "createdAt": "2026-12-11T15:04:20.763Z",
+              "updatedAt": "2026-12-11T15:04:20.763Z"
+            }
+          },
+          "ms": 75
+        },
+        {
+          "hora": "2026-12-11T15:04:20.851Z",
+          "perfil": "teste",
+          "metodo": "POST",
+          "rota": "/chat",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "mensagem": "Quando é minha próxima consulta?"
+          },
+          "status": 201,
+          "resposta": {
+            "usuario": "6b1c10f4e9454aab1466f740",
+            "autor": "ASSISTENTE",
+            "texto": "Sua próxima consulta é em 01/03/2027, 14:00, com Dra. Helena Costa (Clínica Geral). Status: agendada.",
+            "_id": "6b1c10f4a223ac666cb9fad9",
+            "createdAt": "2026-12-11T15:04:20.850Z",
+            "updatedAt": "2026-12-11T15:04:20.850Z",
+            "__v": 0
+          },
+          "ms": 7
+        }
+      ]
+    },
+    {
+      "id": "CT-093",
+      "titulo": "Troca de senha exige senha forte",
+      "inicio": "2026-12-11T15:04:20.858Z",
+      "fim": "2026-12-11T15:04:21.160Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "HTTP 204; esperado 400; \"\"\n\n204 !== 400\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.460.897-61",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f4e9454aab1466f74d",
+            "createdAt": "2026-12-11T15:04:20.859Z",
+            "updatedAt": "2026-12-11T15:04:20.859Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Paciente Teste Fase Dois",
+            "email": "fase2.1797001460860.40@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f4e9454aab1466f74d",
+            "_id": "6b1c10f4e9454aab1466f74f",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:20.931Z",
+            "updatedAt": "2026-12-11T15:04:20.931Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:21.009Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "entrada": {
+            "email": "fase2.1797001460860.40@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c10f4e9454aab1466f74f",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1797001460860.40@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c10f4e9454aab1466f74d",
+              "agenda": [],
+              "createdAt": "2026-12-11T15:04:20.931Z",
+              "updatedAt": "2026-12-11T15:04:20.931Z"
+            }
+          },
+          "ms": 77
+        },
+        {
+          "hora": "2026-12-11T15:04:21.155Z",
+          "perfil": "teste",
+          "metodo": "PUT",
+          "rota": "/perfil/senha",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {},
+          "status": 204,
+          "resposta": "",
+          "ms": 146
+        }
+      ]
+    },
+    {
+      "id": "CT-094",
+      "titulo": "Médico não altera preço pelo perfil",
+      "inicio": "2026-12-11T15:04:21.160Z",
+      "fim": "2026-12-11T15:04:21.180Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "Médico conseguiu alterar seu preço\n\n1 !== 200\n",
+      "preparacoes": [],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:21.168Z",
+          "perfil": "helena",
+          "metodo": "PUT",
+          "rota": "/perfil",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "valorConsulta": 1
+          },
+          "status": 200,
+          "resposta": {
+            "_id": "6b1c0469012b0d61b5e5136c",
+            "nome": "Dra. Helena Costa",
+            "email": "helena.costa@medagenda.dev",
+            "perfil": "MEDICO",
+            "telefone": "(83) 98811-2001",
+            "ativo": true,
+            "crm": "CRM/PB 10234",
+            "especialidade": "Clínica Geral",
+            "valorConsulta": 1,
+            "duracaoConsulta": 30,
+            "agenda": [
+              {
+                "diaSemana": 1,
+                "inicio": "08:00",
+                "fim": "12:00"
+              },
+              {
+                "diaSemana": 1,
+                "inicio": "14:00",
+                "fim": "18:00"
+              },
+              {
+                "diaSemana": 2,
+                "inicio": "08:00",
+                "fim": "12:00"
+              },
+              {
+                "diaSemana": 2,
+                "inicio": "14:00",
+                "fim": "18:00"
+              },
+              {
+                "diaSemana": 3,
+                "inicio": "08:00",
+                "fim": "12:00"
+              },
+              {
+                "diaSemana": 3,
+                "inicio": "14:00",
+                "fim": "18:00"
+              },
+              {
+                "diaSemana": 4,
+                "inicio": "08:00",
+                "fim": "12:00"
+              },
+              {
+                "diaSemana": 4,
+                "inicio": "14:00",
+                "fim": "18:00"
+              },
+              {
+                "diaSemana": 5,
+                "inicio": "08:00",
+                "fim": "12:00"
+              },
+              {
+                "diaSemana": 5,
+                "inicio": "14:00",
+                "fim": "18:00"
+              }
+            ],
+            "createdAt": "2026-12-11T14:10:49.585Z",
+            "updatedAt": "2026-12-11T15:04:21.166Z"
+          },
+          "ms": 6
+        }
+      ]
+    },
+    {
+      "id": "CT-097",
+      "titulo": "Paciente não lista consultas de outro paciente",
+      "inicio": "2026-12-11T15:04:21.180Z",
+      "fim": "2026-12-11T15:04:21.340Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "Consultas de outro paciente retornadas",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.461.221-30",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f5e9454aab1466f75e",
+            "createdAt": "2026-12-11T15:04:21.180Z",
+            "updatedAt": "2026-12-11T15:04:21.180Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Paciente Teste Fase Dois",
+            "email": "fase2.1797001461181.42@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f5e9454aab1466f75e",
+            "_id": "6b1c10f5e9454aab1466f760",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:21.249Z",
+            "updatedAt": "2026-12-11T15:04:21.249Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.461.367-86",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f5e9454aab1466f762",
+            "createdAt": "2026-12-11T15:04:21.324Z",
+            "updatedAt": "2026-12-11T15:04:21.324Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f5e9454aab1466f762",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-02-15T17:00:00.000Z",
+            "fim": "2027-02-15T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f5e9454aab1466f764",
+            "createdAt": "2026-12-11T15:04:21.326Z",
+            "updatedAt": "2026-12-11T15:04:21.326Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:21.323Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "entrada": {
+            "email": "fase2.1797001461181.42@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c10f5e9454aab1466f760",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1797001461181.42@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c10f5e9454aab1466f75e",
+              "agenda": [],
+              "createdAt": "2026-12-11T15:04:21.249Z",
+              "updatedAt": "2026-12-11T15:04:21.249Z"
+            }
+          },
+          "ms": 72
+        },
+        {
+          "hora": "2026-12-11T15:04:21.334Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/consultas?pacienteId=6b1c10f5e9454aab1466f762",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "status": 200,
+          "resposta": [
+            {
+              "_id": "6b1c10f5e9454aab1466f764",
+              "paciente": {
+                "_id": "6b1c10f5e9454aab1466f762",
+                "nome": "Paciente Fase Dois",
+                "cpf": "761.461.367-86",
+                "dataNascimento": "1995-05-15T00:00:00.000Z",
+                "telefone": "(83) 99999-9999",
+                "convenio": "Particular",
+                "alergias": ""
+              },
+              "medico": {
+                "_id": "6b1c0469012b0d61b5e5136c",
+                "nome": "Dra. Helena Costa",
+                "crm": "CRM/PB 10234",
+                "especialidade": "Clínica Geral"
+              },
+              "inicio": "2027-02-15T17:00:00.000Z",
+              "fim": "2027-02-15T17:30:00.000Z",
+              "tipo": "PRIMEIRA",
+              "status": "AGENDADA",
+              "motivo": "",
+              "valor": 200,
+              "convenio": "Particular",
+              "motivoCancelamento": "",
+              "lembreteEnviado": false,
+              "createdAt": "2026-12-11T15:04:21.326Z",
+              "updatedAt": "2026-12-11T15:04:21.326Z",
+              "__v": 0
+            }
+          ],
+          "ms": 7
+        }
+      ]
+    },
+    {
+      "id": "CT-114",
+      "titulo": "Dupla submissão de agendamento",
+      "inicio": "2026-12-11T15:04:21.340Z",
+      "fim": "2026-12-11T15:04:21.373Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "2 consultas criadas por submissão concorrente\n\n2 !== 1\n",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.461.384-87",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f5e9454aab1466f76b",
+            "createdAt": "2026-12-11T15:04:21.341Z",
+            "updatedAt": "2026-12-11T15:04:21.341Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:21.365Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "pacienteId": "6b1c10f5e9454aab1466f76b",
+            "medicoId": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-04-12T17:00:00.000Z"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1c10f5a223ac666cb9faec",
+            "paciente": {
+              "_id": "6b1c10f5e9454aab1466f76b",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.461.384-87",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-04-12T17:00:00.000Z",
+            "fim": "2027-04-12T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1c0469012b0d61b5e51372",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:21.352Z",
+            "updatedAt": "2026-12-11T15:04:21.352Z",
+            "__v": 0
+          },
+          "ms": 23
+        },
+        {
+          "hora": "2026-12-11T15:04:21.366Z",
+          "perfil": "recepcao",
+          "metodo": "POST",
+          "rota": "/consultas",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "entrada": {
+            "pacienteId": "6b1c10f5e9454aab1466f76b",
+            "medicoId": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-04-12T17:00:00.000Z"
+          },
+          "status": 201,
+          "resposta": {
+            "_id": "6b1c10f5a223ac666cb9faee",
+            "paciente": {
+              "_id": "6b1c10f5e9454aab1466f76b",
+              "nome": "Paciente Fase Dois",
+              "cpf": "761.461.384-87",
+              "dataNascimento": "1995-05-15T00:00:00.000Z",
+              "telefone": "(83) 99999-9999",
+              "convenio": "Particular",
+              "alergias": ""
+            },
+            "medico": {
+              "_id": "6b1c0469012b0d61b5e5136c",
+              "nome": "Dra. Helena Costa",
+              "crm": "CRM/PB 10234",
+              "especialidade": "Clínica Geral"
+            },
+            "inicio": "2027-04-12T17:00:00.000Z",
+            "fim": "2027-04-12T17:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "criadaPor": "6b1c0469012b0d61b5e51372",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "createdAt": "2026-12-11T15:04:21.353Z",
+            "updatedAt": "2026-12-11T15:04:21.353Z",
+            "__v": 0
+          },
+          "ms": 23
+        }
+      ]
+    },
+    {
+      "id": "CT-080",
+      "titulo": "Consulta cancelada não recebe lembrete",
+      "inicio": "2026-12-11T15:04:21.373Z",
+      "fim": "2026-12-11T15:04:21.570Z",
+      "via": "Integração do agendador com MongoDB e consulta HTTP",
+      "situacao": "Falhou",
+      "erro": "Consulta cancelada recebeu lembrete",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.461.418-60",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f5e9454aab1466f773",
+            "createdAt": "2026-12-11T15:04:21.373Z",
+            "updatedAt": "2026-12-11T15:04:21.373Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Usuario",
+          "dados": {
+            "nome": "Paciente Teste Fase Dois",
+            "email": "fase2.1797001461374.46@teste.invalid",
+            "perfil": "PACIENTE",
+            "telefone": "",
+            "ativo": true,
+            "crm": "",
+            "especialidade": "",
+            "valorConsulta": 0,
+            "duracaoConsulta": 30,
+            "paciente": "6b1c10f5e9454aab1466f773",
+            "_id": "6b1c10f5e9454aab1466f775",
+            "agenda": [],
+            "createdAt": "2026-12-11T15:04:21.448Z",
+            "updatedAt": "2026-12-11T15:04:21.448Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f5e9454aab1466f773",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2026-12-11T21:04:21.529Z",
+            "fim": "2026-12-11T21:34:21.529Z",
+            "tipo": "PRIMEIRA",
+            "status": "CANCELADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f5e9454aab1466f777",
+            "createdAt": "2026-12-11T15:04:21.530Z",
+            "updatedAt": "2026-12-11T15:04:21.530Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:21.529Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "entrada": {
+            "email": "fase2.1797001461374.46@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c10f5e9454aab1466f775",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1797001461374.46@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c10f5e9454aab1466f773",
+              "agenda": [],
+              "createdAt": "2026-12-11T15:04:21.448Z",
+              "updatedAt": "2026-12-11T15:04:21.448Z"
+            }
+          },
+          "ms": 79
+        },
+        {
+          "hora": "2026-12-11T15:04:21.535Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/notificacoes",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "status": 200,
+          "resposta": [],
+          "ms": 4
+        },
+        {
+          "hora": "2026-12-11T15:04:21.560Z",
+          "acao": "Execução real de enviarLembretes(), com MongoDB local",
+          "processadas": 1
+        },
+        {
+          "hora": "2026-12-11T15:04:21.564Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/notificacoes",
+          "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "status": 200,
+          "resposta": [
+            {
+              "_id": "6b1c10f5e9454aab1466f77c",
+              "usuario": "6b1c10f5e9454aab1466f775",
+              "tipo": "LEMBRETE",
+              "titulo": "Lembrete de consulta",
+              "mensagem": "Você tem consulta com Dra. Helena Costa em 11/12/2026, 18:04.",
+              "lida": false,
+              "consulta": "6b1c10f5e9454aab1466f777",
+              "createdAt": "2026-12-11T15:04:21.555Z",
+              "updatedAt": "2026-12-11T15:04:21.555Z",
+              "__v": 0
+            }
+          ],
+          "ms": 4
+        }
+      ]
+    },
+    {
+      "id": "CT-091",
+      "titulo": "Data do PDF coincide com horário de Brasília",
+      "inicio": "2026-12-11T15:04:21.570Z",
+      "fim": "2026-12-11T15:04:22.223Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "PDF não contém data/hora esperada em Brasília: 05/07/2027 09:00",
+      "preparacoes": [
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Paciente",
+          "dados": {
+            "nome": "Paciente Fase Dois",
+            "cpf": "761.461.617-05",
+            "dataNascimento": "1995-05-15T00:00:00.000Z",
+            "sexo": "OUTRO",
+            "telefone": "(83) 99999-9999",
+            "email": "",
+            "convenio": "Particular",
+            "carteirinha": "",
+            "alergias": "",
+            "observacoes": "",
+            "_id": "6b1c10f5e9454aab1466f784",
+            "createdAt": "2026-12-11T15:04:21.571Z",
+            "updatedAt": "2026-12-11T15:04:21.571Z",
+            "__v": 0
+          }
+        },
+        {
+          "origem": "Preparação direta no MongoDB",
+          "modelo": "Consulta",
+          "dados": {
+            "paciente": "6b1c10f5e9454aab1466f784",
+            "medico": "6b1c0469012b0d61b5e5136c",
+            "inicio": "2027-07-05T12:00:00.000Z",
+            "fim": "2027-07-05T12:30:00.000Z",
+            "tipo": "PRIMEIRA",
+            "status": "AGENDADA",
+            "motivo": "",
+            "valor": 200,
+            "convenio": "Particular",
+            "motivoCancelamento": "",
+            "prontuario": null,
+            "lembreteEnviado": false,
+            "_id": "6b1c10f5e9454aab1466f786",
+            "createdAt": "2026-12-11T15:04:21.573Z",
+            "updatedAt": "2026-12-11T15:04:21.573Z",
+            "__v": 0
+          }
+        }
+      ],
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T15:04:21.600Z",
+          "perfil": "admin",
+          "metodo": "GET",
+          "rota": "/relatorios/consultas.pdf?inicio=2027-07-05&fim=2027-07-06",
+          "headers": {
+            "Authorization": "Bearer <TOKEN_DO_PERFIL>"
+          },
+          "status": 200,
+          "contentType": "application/pdf",
+          "bytes": 2432,
+          "arquivo": "evidencias/pdfs-2026-12-11T15-04-18-822Z/CT-091.pdf"
+        },
+        {
+          "hora": "2026-12-11T15:04:22.215Z",
+          "acao": "Texto extraído do PDF real",
+          "texto": "Clínica MedAgenda Rua das Acácias, 120 · Centro · (83) 3333-0000 Relatório de consultas Período: 05/07/2027 a 06/07/2027 Emitido por: Administrador do Sistema Resumo Total Agend. Confirm. Em atend. Realiz. Cancel. Faltas % faltas % cancel. 1 1 0 0 0 0 0 0,0% 0,0% Por médico Médico Total Realizadas Faltas Dra. Helena Costa 1 0 0 Consultas do período Data/hora Paciente Médico Tipo Situação 05/07 12:00 Paciente Fase Dois Dra. Helena Costa Primeira Agendada Gerado em 11/12/2026, 12:04 · Clínica MedAgenda "
+        }
+      ]
+    }
+  ]
+}

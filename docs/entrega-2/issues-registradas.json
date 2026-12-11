@@ -1,0 +1,334 @@
+[
+  {
+    "ids": [
+      "CT-013"
+    ],
+    "title": "[BUG] - [USUÁRIOS / PERMISSÕES] - Falha ao restringir criação de conta de paciente pela recepção",
+    "bodyFile": "docs/entrega-2/issues/CT-013-usuarios-permissoes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 5,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/5",
+    "verificadoEm": "2026-12-11T15:09:47.127Z"
+  },
+  {
+    "ids": [
+      "CT-027"
+    ],
+    "title": "[BUG] - [PACIENTES / CADASTRO] - Falha ao validar dígitos verificadores do CPF",
+    "bodyFile": "docs/entrega-2/issues/CT-027-pacientes-cadastro.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 6,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/6",
+    "verificadoEm": "2026-12-11T15:09:51.280Z"
+  },
+  {
+    "ids": [
+      "CT-029"
+    ],
+    "title": "[BUG] - [PACIENTES / CADASTRO] - Falha ao impedir cadastro de CPF duplicado",
+    "bodyFile": "docs/entrega-2/issues/CT-029-pacientes-cadastro.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 7,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/7",
+    "verificadoEm": "2026-12-11T15:09:55.567Z"
+  },
+  {
+    "ids": [
+      "CT-030"
+    ],
+    "title": "[BUG] - [PACIENTES / CADASTRO] - Falha ao recusar data de nascimento futura",
+    "bodyFile": "docs/entrega-2/issues/CT-030-pacientes-cadastro.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 8,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/8",
+    "verificadoEm": "2026-12-11T15:09:59.854Z"
+  },
+  {
+    "ids": [
+      "CT-040"
+    ],
+    "title": "[BUG] - [CONSULTAS / AGENDAMENTO] - Falha ao recusar agendamento em data passada",
+    "bodyFile": "docs/entrega-2/issues/CT-040-consultas-agendamento.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 9,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/9",
+    "verificadoEm": "2026-12-11T15:10:04.026Z"
+  },
+  {
+    "ids": [
+      "CT-041"
+    ],
+    "title": "[BUG] - [CONSULTAS / AGENDA] - Falha ao impedir consulta com término fora do bloco da agenda",
+    "bodyFile": "docs/entrega-2/issues/CT-041-consultas-agenda.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 10,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/10",
+    "verificadoEm": "2026-12-11T15:10:07.876Z"
+  },
+  {
+    "ids": [
+      "CT-042"
+    ],
+    "title": "[BUG] - [CONSULTAS / CONFLITOS] - Falha ao impedir sobreposição parcial de consultas",
+    "bodyFile": "docs/entrega-2/issues/CT-042-consultas-conflitos.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 11,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/11",
+    "verificadoEm": "2026-12-11T15:10:12.460Z"
+  },
+  {
+    "ids": [
+      "CT-044"
+    ],
+    "title": "[BUG] - [PORTAL / AGENDAMENTO] - Falha ao exigir duas horas de antecedência",
+    "bodyFile": "docs/entrega-2/issues/CT-044-portal-agendamento.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 12,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/12",
+    "verificadoEm": "2026-12-11T15:10:16.474Z"
+  },
+  {
+    "ids": [
+      "CT-049"
+    ],
+    "title": "[BUG] - [CONSULTAS / LIMITE] - Falha ao contar consultas confirmadas no limite de futuras",
+    "bodyFile": "docs/entrega-2/issues/CT-049-consultas-limite.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 13,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/13",
+    "verificadoEm": "2026-12-11T15:10:21.001Z"
+  },
+  {
+    "ids": [
+      "CT-052",
+      "CT-053"
+    ],
+    "title": "[BUG] - [CONSULTAS / RETORNO] - Falha ao exigir consulta anterior realizada para autorizar retorno",
+    "bodyFile": "docs/entrega-2/issues/CT-052-consultas-retorno.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 14,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/14",
+    "verificadoEm": "2026-12-11T15:10:25.062Z"
+  },
+  {
+    "ids": [
+      "CT-057"
+    ],
+    "title": "[BUG] - [ATENDIMENTO / INÍCIO] - Falha ao restringir início do atendimento ao dia da consulta",
+    "bodyFile": "docs/entrega-2/issues/CT-057-atendimento-inicio.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 15,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/15",
+    "verificadoEm": "2026-12-11T15:10:29.568Z"
+  },
+  {
+    "ids": [
+      "CT-060"
+    ],
+    "title": "[BUG] - [CONSULTAS / ESTADOS] - Falha ao impedir cancelamento de consulta realizada",
+    "bodyFile": "docs/entrega-2/issues/CT-060-consultas-estados.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 16,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/16",
+    "verificadoEm": "2026-12-11T15:10:34.243Z"
+  },
+  {
+    "ids": [
+      "CT-063"
+    ],
+    "title": "[BUG] - [PORTAL / CANCELAMENTO] - Falha ao aplicar prazo mínimo de 24 horas",
+    "bodyFile": "docs/entrega-2/issues/CT-063-portal-cancelamento.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 17,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/17",
+    "verificadoEm": "2026-12-11T15:10:38.250Z"
+  },
+  {
+    "ids": [
+      "CT-066"
+    ],
+    "title": "[BUG] - [PRONTUÁRIO / PERMISSÕES] - Falha ao impedir alteração do prontuário por outro médico",
+    "bodyFile": "docs/entrega-2/issues/CT-066-prontuario-permissoes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 18,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/18",
+    "verificadoEm": "2026-12-11T15:10:42.911Z"
+  },
+  {
+    "ids": [
+      "CT-067"
+    ],
+    "title": "[BUG] - [PRONTUÁRIO / ATESTADO] - Falha ao recusar quantidade negativa de dias de atestado",
+    "bodyFile": "docs/entrega-2/issues/CT-067-prontuario-atestado.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 19,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/19",
+    "verificadoEm": "2026-12-11T15:10:47.147Z"
+  },
+  {
+    "ids": [
+      "CT-078"
+    ],
+    "title": "[BUG] - [NOTIFICAÇÕES / LEITURA] - Falha ao marcar todas as notificações como lidas",
+    "bodyFile": "docs/entrega-2/issues/CT-078-notificacoes-leitura.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 20,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/20",
+    "verificadoEm": "2026-12-11T15:10:51.366Z"
+  },
+  {
+    "ids": [
+      "CT-080"
+    ],
+    "title": "[BUG] - [NOTIFICAÇÕES / LEMBRETES] - Falha ao impedir lembrete de consulta cancelada",
+    "bodyFile": "docs/entrega-2/issues/CT-080-notificacoes-lembretes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 21,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/21",
+    "verificadoEm": "2026-12-11T15:10:55.172Z"
+  },
+  {
+    "ids": [
+      "CT-082"
+    ],
+    "title": "[BUG] - [RELATÓRIOS / CONSULTAS] - Falha ao calcular a taxa de faltas conforme RN16",
+    "bodyFile": "docs/entrega-2/issues/CT-082-relatorios-consultas.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 22,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/22",
+    "verificadoEm": "2026-12-11T15:10:59.399Z"
+  },
+  {
+    "ids": [
+      "CT-083"
+    ],
+    "title": "[BUG] - [RELATÓRIOS / FINANCEIRO] - Falha ao considerar somente consultas realizadas na receita",
+    "bodyFile": "docs/entrega-2/issues/CT-083-relatorios-financeiro.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 23,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/23",
+    "verificadoEm": "2026-12-11T15:11:03.278Z"
+  },
+  {
+    "ids": [
+      "CT-085"
+    ],
+    "title": "[BUG] - [RELATÓRIOS / PERÍODO] - Falha ao limitar o relatório financeiro a um ano",
+    "bodyFile": "docs/entrega-2/issues/CT-085-relatorios-periodo.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 24,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/24",
+    "verificadoEm": "2026-12-11T15:11:07.116Z"
+  },
+  {
+    "ids": [
+      "CT-087",
+      "CT-088"
+    ],
+    "title": "[BUG] - [ASSISTENTE / URGÊNCIA] - Falha ao orientar SAMU em mensagens com letras maiúsculas",
+    "bodyFile": "docs/entrega-2/issues/CT-087-assistente-urgencia.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 25,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/25",
+    "verificadoEm": "2026-12-11T15:11:11.141Z"
+  },
+  {
+    "ids": [
+      "CT-090"
+    ],
+    "title": "[BUG] - [ASSISTENTE / CONSULTAS] - Falha ao identificar a consulta futura ativa mais próxima",
+    "bodyFile": "docs/entrega-2/issues/CT-090-assistente-consultas.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 26,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/26",
+    "verificadoEm": "2026-12-11T15:11:15.968Z"
+  },
+  {
+    "ids": [
+      "CT-091"
+    ],
+    "title": "[BUG] - [RELATÓRIOS / PDF] - Falha ao exibir data e hora da consulta no horário de Brasília",
+    "bodyFile": "docs/entrega-2/issues/CT-091-relatorios-pdf.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 27,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/27",
+    "verificadoEm": "2026-12-11T15:11:20.297Z"
+  },
+  {
+    "ids": [
+      "CT-093"
+    ],
+    "title": "[BUG] - [PERFIL / SENHA] - Falha ao exigir senha forte na alteração pelo usuário",
+    "bodyFile": "docs/entrega-2/issues/CT-093-perfil-senha.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 28,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/28",
+    "verificadoEm": "2026-12-11T15:11:24.841Z"
+  },
+  {
+    "ids": [
+      "CT-094"
+    ],
+    "title": "[BUG] - [PERFIL / PERMISSÕES] - Falha ao impedir médico de alterar o valor da consulta",
+    "bodyFile": "docs/entrega-2/issues/CT-094-perfil-permissoes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 29,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/29",
+    "verificadoEm": "2026-12-11T15:11:29.825Z"
+  },
+  {
+    "ids": [
+      "CT-097"
+    ],
+    "title": "[BUG] - [CONSULTAS / PERMISSÕES] - Falha ao impedir paciente de listar consultas de terceiros",
+    "bodyFile": "docs/entrega-2/issues/CT-097-consultas-permissoes.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 30,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/30",
+    "verificadoEm": "2026-12-11T15:11:34.083Z"
+  },
+  {
+    "ids": [
+      "CT-114"
+    ],
+    "title": "[BUG] - [CONSULTAS / DUPLICIDADE] - Falha ao impedir dois agendamentos simultâneos no mesmo horário",
+    "bodyFile": "docs/entrega-2/issues/CT-114-consultas-duplicidade.md",
+    "reproducao": "verificacao-api-2026-12-11T15-04-18-822Z.json",
+    "number": 31,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/31",
+    "verificadoEm": "2026-12-11T15:11:38.597Z"
+  },
+  {
+    "ids": [
+      "CT-110"
+    ],
+    "title": "[BUG] - [ACESSIBILIDADE / NOTIFICAÇÕES] - Falha ao fornecer nome acessível ao botão de notificações",
+    "bodyFile": "docs/entrega-2/issues/CT-110-interface.md",
+    "reproducao": "verificacao-complementar-2026-12-11T15-56-35-123Z.json",
+    "number": 32,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/32",
+    "verificadoEm": "2026-12-11T15:57:51.308Z"
+  },
+  {
+    "ids": [
+      "CT-115"
+    ],
+    "title": "[BUG] - [PACIENTES / VALIDAÇÃO] - Falha ao identificar erros junto aos campos do cadastro",
+    "bodyFile": "docs/entrega-2/issues/CT-115-interface.md",
+    "reproducao": "verificacao-complementar-2026-12-11T15-56-35-123Z.json",
+    "number": 33,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/33",
+    "verificadoEm": "2026-12-11T15:57:55.361Z"
+  },
+  {
+    "ids": [
+      "CT-112",
+      "CT-113"
+    ],
+    "title": "[BUG] - [INTERFACE / RELATÓRIOS] - Falha ao manter o relatório dentro da largura de 390px",
+    "bodyFile": "docs/entrega-2/issues/CT-112-compatibilidade.md",
+    "reproducao": "verificacao-complementar-2026-12-11T16-00-13-979Z.json",
+    "number": 34,
+    "url": "https://github.com/igorxdd/medagenda-testes/issues/34"
+  }
+]

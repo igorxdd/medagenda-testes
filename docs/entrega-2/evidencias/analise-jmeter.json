@@ -1,0 +1,840 @@
+{
+  "ambiente": "Execução local Windows, sem Docker; aplicação original preservada. Gerador e aplicação compartilham a máquina.",
+  "cargaStamp": "20261211-110352",
+  "carga": [
+    {
+      "rota": "01 Login",
+      "amostras": 50,
+      "mediaMs": 74.13999999999999,
+      "p95Ms": 117,
+      "errosPct": 0,
+      "vazao": 1.723068440278448
+    },
+    {
+      "rota": "02 Painel inicial",
+      "amostras": 1436,
+      "mediaMs": 9.283426183844009,
+      "p95Ms": 13,
+      "errosPct": 0,
+      "vazao": 4.847142852320789
+    },
+    {
+      "rota": "03 Notificações não lidas",
+      "amostras": 1420,
+      "mediaMs": 3.253521126760564,
+      "p95Ms": 5,
+      "errosPct": 0,
+      "vazao": 4.820684129764669
+    },
+    {
+      "rota": "04 Médicos ativos",
+      "amostras": 1416,
+      "mediaMs": 3.861581920903961,
+      "p95Ms": 5,
+      "errosPct": 0,
+      "vazao": 4.846725721874615
+    },
+    {
+      "rota": "05 Horários livres (RNF03)",
+      "amostras": 1403,
+      "mediaMs": 4.5295794725588046,
+      "p95Ms": 6,
+      "errosPct": 0,
+      "vazao": 4.82674629823306
+    },
+    {
+      "rota": "06 Agenda do dia (RNF03)",
+      "amostras": 1393,
+      "mediaMs": 5.198133524766691,
+      "p95Ms": 8,
+      "errosPct": 0,
+      "vazao": 4.847206853595563
+    }
+  ],
+  "rnf03Carga": true,
+  "stress": {
+    "stamp": "20261211-111052",
+    "inicioUTC": "2026-12-11T14:10:58.968Z",
+    "fimUTC": "2026-12-11T14:25:58.961Z",
+    "amostras": 109628,
+    "maxUsuarios": 800,
+    "estagios": [
+      {
+        "fase": "Degrau 1",
+        "usuarios": 50,
+        "de": 0,
+        "ate": 120,
+        "inicioEstavel": 35,
+        "porRota": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 530,
+            "mediaMs": 5.049056603773585,
+            "p95Ms": 6,
+            "p95SucessosMs": 6,
+            "errosPct": 0,
+            "vazao": 4.416666666666667
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 523,
+            "mediaMs": 5.437858508604206,
+            "p95Ms": 8,
+            "p95SucessosMs": 8,
+            "errosPct": 0,
+            "vazao": 4.358333333333333
+          }
+        ],
+        "porRotaEstavel": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 427,
+            "mediaMs": 4.400468384074942,
+            "p95Ms": 6,
+            "p95SucessosMs": 6,
+            "errosPct": 0,
+            "vazao": 5.023529411764706
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 433,
+            "mediaMs": 5.043879907621247,
+            "p95Ms": 8,
+            "p95SucessosMs": 8,
+            "errosPct": 0,
+            "vazao": 5.094117647058823
+          }
+        ],
+        "todasRotas": [
+          {
+            "rota": "01 Login",
+            "amostras": 50,
+            "mediaMs": 73.52,
+            "p95Ms": 104,
+            "p95SucessosMs": 104,
+            "errosPct": 0,
+            "vazao": 0.4166666666666667
+          },
+          {
+            "rota": "02 Painel inicial",
+            "amostras": 561,
+            "mediaMs": 10.019607843137255,
+            "p95Ms": 14,
+            "p95SucessosMs": 14,
+            "errosPct": 0,
+            "vazao": 4.675
+          },
+          {
+            "rota": "03 Notificações não lidas",
+            "amostras": 551,
+            "mediaMs": 3.689655172413793,
+            "p95Ms": 5,
+            "p95SucessosMs": 5,
+            "errosPct": 0,
+            "vazao": 4.591666666666667
+          },
+          {
+            "rota": "04 Médicos ativos",
+            "amostras": 539,
+            "mediaMs": 4.575139146567718,
+            "p95Ms": 5,
+            "p95SucessosMs": 5,
+            "errosPct": 0,
+            "vazao": 4.491666666666666
+          },
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 530,
+            "mediaMs": 5.049056603773585,
+            "p95Ms": 6,
+            "p95SucessosMs": 6,
+            "errosPct": 0,
+            "vazao": 4.416666666666667
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 523,
+            "mediaMs": 5.437858508604206,
+            "p95Ms": 8,
+            "p95SucessosMs": 8,
+            "errosPct": 0,
+            "vazao": 4.358333333333333
+          }
+        ],
+        "rnf03": true,
+        "rnf03Estavel": true,
+        "ruptura": false,
+        "rotasComP95Acima5s": []
+      },
+      {
+        "fase": "Degrau 2",
+        "usuarios": 100,
+        "de": 120,
+        "ate": 240,
+        "inicioEstavel": 155,
+        "porRota": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 1129,
+            "mediaMs": 5.101860053144375,
+            "p95Ms": 7,
+            "p95SucessosMs": 7,
+            "errosPct": 0,
+            "vazao": 9.408333333333333
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 1116,
+            "mediaMs": 6.129032258064516,
+            "p95Ms": 9,
+            "p95SucessosMs": 9,
+            "errosPct": 0,
+            "vazao": 9.3
+          }
+        ],
+        "porRotaEstavel": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 855,
+            "mediaMs": 4.2596491228070175,
+            "p95Ms": 7,
+            "p95SucessosMs": 7,
+            "errosPct": 0,
+            "vazao": 10.058823529411764
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 853,
+            "mediaMs": 5.042203985932004,
+            "p95Ms": 8,
+            "p95SucessosMs": 8,
+            "errosPct": 0,
+            "vazao": 10.035294117647059
+          }
+        ],
+        "todasRotas": [
+          {
+            "rota": "01 Login",
+            "amostras": 50,
+            "mediaMs": 76.24,
+            "p95Ms": 135,
+            "p95SucessosMs": 135,
+            "errosPct": 0,
+            "vazao": 0.4166666666666667
+          },
+          {
+            "rota": "02 Painel inicial",
+            "amostras": 1162,
+            "mediaMs": 10.23407917383821,
+            "p95Ms": 15,
+            "p95SucessosMs": 15,
+            "errosPct": 0,
+            "vazao": 9.683333333333334
+          },
+          {
+            "rota": "03 Notificações não lidas",
+            "amostras": 1147,
+            "mediaMs": 3.734088927637315,
+            "p95Ms": 5,
+            "p95SucessosMs": 5,
+            "errosPct": 0,
+            "vazao": 9.558333333333334
+          },
+          {
+            "rota": "04 Médicos ativos",
+            "amostras": 1136,
+            "mediaMs": 4.431338028169014,
+            "p95Ms": 6,
+            "p95SucessosMs": 6,
+            "errosPct": 0,
+            "vazao": 9.466666666666667
+          },
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 1129,
+            "mediaMs": 5.101860053144375,
+            "p95Ms": 7,
+            "p95SucessosMs": 7,
+            "errosPct": 0,
+            "vazao": 9.408333333333333
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 1116,
+            "mediaMs": 6.129032258064516,
+            "p95Ms": 9,
+            "p95SucessosMs": 9,
+            "errosPct": 0,
+            "vazao": 9.3
+          }
+        ],
+        "rnf03": true,
+        "rnf03Estavel": true,
+        "ruptura": false,
+        "rotasComP95Acima5s": []
+      },
+      {
+        "fase": "Degrau 3",
+        "usuarios": 200,
+        "de": 240,
+        "ate": 360,
+        "inicioEstavel": 275,
+        "porRota": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 2242,
+            "mediaMs": 8.611953612845673,
+            "p95Ms": 16,
+            "p95SucessosMs": 16,
+            "errosPct": 0,
+            "vazao": 18.683333333333334
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 2219,
+            "mediaMs": 8.838666065795403,
+            "p95Ms": 16,
+            "p95SucessosMs": 16,
+            "errosPct": 0,
+            "vazao": 18.491666666666667
+          }
+        ],
+        "porRotaEstavel": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 1704,
+            "mediaMs": 4.807511737089202,
+            "p95Ms": 9,
+            "p95SucessosMs": 9,
+            "errosPct": 0,
+            "vazao": 20.04705882352941
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 1700,
+            "mediaMs": 5.438235294117647,
+            "p95Ms": 10,
+            "p95SucessosMs": 10,
+            "errosPct": 0,
+            "vazao": 20
+          }
+        ],
+        "todasRotas": [
+          {
+            "rota": "01 Login",
+            "amostras": 100,
+            "mediaMs": 97.42,
+            "p95Ms": 191,
+            "p95SucessosMs": 191,
+            "errosPct": 0,
+            "vazao": 0.8333333333333334
+          },
+          {
+            "rota": "02 Painel inicial",
+            "amostras": 2299,
+            "mediaMs": 16.863418877772943,
+            "p95Ms": 50,
+            "p95SucessosMs": 50,
+            "errosPct": 0,
+            "vazao": 19.158333333333335
+          },
+          {
+            "rota": "03 Notificações não lidas",
+            "amostras": 2274,
+            "mediaMs": 6.708003518029903,
+            "p95Ms": 21,
+            "p95SucessosMs": 21,
+            "errosPct": 0,
+            "vazao": 18.95
+          },
+          {
+            "rota": "04 Médicos ativos",
+            "amostras": 2254,
+            "mediaMs": 6.487133984028394,
+            "p95Ms": 12,
+            "p95SucessosMs": 12,
+            "errosPct": 0,
+            "vazao": 18.783333333333335
+          },
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 2242,
+            "mediaMs": 8.611953612845673,
+            "p95Ms": 16,
+            "p95SucessosMs": 16,
+            "errosPct": 0,
+            "vazao": 18.683333333333334
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 2219,
+            "mediaMs": 8.838666065795403,
+            "p95Ms": 16,
+            "p95SucessosMs": 16,
+            "errosPct": 0,
+            "vazao": 18.491666666666667
+          }
+        ],
+        "rnf03": true,
+        "rnf03Estavel": true,
+        "ruptura": false,
+        "rotasComP95Acima5s": []
+      },
+      {
+        "fase": "Degrau 4",
+        "usuarios": 400,
+        "de": 360,
+        "ate": 480,
+        "inicioEstavel": 395,
+        "porRota": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 4277,
+            "mediaMs": 79.52490063128361,
+            "p95Ms": 747,
+            "p95SucessosMs": 747,
+            "errosPct": 0,
+            "vazao": 35.641666666666666
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 4249,
+            "mediaMs": 69.77218168980937,
+            "p95Ms": 597,
+            "p95SucessosMs": 597,
+            "errosPct": 0,
+            "vazao": 35.40833333333333
+          }
+        ],
+        "porRotaEstavel": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 3393,
+            "mediaMs": 8.071028588269968,
+            "p95Ms": 21,
+            "p95SucessosMs": 21,
+            "errosPct": 0,
+            "vazao": 39.917647058823526
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 3375,
+            "mediaMs": 8.278518518518519,
+            "p95Ms": 20,
+            "p95SucessosMs": 20,
+            "errosPct": 0,
+            "vazao": 39.705882352941174
+          }
+        ],
+        "todasRotas": [
+          {
+            "rota": "01 Login",
+            "amostras": 200,
+            "mediaMs": 734.75,
+            "p95Ms": 1315,
+            "p95SucessosMs": 1315,
+            "errosPct": 0,
+            "vazao": 1.6666666666666667
+          },
+          {
+            "rota": "02 Painel inicial",
+            "amostras": 4403,
+            "mediaMs": 204.16057233704294,
+            "p95Ms": 1693,
+            "p95SucessosMs": 1693,
+            "errosPct": 0,
+            "vazao": 36.69166666666667
+          },
+          {
+            "rota": "03 Notificações não lidas",
+            "amostras": 4367,
+            "mediaMs": 54.846118616899474,
+            "p95Ms": 471,
+            "p95SucessosMs": 471,
+            "errosPct": 0,
+            "vazao": 36.391666666666666
+          },
+          {
+            "rota": "04 Médicos ativos",
+            "amostras": 4322,
+            "mediaMs": 55.60226746876446,
+            "p95Ms": 493,
+            "p95SucessosMs": 493,
+            "errosPct": 0,
+            "vazao": 36.016666666666666
+          },
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 4277,
+            "mediaMs": 79.52490063128361,
+            "p95Ms": 747,
+            "p95SucessosMs": 747,
+            "errosPct": 0,
+            "vazao": 35.641666666666666
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 4249,
+            "mediaMs": 69.77218168980937,
+            "p95Ms": 597,
+            "p95SucessosMs": 597,
+            "errosPct": 0,
+            "vazao": 35.40833333333333
+          }
+        ],
+        "rnf03": true,
+        "rnf03Estavel": true,
+        "ruptura": false,
+        "rotasComP95Acima5s": []
+      },
+      {
+        "fase": "Degrau 5",
+        "usuarios": 600,
+        "de": 480,
+        "ate": 600,
+        "inicioEstavel": 515,
+        "porRota": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 6109,
+            "mediaMs": 203.64576853822228,
+            "p95Ms": 1350,
+            "p95SucessosMs": 1350,
+            "errosPct": 0,
+            "vazao": 50.90833333333333
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 6069,
+            "mediaMs": 177.30202669303014,
+            "p95Ms": 1272,
+            "p95SucessosMs": 1272,
+            "errosPct": 0,
+            "vazao": 50.575
+          }
+        ],
+        "porRotaEstavel": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 4936,
+            "mediaMs": 51.96150729335494,
+            "p95Ms": 220,
+            "p95SucessosMs": 220,
+            "errosPct": 0,
+            "vazao": 58.07058823529412
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 4939,
+            "mediaMs": 43.949787406357565,
+            "p95Ms": 162,
+            "p95SucessosMs": 162,
+            "errosPct": 0,
+            "vazao": 58.10588235294118
+          }
+        ],
+        "todasRotas": [
+          {
+            "rota": "01 Login",
+            "amostras": 200,
+            "mediaMs": 1668.415,
+            "p95Ms": 2812,
+            "p95SucessosMs": 2812,
+            "errosPct": 0,
+            "vazao": 1.6666666666666667
+          },
+          {
+            "rota": "02 Painel inicial",
+            "amostras": 6253,
+            "mediaMs": 563.0041580041581,
+            "p95Ms": 4835,
+            "p95SucessosMs": 4835,
+            "errosPct": 0,
+            "vazao": 52.108333333333334
+          },
+          {
+            "rota": "03 Notificações não lidas",
+            "amostras": 6208,
+            "mediaMs": 136.71295103092783,
+            "p95Ms": 1225,
+            "p95SucessosMs": 1225,
+            "errosPct": 0,
+            "vazao": 51.733333333333334
+          },
+          {
+            "rota": "04 Médicos ativos",
+            "amostras": 6181,
+            "mediaMs": 130.16259504934476,
+            "p95Ms": 951,
+            "p95SucessosMs": 951,
+            "errosPct": 0,
+            "vazao": 51.50833333333333
+          },
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 6109,
+            "mediaMs": 203.64576853822228,
+            "p95Ms": 1350,
+            "p95SucessosMs": 1350,
+            "errosPct": 0,
+            "vazao": 50.90833333333333
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 6069,
+            "mediaMs": 177.30202669303014,
+            "p95Ms": 1272,
+            "p95SucessosMs": 1272,
+            "errosPct": 0,
+            "vazao": 50.575
+          }
+        ],
+        "rnf03": false,
+        "rnf03Estavel": true,
+        "ruptura": false,
+        "rotasComP95Acima5s": []
+      },
+      {
+        "fase": "Degrau 6",
+        "usuarios": 800,
+        "de": 600,
+        "ate": 720,
+        "inicioEstavel": 635,
+        "porRota": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 6411,
+            "mediaMs": 754.1377320230853,
+            "p95Ms": 2673,
+            "p95SucessosMs": 2673,
+            "errosPct": 0,
+            "vazao": 53.425
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 6387,
+            "mediaMs": 707.7147330515108,
+            "p95Ms": 2267,
+            "p95SucessosMs": 2267,
+            "errosPct": 0,
+            "vazao": 53.225
+          }
+        ],
+        "porRotaEstavel": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 4851,
+            "mediaMs": 605.1166769738198,
+            "p95Ms": 1147,
+            "p95SucessosMs": 1147,
+            "errosPct": 0,
+            "vazao": 57.07058823529412
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 4939,
+            "mediaMs": 560.8311399068638,
+            "p95Ms": 1116,
+            "p95SucessosMs": 1116,
+            "errosPct": 0,
+            "vazao": 58.10588235294118
+          }
+        ],
+        "todasRotas": [
+          {
+            "rota": "01 Login",
+            "amostras": 200,
+            "mediaMs": 2248.68,
+            "p95Ms": 3203,
+            "p95SucessosMs": 3203,
+            "errosPct": 0,
+            "vazao": 1.6666666666666667
+          },
+          {
+            "rota": "02 Painel inicial",
+            "amostras": 6549,
+            "mediaMs": 2037.5666513971598,
+            "p95Ms": 8124,
+            "p95SucessosMs": 8060,
+            "errosPct": 0.19850358833409681,
+            "vazao": 54.575
+          },
+          {
+            "rota": "03 Notificações não lidas",
+            "amostras": 6449,
+            "mediaMs": 482.604279733292,
+            "p95Ms": 1831,
+            "p95SucessosMs": 1831,
+            "errosPct": 0,
+            "vazao": 53.74166666666667
+          },
+          {
+            "rota": "04 Médicos ativos",
+            "amostras": 6397,
+            "mediaMs": 481.76176332655933,
+            "p95Ms": 1658,
+            "p95SucessosMs": 1658,
+            "errosPct": 0,
+            "vazao": 53.30833333333333
+          },
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 6411,
+            "mediaMs": 754.1377320230853,
+            "p95Ms": 2673,
+            "p95SucessosMs": 2673,
+            "errosPct": 0,
+            "vazao": 53.425
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 6387,
+            "mediaMs": 707.7147330515108,
+            "p95Ms": 2267,
+            "p95SucessosMs": 2267,
+            "errosPct": 0,
+            "vazao": 53.225
+          }
+        ],
+        "rnf03": false,
+        "rnf03Estavel": false,
+        "ruptura": false,
+        "rotasComP95Acima5s": [
+          "02 Painel inicial"
+        ]
+      },
+      {
+        "fase": "Recuperação",
+        "usuarios": 50,
+        "de": 720,
+        "ate": 900,
+        "inicioEstavel": 735,
+        "porRota": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 904,
+            "mediaMs": 9.40929203539823,
+            "p95Ms": 7,
+            "p95SucessosMs": 7,
+            "errosPct": 0,
+            "vazao": 5.022222222222222
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 903,
+            "mediaMs": 11.246954595791806,
+            "p95Ms": 8,
+            "p95SucessosMs": 8,
+            "errosPct": 0,
+            "vazao": 5.016666666666667
+          }
+        ],
+        "porRotaEstavel": [
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 811,
+            "mediaMs": 4.284833538840937,
+            "p95Ms": 6,
+            "p95SucessosMs": 6,
+            "errosPct": 0,
+            "vazao": 4.915151515151515
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 806,
+            "mediaMs": 5.143920595533499,
+            "p95Ms": 8,
+            "p95SucessosMs": 8,
+            "errosPct": 0,
+            "vazao": 4.884848484848485
+          }
+        ],
+        "todasRotas": [
+          {
+            "rota": "01 Login",
+            "amostras": 0,
+            "mediaMs": null,
+            "p95Ms": null,
+            "p95SucessosMs": null,
+            "errosPct": null,
+            "vazao": 0
+          },
+          {
+            "rota": "02 Painel inicial",
+            "amostras": 898,
+            "mediaMs": 17.194877505567927,
+            "p95Ms": 14,
+            "p95SucessosMs": 14,
+            "errosPct": 0,
+            "vazao": 4.988888888888889
+          },
+          {
+            "rota": "03 Notificações não lidas",
+            "amostras": 905,
+            "mediaMs": 8.266298342541436,
+            "p95Ms": 5,
+            "p95SucessosMs": 5,
+            "errosPct": 0,
+            "vazao": 5.027777777777778
+          },
+          {
+            "rota": "04 Médicos ativos",
+            "amostras": 905,
+            "mediaMs": 9.070718232044198,
+            "p95Ms": 5,
+            "p95SucessosMs": 5,
+            "errosPct": 0,
+            "vazao": 5.027777777777778
+          },
+          {
+            "rota": "05 Horários livres (RNF03)",
+            "amostras": 904,
+            "mediaMs": 9.40929203539823,
+            "p95Ms": 7,
+            "p95SucessosMs": 7,
+            "errosPct": 0,
+            "vazao": 5.022222222222222
+          },
+          {
+            "rota": "06 Agenda do dia (RNF03)",
+            "amostras": 903,
+            "mediaMs": 11.246954595791806,
+            "p95Ms": 8,
+            "p95SucessosMs": 8,
+            "errosPct": 0,
+            "vazao": 5.016666666666667
+          }
+        ],
+        "rnf03": true,
+        "rnf03Estavel": true,
+        "ruptura": false,
+        "rotasComP95Acima5s": []
+      }
+    ],
+    "capacidadeObservada": 400,
+    "capacidadeEstavel": 600,
+    "rupturaObservada": null,
+    "rupturaGeralObservada": 800,
+    "recuperacaoAtende": true,
+    "recursos": [
+      {
+        "processo": "api",
+        "amostrasPico": 24,
+        "memoriaPicoMiB": 255.64453125,
+        "cpuPicoPorCentoUmNucleo": 113.98744269483754,
+        "cpuMedioPorCentoUmNucleo": 107.62929179057129
+      },
+      {
+        "processo": "mongo",
+        "amostrasPico": 24,
+        "memoriaPicoMiB": 70.50390625,
+        "cpuPicoPorCentoUmNucleo": 42.01105357498506,
+        "cpuMedioPorCentoUmNucleo": 33.483924856172614
+      }
+    ],
+    "erros": {
+      "02 Painel inicial — Non HTTP response code: java.net.SocketTimeoutException": 13
+    }
+  },
+  "metodo": "Carga: percentis do statistics.json do JMeter (p95=pct2ResTime). Stress: percentil por posto mais próximo sobre elapsed. A tabela principal usa a janela completa de cada degrau, incluindo o ramp-up; classificação por timeStamp de início da amostra. Análise complementar: janelas estáveis após 35s do início do degrau e 15s na recuperação, somente com allThreads igual ao alvo. Erros e p95 incluem todas as respostas; p95 de sucessos também é preservado no JSON. Vazão = amostras/duração da janela; não confundir com média de percentis."
+}

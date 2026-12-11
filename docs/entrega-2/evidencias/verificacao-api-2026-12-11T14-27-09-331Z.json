@@ -1,0 +1,386 @@
+{
+  "inicio": "2026-12-11T14:27:09.331Z",
+  "fim": "2026-12-11T14:27:11.594Z",
+  "ambiente": {
+    "node": "v20.20.2",
+    "api": "http://127.0.0.1:3000/api",
+    "mongo": "mongodb://127.0.0.1:27017/medagenda"
+  },
+  "resumo": {
+    "Passou": 5,
+    "Falhou": 2,
+    "Bloqueado": 0
+  },
+  "resultados": [
+    {
+      "id": "CT-073",
+      "titulo": "Comprovante de consulta agendada",
+      "inicio": "2026-12-11T14:27:10.007Z",
+      "fim": "2026-12-11T14:27:10.550Z",
+      "via": "API HTTP",
+      "situacao": "Passou",
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T14:27:10.240Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "entrada": {
+            "email": "fase2.1796999230019.2@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c083e460b591295ee29de",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1796999230019.2@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c083e460b591295ee29dc",
+              "agenda": [],
+              "createdAt": "2026-12-11T14:27:10.094Z",
+              "updatedAt": "2026-12-11T14:27:10.094Z"
+            }
+          },
+          "ms": 144
+        },
+        {
+          "hora": "2026-12-11T14:27:10.278Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/consultas/6b1c083e460b591295ee29e0/comprovante.pdf",
+          "status": 200,
+          "contentType": "application/pdf",
+          "bytes": 2212,
+          "arquivo": "evidencias/pdfs-2026-12-11T14-27-09-331Z/CT-073.pdf"
+        }
+      ]
+    },
+    {
+      "id": "CT-074",
+      "titulo": "Receita indisponível antes da realização",
+      "inicio": "2026-12-11T14:27:10.550Z",
+      "fim": "2026-12-11T14:27:10.727Z",
+      "via": "API HTTP",
+      "situacao": "Passou",
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T14:27:10.708Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "entrada": {
+            "email": "fase2.1796999230553.4@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c083e460b591295ee29e9",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1796999230553.4@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c083e460b591295ee29e7",
+              "agenda": [],
+              "createdAt": "2026-12-11T14:27:10.628Z",
+              "updatedAt": "2026-12-11T14:27:10.628Z"
+            }
+          },
+          "ms": 77
+        },
+        {
+          "hora": "2026-12-11T14:27:10.719Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/consultas/6b1c083e460b591295ee29eb/receita.pdf",
+          "status": 422,
+          "contentType": "application/json; charset=utf-8",
+          "bytes": 49,
+          "arquivo": null,
+          "resposta": "{\"erro\":\"Documento disponível após a consulta\"}"
+        }
+      ]
+    },
+    {
+      "id": "CT-075",
+      "titulo": "Receita de consulta realizada",
+      "inicio": "2026-12-11T14:27:10.727Z",
+      "fim": "2026-12-11T14:27:10.912Z",
+      "via": "API HTTP",
+      "situacao": "Passou",
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T14:27:10.872Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "entrada": {
+            "email": "fase2.1796999230729.6@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c083e460b591295ee29f4",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1796999230729.6@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c083e460b591295ee29f2",
+              "agenda": [],
+              "createdAt": "2026-12-11T14:27:10.794Z",
+              "updatedAt": "2026-12-11T14:27:10.794Z"
+            }
+          },
+          "ms": 76
+        },
+        {
+          "hora": "2026-12-11T14:27:10.896Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/consultas/6b1c083e460b591295ee29f6/receita.pdf",
+          "status": 200,
+          "contentType": "application/pdf",
+          "bytes": 2146,
+          "arquivo": "evidencias/pdfs-2026-12-11T14-27-09-331Z/CT-075.pdf"
+        }
+      ]
+    },
+    {
+      "id": "CT-076",
+      "titulo": "Atestado de consulta realizada",
+      "inicio": "2026-12-11T14:27:10.912Z",
+      "fim": "2026-12-11T14:27:11.102Z",
+      "via": "API HTTP",
+      "situacao": "Passou",
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T14:27:11.067Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "entrada": {
+            "email": "fase2.1796999230914.8@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c083e460b591295ee29ff",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1796999230914.8@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c083e460b591295ee29fd",
+              "agenda": [],
+              "createdAt": "2026-12-11T14:27:10.988Z",
+              "updatedAt": "2026-12-11T14:27:10.988Z"
+            }
+          },
+          "ms": 77
+        },
+        {
+          "hora": "2026-12-11T14:27:11.088Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/consultas/6b1c083f460b591295ee2a01/atestado.pdf",
+          "status": 200,
+          "contentType": "application/pdf",
+          "bytes": 2282,
+          "arquivo": "evidencias/pdfs-2026-12-11T14-27-09-331Z/CT-076.pdf"
+        }
+      ]
+    },
+    {
+      "id": "CT-080",
+      "titulo": "Consulta cancelada não recebe lembrete",
+      "inicio": "2026-12-11T14:27:11.102Z",
+      "fim": "2026-12-11T14:27:11.367Z",
+      "via": "Integração do agendador com MongoDB e consulta HTTP",
+      "situacao": "Falhou",
+      "erro": "Consulta cancelada recebeu lembrete",
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T14:27:11.247Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "entrada": {
+            "email": "fase2.1796999231105.10@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c083f460b591295ee2a0a",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1796999231105.10@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c083f460b591295ee2a08",
+              "agenda": [],
+              "createdAt": "2026-12-11T14:27:11.172Z",
+              "updatedAt": "2026-12-11T14:27:11.172Z"
+            }
+          },
+          "ms": 74
+        },
+        {
+          "hora": "2026-12-11T14:27:11.322Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/notificacoes",
+          "status": 200,
+          "resposta": [],
+          "ms": 73
+        },
+        {
+          "hora": "2026-12-11T14:27:11.358Z",
+          "acao": "Execução real de enviarLembretes(), com MongoDB local",
+          "processadas": 1
+        },
+        {
+          "hora": "2026-12-11T14:27:11.362Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/notificacoes",
+          "status": 200,
+          "resposta": [
+            {
+              "_id": "6b1c083f460b591295ee2a11",
+              "usuario": "6b1c083f460b591295ee2a0a",
+              "tipo": "LEMBRETE",
+              "titulo": "Lembrete de consulta",
+              "mensagem": "Você tem consulta com Dra. Helena Costa em 11/12/2026, 17:27.",
+              "lida": false,
+              "consulta": "6b1c083f460b591295ee2a0c",
+              "createdAt": "2026-12-11T14:27:11.353Z",
+              "updatedAt": "2026-12-11T14:27:11.353Z",
+              "__v": 0
+            }
+          ],
+          "ms": 4
+        }
+      ]
+    },
+    {
+      "id": "CT-081",
+      "titulo": "Lembrete de ativa enviado uma única vez",
+      "inicio": "2026-12-11T14:27:11.368Z",
+      "fim": "2026-12-11T14:27:11.550Z",
+      "via": "Integração do agendador com MongoDB e consulta HTTP",
+      "situacao": "Passou",
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T14:27:11.523Z",
+          "perfil": "sem token",
+          "metodo": "POST",
+          "rota": "/auth/login",
+          "entrada": {
+            "email": "fase2.1796999231369.12@teste.invalid"
+          },
+          "status": 200,
+          "resposta": {
+            "usuario": {
+              "_id": "6b1c083f460b591295ee2a1b",
+              "nome": "Paciente Teste Fase Dois",
+              "email": "fase2.1796999231369.12@teste.invalid",
+              "perfil": "PACIENTE",
+              "telefone": "",
+              "ativo": true,
+              "crm": "",
+              "especialidade": "",
+              "valorConsulta": 0,
+              "duracaoConsulta": 30,
+              "paciente": "6b1c083f460b591295ee2a19",
+              "agenda": [],
+              "createdAt": "2026-12-11T14:27:11.445Z",
+              "updatedAt": "2026-12-11T14:27:11.445Z"
+            }
+          },
+          "ms": 77
+        },
+        {
+          "hora": "2026-12-11T14:27:11.526Z",
+          "acao": "Execução real de enviarLembretes()",
+          "processadas": 1
+        },
+        {
+          "hora": "2026-12-11T14:27:11.536Z",
+          "acao": "Execução real de enviarLembretes()",
+          "processadas": 0
+        },
+        {
+          "hora": "2026-12-11T14:27:11.542Z",
+          "perfil": "teste",
+          "metodo": "GET",
+          "rota": "/notificacoes",
+          "status": 200,
+          "resposta": [
+            {
+              "_id": "6b1c083f460b591295ee2a22",
+              "usuario": "6b1c083f460b591295ee2a1b",
+              "tipo": "LEMBRETE",
+              "titulo": "Lembrete de consulta",
+              "mensagem": "Você tem consulta com Dra. Helena Costa em 11/12/2026, 17:27.",
+              "lida": false,
+              "consulta": "6b1c083f460b591295ee2a1d",
+              "createdAt": "2026-12-11T14:27:11.533Z",
+              "updatedAt": "2026-12-11T14:27:11.533Z",
+              "__v": 0
+            }
+          ],
+          "ms": 5
+        }
+      ]
+    },
+    {
+      "id": "CT-091",
+      "titulo": "Data do PDF coincide com horário de Brasília",
+      "inicio": "2026-12-11T14:27:11.550Z",
+      "fim": "2026-12-11T14:27:11.593Z",
+      "via": "API HTTP",
+      "situacao": "Falhou",
+      "erro": "PDF não contém data/hora esperada em Brasília: 05/07/2027 09:00",
+      "requisicoes": [
+        {
+          "hora": "2026-12-11T14:27:11.574Z",
+          "perfil": "admin",
+          "metodo": "GET",
+          "rota": "/relatorios/consultas.pdf?inicio=2027-07-05&fim=2027-07-06",
+          "status": 200,
+          "contentType": "application/pdf",
+          "bytes": 2435,
+          "arquivo": "evidencias/pdfs-2026-12-11T14-27-09-331Z/CT-091.pdf"
+        },
+        {
+          "hora": "2026-12-11T14:27:11.587Z",
+          "acao": "Texto extraído do PDF real",
+          "texto": "Clínica MedAgenda Rua das Acácias, 120 · Centro · (83) 3333-0000 Relatório de consultas Período: 05/07/2027 a 06/07/2027 Emitido por: Administrador do Sistema Resumo Total Agend. Confirm. Em atend. Realiz. Cancel. Faltas % faltas % cancel. 1 1 0 0 0 0 0 0,0% 0,0% Por médico Médico Total Realizadas Faltas Dra. Helena Costa 1 0 0 Consultas do período Data/hora Paciente Médico Tipo Situação 05/07 12:00 Paciente Fase Dois Dra. Helena Costa Primeira Agendada Gerado em 11/12/2026, 11:27 · Clínica MedAgenda "
+        }
+      ]
+    }
+  ]
+}
