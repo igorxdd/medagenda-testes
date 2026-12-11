@@ -57,9 +57,9 @@ Regra axe executada: `button-name`. Elemento: `.sino`. É um defeito da interfac
 ]
 ```
 
-Registro: `docs/entrega-2/evidencias/verificacao-complementar-2026-12-11T15-56-35-123Z.json`.
+Registro: `docs/entrega-2/evidencias/verificacao-complementar-2026-12-11T16-00-13-979Z.json`.
 
 Capturas:
-- `docs/entrega-2/evidencias/interface/complementar-2026-12-11T15-56-35-123Z/teclado-nova.png`
-- `docs/entrega-2/evidencias/interface/complementar-2026-12-11T15-56-35-123Z/teclado-notificacoes.png`
-- `docs/entrega-2/evidencias/interface/complementar-2026-12-11T15-56-35-123Z/teclado-assistente.png`
+- `docs/entrega-2/evidencias/interface/complementar-2026-12-11T16-00-13-979Z/teclado-nova.png`
+- `docs/entrega-2/evidencias/interface/complementar-2026-12-11T16-00-13-979Z/teclado-notificacoes.png`
+- `docs/entrega-2/evidencias/interface/complementar-2026-12-11T16-00-13-979Z/teclado-assistente.png`

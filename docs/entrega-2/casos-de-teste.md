@@ -1741,7 +1741,7 @@ Catálogo sujeito à revisão do grupo. Cada resultado vem de uma execução reg
 | Pré-condições | Massa restaurada; plano stress.jmx; monitoramento de recursos. |
 | Passos / entrada | 1. Executar degraus 50,100,200,400,600,800 e voltar a 50; registrar métricas por faixa. |
 | Resultado esperado | Medir capacidade e ruptura; recuperação registrada por 3min; eventual falha é resultado, não deve ser omitida. |
-| Resultado obtido | Procedimento executado por 900s até 800 usuários. Maior degrau RNF03 aprovado: 400; recuperação: atende. A aprovação deste caso indica que a medição foi registrada, não que o sistema atende a 800 usuários. Ver resultados-jmeter.md. |
+| Resultado obtido | Procedimento executado por 900s até 800 usuários. Maior degrau RNF03 aprovado: 400; recuperação: atende. A aprovação deste caso indica que a medição foi registrada, não que o sistema atende a 800 usuários. Ver resultados-jmeter-docker.md. |
 | Situação | Passou |
 | Evidência | analise-jmeter-docker.json |
 | Via | JMeter non-GUI: execução e medição de stress, não aprovação da aplicação |
@@ -1775,7 +1775,7 @@ Catálogo sujeito à revisão do grupo. Cada resultado vem de uma execução reg
 | Resultado esperado | Texto normal com contraste de pelo menos 4,5:1; nenhuma violação aplicável WCAG 2.1 AA. |
 | Resultado obtido | Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG.; Contraste axe nos estados normal, hover e foco amostrados; não equivale a auditoria completa WCAG. |
 | Situação | Passou |
-| Evidência | verificacao-complementar-2026-12-11T15-56-35-123Z.json |
+| Evidência | verificacao-complementar-2026-12-11T16-00-13-979Z.json |
 | Via | Interface real automatizada por Playwright; ambiente local |
 
 ## CT-112 Chrome em 1280px e 390px

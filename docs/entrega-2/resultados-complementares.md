@@ -10,4 +10,4 @@ CT-110: reprovado, botão do sino sem nome acessível (#32). Percursos reais com
 
 Docker: executável/serviço ausentes; nenhuma distribuição WSL disponível e hipervisor não ativo. Captura nativa do JMeter indisponível: o cliente de Computer Use não conseguiu conectar ao pipe nativo. Não foram produzidas capturas substitutas ou resultados Docker.
 
-Dados e capturas: evidencias/verificacao-complementar-2026-12-11T15-56-35-123Z.json; limites em evidencias/verificacao-api-2026-12-11T15-55-04-352Z.json.
+Dados e capturas: evidencias/verificacao-complementar-2026-12-11T16-00-13-979Z.json; limites em evidencias/verificacao-api-2026-12-11T15-55-04-352Z.json.

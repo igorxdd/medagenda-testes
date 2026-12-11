@@ -40,6 +40,6 @@ Ambiente: Docker Desktop 4.102.0 (247973); Engine 29.10.1; Compose 5.8.1; WSL 2;
 
 Coleta bruta: `jmeter/resultados/docker-stats-docker-20261211-135255.jsonl`. O snapshot exportado seleciona um instante real do degrau de 800 usuários, com os três containers. A imagem é uma visualização da coleta, não uma simulação de terminal. A árvore é exportada dos componentes Swing reais do JMeter, com os JMX carregados.
 
-Gerador e aplicação compartilham recursos; a massa é a do seed. Os dados das rodadas locais anteriores permanecem em analise-jmeter.json e execucoes.json, sem mistura com esta rodada.
+Gerador e aplicação compartilham recursos; a massa é a do seed. Esta seção registra somente as rodadas Docker usadas na entrega.
 
 Versões verificadas nos containers após os ensaios: Node.js 20.20.2; MongoDB 7.0.50.

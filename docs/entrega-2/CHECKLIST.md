@@ -22,7 +22,7 @@ Atualizado em 11/12/2026 após os ensaios em Docker. Prazo: 14/12/2026, às 23h5
 ## Pendências para fechar
 
 - [ ] **Completar a documentação exploratória.** Há duas sessões declaradas de aproximadamente 50 minutos e verificações técnicas complementares com horários próprios. Faltam horários por ação das sessões originais e casos efetivamente derivados delas. Recuperar gravações/anotações ou realizar novas sessões documentadas de 45–60min; adicionar ao catálogo os novos casos que surgirem e atualizar a rastreabilidade. Não reutilizar os horários das verificações posteriores como se fossem das sessões originais.
-- [ ] **Revisar autoria e atendimento ao limite de 30%.** O registro de contribuições existe, mas não há contagem por trecho nem certificação da proporção. O responsável deve revisar o conteúdo, registrar sua participação e conferir a regra do professor. Fonte: docs/auditoria/contribuicoes.md.
+- [ ] **Revisar autoria e atendimento ao limite de 30%.** O responsável deve revisar o conteúdo e conferir a regra do professor.
 - [ ] **Publicar os artefatos no GitHub.** Há arquivos modificados e não rastreados; não houve commit/push da fase 2. Conferir o conjunto a versionar, manter ferramentas e dados temporários fora do Git, publicar PDF, documentos, testes e pasta jmeter/ e validar acesso público às evidências.
 - [ ] **Fazer a revisão final do PDF.** Após completar as sessões, regenerar, conferir figuras/exportações, links, anotações, casos derivados, totais e listas dos capítulos 2 e 3. As limitações das sessões ainda aparecem na versão atual.
 - [ ] **Enviar o PDF no Canvas até 14/12 às 23h59.** O envio ainda não foi realizado. Abrir o arquivo anexado e confirmar o recebimento na atividade.
